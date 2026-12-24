@@ -314,6 +314,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | 1895 | 893 | 96 domów. [35](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) |
 | 1905 | 802 | 94 domy. [39](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n69/mode/1up) |
 | 1910 | 771 | 752 osoby podały język niemiecki, 19 polski. [40](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) |
+| 1925 | 859 | Spis powszechny. Cała gmina. [68](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
+| 1933 | 932 | Spis powszechny. Cała gmina. [68](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
 | 1939 | 904 | Z majątkiem Schildberg i osadami. [43](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/pr-friedland) |
 | 2002 | 381 | Spis powszechny. [62](https://www.polskawliczbach.pl/wies_Strzeczona) |
 | 2009 | 400 | Koniec roku: 285 osób we wsi i 115 w Kamieniu. Dane z gazety. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82629) |
@@ -363,7 +365,7 @@ W niemieckich wykazach szukaj zestawu *Stretzin, Kreis Schlochau*. Spotyka się
 
 W 1910 roku Strzeczona miała własny urząd stanu cywilnego. Ewangelicy i katolicy należeli do parafii w Debrznie, tak samo jak w 1868 roku. [40](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) [26](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n229/mode/1up) Już w 1789 roku tutejszy kościół był filią katolickiej parafii w Debrznie. [18](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=156) Metryk trzeba więc szukać właśnie tam.
 
-Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [68](https://adamzorib.github.io/czarne/przodkowie.html)
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [69](https://adamzorib.github.io/czarne/przodkowie.html)
 
 ### Co warto odnaleźć w domowych zbiorach?
 
@@ -660,7 +662,10 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 67. [Die Gemeinden und Gutsbezirke der Provinz Preussen, spis z 1 XII 1871, Berlin 1874](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) · DE  
    S. 486–487, nr 91 „Stretzin”: 810 osób, 89 domów, 414 urodzonych na miejscu; w 1867 roku 792 osoby. — Odczyt ze skanu · XII 2026
 
-68. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+68. [M. Rademacher, Deutsche Verwaltungsgeschichte, wykaz gmin](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) · DE  
+   Mieszkańcy gminy Stretzin: 1925: 859, 1933: 932, 1939: 903. — Sprawdzono ze źródłem · XII 2026
+
+69. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
