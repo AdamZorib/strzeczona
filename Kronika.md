@@ -4,7 +4,7 @@ Kronika lokalna wsi w gminie Rzeczenica. Kopia tekstu strony, utworzona skryptem
 
 ## Do 1454 · Prawo do targu
 
-Strzeczona leży cztery kilometry na północ od Debrzna, tam gdzie schodzą się drogi z Debrzna, Barkowa, Uniechowa i Słupi. [44](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2469_Pr_Friedland_1938.jpg) Do 1945 roku nazywała się Stretzin. Nazwa jest starsza niż pierwszy przywilej. Już w 1340 roku pisarz z Malborka zanotował ją jako „Tstrezcino”. [5](https://archive.org/details/dlibra.bibliotekaelblaska.pl.10102_300.167990010/page/n11/mode/1up)
+Strzeczona leży cztery kilometry na północ od Debrzna, tam gdzie schodzą się drogi z Debrzna, Barkowa, Uniechowa i [Słupi](https://adamzorib.github.io/slupia/). [44](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2469_Pr_Friedland_1938.jpg) Do 1945 roku nazywała się Stretzin. Nazwa jest starsza niż pierwszy przywilej. Już w 1340 roku pisarz z Malborka zanotował ją jako „Tstrezcino”. [5](https://archive.org/details/dlibra.bibliotekaelblaska.pl.10102_300.167990010/page/n11/mode/1up)
 
 ### Garnuszek pełen srebra
 
@@ -96,7 +96,7 @@ Kościół o drewnianym szkielecie stoi do dziś i jest zabytkiem. [61](https:
 
 ### 338 mieszkańców
 
-W 1823 roku słownik miejscowości zanotował 338 osób i osobno sześć w młynie. [19](https://www.digitale-sammlungen.de/de/view/bsb10000948?page=404) W czterdzieści pięć lat liczba mieszkańców się podwoiła. W 1868 roku było ich 675. [26](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n229/mode/1up) W tym czasie podzielono i scalono pola. [21](https://www.digitale-sammlungen.de/de/view/bsb10014917?page=711) Część gospodarzy mieszkała potem na wybudowaniach. Mapa podpisuje te zagrody „zu Stretzin”, czyli „należące do Strzeczony”. [27](http://maps.mapywig.org/m/German_maps/series/100K_KDR_Generalstabskarte/600dpi/KDR100_160_Friedland_i._Westpr._nnvmklZ_BN_Sygn.ZZK_S-4_547.jpg)
+W 1823 roku słownik miejscowości zanotował 338 osób i osobno sześć w młynie. [19](https://www.digitale-sammlungen.de/de/view/bsb10000948?page=404) W grudniu 1867 roku cała gmina miała już 792 mieszkańców, ponad dwa razy więcej. [67](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) W tym czasie podzielono i scalono pola. [21](https://www.digitale-sammlungen.de/de/view/bsb10014917?page=711) Część gospodarzy mieszkała potem na wybudowaniach. Mapa podpisuje te zagrody „zu Stretzin”, czyli „należące do Strzeczony”. [27](http://maps.mapywig.org/m/German_maps/series/100K_KDR_Generalstabskarte/600dpi/KDR100_160_Friedland_i._Westpr._nnvmklZ_BN_Sygn.ZZK_S-4_547.jpg)
 
 ![Stretzin na mapie Schroettera](assets/mapa1800.webp)
 
@@ -130,7 +130,7 @@ Wiadomość z gazety toruńskiej z 25 stycznia 1884 roku. [28](https://archiv
 
 ### Nauczyciel, którego nie było
 
-Johannes Müller z Debrzna nie skończył seminarium nauczycielskiego. Powiedział jednak leśniczemu z Polnicy, że zdał egzamin i dostał posadę w Strzeczonie. 2 września 1889 roku ożenił się z jego osiemnastoletnią córką. Kilka dni później młodzi pojechali tu z meblami i pościelą. We wsi nikt o nowym nauczycielu nie słyszał. Obie posady były zajęte. [30](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81703079/page/n2/mode/1up) [31](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72212836/page/n1/mode/1up)
+Johannes Müller z Debrzna nie skończył seminarium nauczycielskiego. Powiedział jednak leśniczemu z [Polnicy](https://adamzorib.github.io/polnica/), że zdał egzamin i dostał posadę w Strzeczonie. 2 września 1889 roku ożenił się z jego osiemnastoletnią córką. Kilka dni później młodzi pojechali tu z meblami i pościelą. We wsi nikt o nowym nauczycielu nie słyszał. Obie posady były zajęte. [30](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81703079/page/n2/mode/1up) [31](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72212836/page/n1/mode/1up)
 
 Müller pokazał wtedy fałszywe pisma o innych posadach, w końcu aż nad Renem. Potem uciekł do Ameryki, wrócił i sam zgłosił się do prokuratora. W marcu 1890 roku sąd w Chojnicach przekazał sprawę sądowi przysięgłych. [30](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81703079/page/n2/mode/1up) [31](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72212836/page/n1/mode/1up) Wyroku nie znaleźliśmy.
 
@@ -180,7 +180,7 @@ W 1939 roku gmina miała 904 mieszkańców, razem z majątkiem Schildberg i 
 
 ### Własna gmina
 
-Po wojnie Strzeczona była siedzibą gminy. Należały do niej tylko Barkowo, Myśligoszcz, Słupia, Uniechów i sama Strzeczona. Żadna gmina w powiecie nie miała mniej gromad. [47](https://polona.pl/preview/99632b29-96ee-4580-bfce-e6edf7f204bb) [46](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1993-tom-2/slupskie_studia_historyczne-r1993-t2-s155-162.pdf)
+Po wojnie Strzeczona była siedzibą gminy. Należały do niej tylko Barkowo, [Myśligoszcz](https://adamzorib.github.io/mysligoszcz/), Słupia, Uniechów i sama Strzeczona. Żadna gmina w powiecie nie miała mniej gromad. [47](https://polona.pl/preview/99632b29-96ee-4580-bfce-e6edf7f204bb) [46](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1993-tom-2/slupskie_studia_historyczne-r1993-t2-s155-162.pdf)
 
 ![Gmina Strzeczona](assets/gmina1948.webp)
 
@@ -302,12 +302,14 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 ### Ile osób mieszkało w Strzeczonie?
 
-*Od 1885 roku cała gmina: wieś, folwark Buchhof, osada Neu Stretzin i wiatrak, a w 1905 także leśniczówka i młyn wodny*
+*Od 1867 roku cała gmina: wieś, folwark Buchhof, osada Neu Stretzin i wiatrak, a w 1905 także leśniczówka i młyn wodny*
 
 | Rok | Osoby | Co policzono |
 |---|---|---|
 | 1823 | 338 | Osobno młyn, 6 osób. [19](https://www.digitale-sammlungen.de/de/view/bsb10000948?page=404) |
-| 1868 | 675 | 551 ewangelików, 115 katolików. Osobno młyn, 33 osoby. [26](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n229/mode/1up) |
+| przed 1867 | 675 | Sama wieś. 551 ewangelików, 115 katolików. Osobno młyn, 33 osoby. Druk z 1868 roku. [26](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n229/mode/1up) |
+| 1867 | 792 | Cała gmina. [67](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) |
+| 1871 | 810 | Cała gmina, 89 domów. 635 ewangelików, 168 katolików, 7 Żydów. [67](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) |
 | 1885 | 836 | 93 domy. 663 ewangelików, 163 katolików, 9 Żydów, 1 inna osoba. [29](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=176) |
 | 1895 | 893 | 96 domów. [35](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) |
 | 1905 | 802 | 94 domy. [39](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n69/mode/1up) |
@@ -361,7 +363,7 @@ W niemieckich wykazach szukaj zestawu *Stretzin, Kreis Schlochau*. Spotyka się
 
 W 1910 roku Strzeczona miała własny urząd stanu cywilnego. Ewangelicy i katolicy należeli do parafii w Debrznie, tak samo jak w 1868 roku. [40](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) [26](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n229/mode/1up) Już w 1789 roku tutejszy kościół był filią katolickiej parafii w Debrznie. [18](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=156) Metryk trzeba więc szukać właśnie tam.
 
-Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [67](https://adamzorib.github.io/czarne/przodkowie.html)
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [68](https://adamzorib.github.io/czarne/przodkowie.html)
 
 ### Co warto odnaleźć w domowych zbiorach?
 
@@ -401,13 +403,13 @@ Majątek. W 1903 roku miał 922 hektary i gorzelnię parową. [38](https://ar
 
 ### Młyn (Stretziner Mühle)
 
-W 1868 roku mieszkały tu 33 osoby. [26](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n229/mode/1up)
+W latach sześćdziesiątych XIX wieku mieszkały tu 33 osoby. [26](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n229/mode/1up)
 
 ### Chrząstowo (Christfelde)
 
 Zimą 1970 roku i tam listonosz jeździł saniami. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70452)
 
-**Kroniki okolicy** [Barkowo](https://adamzorib.github.io/barkowo/) · [Chrząstowo](https://adamzorib.github.io/chrzastowo/) · [Uniechów](https://adamzorib.github.io/uniechow/) · [Biskupnica](https://adamzorib.github.io/biskupnica/) · [Bińcze](https://adamzorib.github.io/bincze/) · [Cierznie](https://adamzorib.github.io/cierznie/) · [Biernatka](https://adamzorib.github.io/biernatka/) · [Olszanowo](https://adamzorib.github.io/olszanowo/) · [Domisław](https://adamzorib.github.io/domislaw/) · [Krzemieniewo](https://adamzorib.github.io/krzemieniewo/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+**Kroniki okolicy** [Słupia](https://adamzorib.github.io/slupia/) · [Barkowo](https://adamzorib.github.io/barkowo/) · [Myśligoszcz](https://adamzorib.github.io/mysligoszcz/) · [Chrząstowo](https://adamzorib.github.io/chrzastowo/) · [Uniechów](https://adamzorib.github.io/uniechow/) · [Mosiny](https://adamzorib.github.io/mosiny/) · [Rozwory](https://adamzorib.github.io/rozwory/) · [Biskupnica](https://adamzorib.github.io/biskupnica/) · [Bińcze](https://adamzorib.github.io/bincze/) · [Cierznie](https://adamzorib.github.io/cierznie/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Spacer po Strzeczonie z mapy
 
@@ -449,7 +451,7 @@ Strzeczona, bis 1945 Stretzin, liegt vier Kilometer nördlich von Preußisch Fri
 
 1889 zog ein falscher Lehrer mit Frau und Möbeln nach Stretzin, wo beide Stellen besetzt waren. 1892 wurde hier der spätere General Walther Nehring geboren. [30](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81703079/page/n2/mode/1up) [32](https://www.digitale-sammlungen.de/de/view/bsb00016337?page=55)
 
-Einwohner: 675 im Jahr 1868, 893 im Jahr 1895, 771 im Jahr 1910. [26](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n229/mode/1up) [35](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) [40](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up)
+Einwohner: 810 im Jahr 1871, 893 im Jahr 1895, 771 im Jahr 1910. [67](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) [35](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) [40](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up)
 
 Zur Familienforschung: 1910 eigenes Standesamt, evangelische und katholische Pfarrei Preußisch Friedland. [40](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up)
 
@@ -655,7 +657,10 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 66. [Głos Słupski, nr 55 z 24 II 1970](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) · PL  
    Kalendarz walk z 1945 roku: miejscowości i dni ich zajęcia. — Tekst rozpoznany maszynowo · XII 2026
 
-67. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+67. [Die Gemeinden und Gutsbezirke der Provinz Preussen, spis z 1 XII 1871, Berlin 1874](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) · DE  
+   S. 486–487, nr 91 „Stretzin”: 810 osób, 89 domów, 414 urodzonych na miejscu; w 1867 roku 792 osoby. — Odczyt ze skanu · XII 2026
+
+68. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
