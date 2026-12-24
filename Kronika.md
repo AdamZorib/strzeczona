@@ -1,0 +1,619 @@
+# Kronika. Historia wsi od średniowiecza do 2026 roku
+
+Kronika lokalna wsi w gminie Rzeczenica. Kopia tekstu strony, utworzona skryptem `narzedzia/eksport.py` z pliku `index.html`.
+
+## Do 1454 · Targ, którego nie było
+
+Strzeczona leży cztery kilometry na północ od Debrzna, tam gdzie schodzą się drogi z Debrzna, Barkowa, Uniechowa i Słupi. [43](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2469_Pr_Friedland_1938.jpg) Do 1945 roku nazywała się Stretzin. Nazwa jest starsza niż pierwszy przywilej. Już w 1340 roku pisarz z Malborka zanotował ją jako „Tstrezcino”. [5](https://archive.org/details/dlibra.bibliotekaelblaska.pl.10102_300.167990010/page/n11/mode/1up)
+
+### Garnuszek pełen srebra
+
+W 1904 roku pług wyorał na wybudowaniu gliniany garnuszek. W środku był lniany woreczek, a w nim prawie półtora kilograma srebra. Naszyjnik pleciony z drutu, klamry do pasa, paciorki z kryształu i agatu oraz około 1400 monet, wiele porąbanych na kawałki. Pochodziły z Niemiec, Czech, Bizancjum, a dwie nawet od Arabów. [1](https://polona.pl/preview/4ba9361c-819e-4c12-b50b-16179b441b72) [2](https://archive.org/details/dlibra.bibliotekaelblaska.pl.10106_300.253496834)
+
+Najmłodszą monetę wybito między 1055 a 1061 rokiem. Skarb zakopano więc około 1060 roku lub niewiele później. [1](https://polona.pl/preview/4ba9361c-819e-4c12-b50b-16179b441b72) Właściciel po niego nie wrócił. Srebro trafiło do muzeum w Gdańsku. Co się z nim stało po 1945 roku, nie wiemy.
+
+![„Wyorano garnuszek”](assets/skarb1904.webp)
+
+Skarb ze Strzeczony w książce Mariana Gumowskiego z 1907 roku. Fragment złożony z dwóch stron. [1](https://polona.pl/preview/4ba9361c-819e-4c12-b50b-16179b441b72)
+
+### Sześciu braci
+
+1 lutego 1340 roku wielki mistrz Dietrich von Altenburg dał Strzeczonę sześciu braciom Schindeman. Mieli na imię Heinrich, Ewerhard, Gebehard, Tizcemann, Friedrich i Johann. Dostali 110 [włók](https://adamzorib.github.io/czarne/slownik.html#wloka) oraz prawa, jakich zwykła wieś nie miewała: wolny targ, karczmy, ławy do sprzedaży chleba i mięsa. Mogli postawić młyn i kopać rudę żelaza. Przyszła parafia też miała należeć do nich. [5](https://archive.org/details/dlibra.bibliotekaelblaska.pl.10102_300.167990010/page/n11/mode/1up)
+
+Wydawca dokumentu, ksiądz Paul Panske, uważał, że bracia mieli tu założyć miasto. „Do tego jednak nie doszło”. [5](https://archive.org/details/dlibra.bibliotekaelblaska.pl.10102_300.167990010/page/n11/mode/1up)
+
+![Sześciu braci i targ](assets/miasto1340.webp)
+
+Przywilej z 1 lutego 1340 roku, druk z 1934 roku. [5](https://archive.org/details/dlibra.bibliotekaelblaska.pl.10102_300.167990010/page/n11/mode/1up)
+
+### Rycerz Stange i jego sołtys
+
+Już w 1352 roku wieś miała nowego pana, rycerza Paula Stange. On też dostał prawo do targu. Dwa lata później miastem zostało jednak pobliskie Debrzno. [5](https://archive.org/details/dlibra.bibliotekaelblaska.pl.10102_300.167990010/page/n11/mode/1up)
+
+18 października 1358 roku Stange nadał urząd sołtysa swojemu wiernemu słudze, który nazywał się Nycolaus Steger. Sołtys miał stawać na wojnę na koniu wartym sześć marek, w pancerzu, żelaznym hełmie i dwóch żelaznych rękawicach. Świadkiem był ksiądz Petir, proboszcz ze wsi. [3](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Wydawca przypuszczał, że od Stegera mogła wziąć nazwę wieś Stegers, dzisiejsza [Rzeczenica](https://adamzorib.github.io/rzeczenica/). To tylko domysł. [5](https://archive.org/details/dlibra.bibliotekaelblaska.pl.10102_300.167990010/page/n11/mode/1up)
+
+![Koń, pancerz i hełm](assets/soltys1358.webp)
+
+Rycerz Stange daje swojemu słudze urząd sołtysa. Druk z 1921 roku. [3](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+### Pieniądze dla uczniów
+
+1 października 1399 roku przez Strzeczonę przejeżdżał wielki mistrz. Jego skarbnik zapisał wydatek: „pół wiardunku uczniom w Strzeczonie”. Następnego dnia dostali pieniądze mnisi ze Szczecinka, którzy też tu byli, i miejscowy kościół. [6](https://www.digitale-sammlungen.de/de/view/bsb11811786?page=48) [Wiardunek](https://adamzorib.github.io/czarne/slownik.html#grzywna) był ćwiercią grzywny. Szkoły na wsi były wtedy rzadkością. Uczeni znaleźli w tym stuleciu tylko cztery wsie z uczniami. Strzeczona jest jedną z nich. [7](https://archive.org/details/IA41548224_0052)
+
+![„Uczniom w Strzeczonie”](assets/mistrz1399.webp)
+
+Rachunki wielkiego mistrza, wydanie z 1896 roku. [6](https://www.digitale-sammlungen.de/de/view/bsb11811786?page=48)
+
+### Młyn dla dwóch wsi
+
+Pod koniec stulecia wieś była już własnością zakonu. Komtur oddał młyn Clausowi Ringe i dopisał, że mieszkańcy Strzeczony i [Uniechowa](https://adamzorib.github.io/uniechow/) mają mleć tylko u niego. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+## 1454–1772 · Sześciu z dwudziestu trzech
+
+### Sołtys warzy piwo
+
+9 maja 1542 roku król Zygmunt I był w Wilnie. Podpisał tam zgodę dla sołtysa Dawida ze Strzeczony. Sołtys mógł warzyć piwo z każdego ziarna i sprzedawać je w swoim domu, byle nie szkodził piwowarom z Debrzna. [8](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+
+![Piwo z każdego ziarna](assets/piwo1542.webp)
+
+Przywilej króla Zygmunta I dla sołtysa Dawida, druk z 1935 roku. [8](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+
+W 1570 roku poborca spisał we wsi kościół, młyn i dwie karczmy. [9](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf)
+
+### Zasadzka
+
+Według późniejszego opracowania chłopi ze Strzeczony byli wśród tych, którzy w 1612 roku napadli na rabujących żołnierzy. [15](http://web.archive.org/web/2020/https://ugczluchow.pl/rys-historyczny-barkowo.html) W 1936 roku kalendarz wydrukował o tym barwne opowiadanie z dialogami. [16](https://archive.org/details/dlibra.bibliotekaelblaska.pl.1936_300.173371465) Źródła z 1612 roku nie znaleźliśmy. Więcej o tym jest w [kronice Barkowa](https://adamzorib.github.io/barkowo/).
+
+### Zgubiony przywilej
+
+We wrześniu 1622 roku do starosty Jana Weyhera przyszła Anna Reten, wdowa po karczmarzu Hansie Schröderze. „Żałośnie się skarżyła”, że przez nieszczęśliwy przypadek zginął jej przywilej na karczmę. Bez niego mogła stracić wszystko. Starosta sprawdził u wiarygodnych ludzi, że jej rodzina miała karczmę od dawna, i wystawił nowy. W listopadzie potwierdził go król. [10](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+
+![Zgubiony przywilej](assets/karczma1622.webp)
+
+Nowy dokument dla wdowy Anny Reten, druk z 1935 roku. [10](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+
+### Po potopie
+
+Wojna ze Szwedami spustoszyła wieś. „Gburów bywało 23, teraz ich jest 6”, zapisali urzędnicy w 1664 roku. Reszta gospodarstw „pusto leży”. Z trzech karczem jedna była w ruinie. Dwaj komornicy, czyli ludzie bez własnego gospodarstwa, mieli obowiązek „z listami chodzić”. [11](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2) [Gbur](https://adamzorib.github.io/czarne/slownik.html#gbur) to bogatszy chłop. W młynie mielono tak mało, że starosta obniżył młynarzowi czynsz o połowę. [11](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
+
+![„Teraz ich jest 6”](assets/opis1664.webp)
+
+Wieś i folwark po wojnie szwedzkiej. Fragment złożony z dwóch stron druku. [11](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
+
+### Folwark i sąsiedzi
+
+W Strzeczonie był folwark starosty. W 1663 roku zebrano na nim 330 kop żyta. [11](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2) Pracowali tu także obcy. Umowa z 1696 roku kazała gospodarzom z Barkowa zorać i obsiać dla folwarku po trzy morgi ziemi, a potem kosić i grabić. [12](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+
+### Dom na pustym miejscu
+
+Jeszcze czterdzieści lat po wojnie widać było jej ślady. Jakub Sampolski, stary sługa Radziwiłłów, postawił dom tam, „gdzie od woyny Szwedckiey zadnego nie było budynku”. W 1696 roku dostał za to ziemię. Mógł warzyć piwo i pędzić gorzałkę, ale tylko dla siebie. [13](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+
+### Kościół świętego Wawrzyńca
+
+Kościół o drewnianym szkielecie stoi do dziś i jest zabytkiem. [57](https://pl.wikipedia.org/wiki/Strzeczona) Gazeta podała, że zbudowano go w 1672 roku. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82629) Pasuje do tego dawny opis. W latach 1680–1687 kościelny wizytator zastał we wsi drewniany kościół „niedawno pobudowany”, jeszcze niepoświęcony. Ksiądz przyjeżdżał z Debrzna co drugą niedzielę. [14](https://polona.pl/preview/6f2cefa6-f12f-42fd-8521-6de2c7c50a72)
+
+## 1772–1871 · Przystanek przy szosie
+
+### 338 mieszkańców
+
+W 1823 roku słownik miejscowości zanotował 338 osób i osobno sześć w młynie. [18](https://www.digitale-sammlungen.de/de/view/bsb10000948?page=404) W czterdzieści pięć lat liczba mieszkańców się podwoiła. W 1868 roku było ich 675. [25](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n229/mode/1up) W tym czasie podzielono i scalono pola. [20](https://www.digitale-sammlungen.de/de/view/bsb10014917?page=711) Część gospodarzy mieszkała potem na wybudowaniach. Mapa podpisuje te zagrody „zu Stretzin”, czyli „należące do Strzeczony”. [26](http://maps.mapywig.org/m/German_maps/series/100K_KDR_Generalstabskarte/600dpi/KDR100_160_Friedland_i._Westpr._nnvmklZ_BN_Sygn.ZZK_S-4_547.jpg)
+
+![Stretzin na mapie Schroettera](assets/mapa1800.webp)
+
+Zwarta wieś na północ od Debrzna. Jasny pas to płótno pod pociętym arkuszem. [19](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg)
+
+![„Zu Stretzin”](assets/kdr160.webp)
+
+Tak mapa podpisuje samotne zagrody poza wsią. [26](http://maps.mapywig.org/m/German_maps/series/100K_KDR_Generalstabskarte/600dpi/KDR100_160_Friedland_i._Westpr._nnvmklZ_BN_Sygn.ZZK_S-4_547.jpg)
+
+### Pan Kaun poleca
+
+1 września 1861 roku berlińska gazeta wydrukowała list właściciela ziemskiego Kauna. Jego żona cierpiała na żołądek. Pomógł jej ekstrakt słodowy z browaru Hoffa, prosi więc o następne dwa pudełka. Pyta też, czy przetrwają podróż w takim upale. [21](https://www.digitale-sammlungen.de/de/view/bsb10486308?page=588) Była to reklama. Czy list był prawdziwy, nie da się już sprawdzić.
+
+### Poczta i myto
+
+W grudniu 1861 roku nową szosą ruszył wóz pocztowy z Człuchowa do Debrzna. W Strzeczonie można było wsiąść. [22](https://www.digitale-sammlungen.de/de/view/bsb10014933?page=318) Od grudnia 1863 roku pobierano tu też opłatę za przejazd. [23](https://archive.org/details/pbc.gda.pl.Nr_47_75012/page/n1/mode/1up)
+
+### Postrzał w obie nogi
+
+29 czerwca 1866 roku Prusy biły się z Austrią pod Jičínem w Czechach. W spisie rannych jest strzelec Albert Hahlweg ze Strzeczony: „strzał w obie nogi”. [24](https://www.digitale-sammlungen.de/de/view/bsb10000677?page=671) Czy wrócił do domu, nie wiemy.
+
+## 1871–1918 · Wóz pełen mebli
+
+### „Co wy robicie z tym karbolem?”
+
+21 stycznia 1884 roku inspektor Bartsch miał gości. Wyszedł na chwilę z pokoju. Jeden z panów znalazł na szafie butelkę. Myśleli, że to wódka, i chcieli się rozgrzać. Ziegenhagen, syn gospodarza z Uniechowa, wypił pierwszy kieliszek i nalał drugi. Wtedy wszedł Bartsch: „Co wy robicie z tym karbolem?”. Kilka minut później Ziegenhagen nie żył. [27](https://archive.org/details/kpbc.umk.pl.KM_01427_1884_021_151425/page/n2/mode/1up) Karbol był silną trucizną, używaną do odkażania.
+
+![„Mocny trunek”](assets/karbol1884.webp)
+
+Wiadomość z gazety toruńskiej z 25 stycznia 1884 roku. [27](https://archive.org/details/kpbc.umk.pl.KM_01427_1884_021_151425/page/n2/mode/1up)
+
+### Nauczyciel, którego nie było
+
+Johannes Müller z Debrzna nie skończył seminarium nauczycielskiego. Powiedział jednak leśniczemu z Polnicy, że zdał egzamin i dostał posadę w Strzeczonie. 2 września 1889 roku ożenił się z jego osiemnastoletnią córką. Kilka dni później młodzi pojechali tu z meblami i pościelą. We wsi nikt o nowym nauczycielu nie słyszał. Obie posady były zajęte. [29](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81703079/page/n2/mode/1up) [30](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72212836/page/n1/mode/1up)
+
+Müller pokazał wtedy fałszywe pismo o lepszej posadzie, aż nad Renem. Potem uciekł do Ameryki, wrócił i sam zgłosił się do prokuratora. W marcu 1890 roku sąd w Chojnicach przekazał sprawę sądowi przysięgłych. [29](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81703079/page/n2/mode/1up) [30](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72212836/page/n1/mode/1up) Wyroku nie znaleźliśmy.
+
+![Posada, której nie było](assets/oszust1890.webp)
+
+Sprawozdanie z sądu w gazecie z 14 marca 1890 roku. [30](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72212836/page/n1/mode/1up)
+
+### Prawie dziewięćset osób
+
+W 1885 roku do dwóch nauczycieli chodziło 168 dzieci. [14](https://polona.pl/preview/6f2cefa6-f12f-42fd-8521-6de2c7c50a72) Dziesięć lat później wieś miała 893 mieszkańców. [34](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) Od kwietnia 1899 roku działała tu poczta. [35](https://archive.org/details/pbc.gda.pl.Nr_013_73999) W sierpniu 1897 roku gmina zebrała 56 marek dla powodzian. [33](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_195_264680)
+
+### Zadrapanie
+
+Jesienią 1899 roku dwunastoletni syn gospodarza Redmanna przewrócił się na szosie. Rana na goleni była ledwie widoczna. Wdało się zakażenie krwi i mimo pomocy lekarza chłopiec umarł. [36](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_271_259515)
+
+### Generał
+
+15 sierpnia 1892 roku urodził się w Strzeczonie Walther Nehring, syn właściciela ziemskiego. Rodzice szybko się stąd wyprowadzili, w 1898 roku mieszkali już w Sopocie. Nehring był potem generałem armii hitlerowskich Niemiec i dowodził wojskami pancernymi. [31](https://www.digitale-sammlungen.de/de/view/bsb00016337?page=55) [32](https://archive.org/details/pbc.gda.pl.Nr_036_73081)
+
+## 1918–1945 · Mleko z arszenikiem
+
+### Sprawa z Piły
+
+8 września 1919 roku umarła Anna Redmann, wiekowa mieszkanka jednego z gospodarstw. Dwa lata później sąd przysięgłych w Pile uznał, że ktoś z tej samej wsi dosypał jej arszeniku do mleka i próbował otruć jeszcze dwie osoby, w tym pielęgniarkę. Zapadł wyrok śmierci. [40](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS021474_71070985/page/n3/mode/1up) Czy go wykonano i jaki był motyw, gazeta nie pisze.
+
+### Czworo klas, dwa wyznania
+
+W 1927 roku do szkoły chodziło razem 93 ewangelików i 33 katolików. Uczyło ich trzech nauczycieli. [41](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n85/mode/1up)
+
+![Cztery klasy, 126 dzieci](assets/szkola1927.webp)
+
+Strzeczona pod numerem 429 w spisie szkół. [41](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n85/mode/1up)
+
+### Dziewiętnaście telefonów
+
+W 1939 roku gmina miała 904 mieszkańców, razem z majątkiem Schildberg i kilkoma osadami. [42](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/pr-friedland) W 1942 roku w książce telefonicznej było stąd dziewiętnaście numerów. Dwa należały do gospód, większość pozostałych do gospodarzy. [44](https://archive.org/details/rtb-1-aach-berlichingen)
+
+### Luty 1945 roku
+
+25 lutego o ósmej rano między Strzeczoną, Barkowem i [Chrząstowem](https://adamzorib.github.io/chrzastowo/) zebrał się radziecki korpus pancerny. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3324) Co działo się wtedy w samej wsi, nie wiemy. Nie znaleźliśmy ani jednej relacji.
+
+## Od 1945 · „Ci, co zostali, polubili nasze strony”
+
+### Własna gmina
+
+Po wojnie Strzeczona była siedzibą gminy. Należały do niej tylko Barkowo, Myśligoszcz, Słupia, Uniechów i sama Strzeczona. Żadna gmina w powiecie nie miała mniej gromad. [46](https://polona.pl/preview/99632b29-96ee-4580-bfce-e6edf7f204bb) [45](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1993-tom-2/slupskie_studia_historyczne-r1993-t2-s155-162.pdf)
+
+![Gmina Strzeczona](assets/gmina1948.webp)
+
+Pięć gromad w dzienniku urzędowym, z polskimi i niemieckimi nazwami. [46](https://polona.pl/preview/99632b29-96ee-4580-bfce-e6edf7f204bb)
+
+### Z Kieleckiego
+
+Wielu nowych mieszkańców przyjechało z Kieleckiego. Nie wszyscy wytrzymali. „Dużo ludzi uciekło z powrotem do swoich rodzinnych stron”, mówił sołtys Bolesław Neska. „Porzucili gospodarki. Ale ci, co zostali, polubili nasze strony”. [47](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65710) On sam przyjechał w 1945 roku jako szesnastolatek, a sołtysem był od 1957 roku. [51](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3993) Miał wtedy pod sobą 120 gospodarstw. „Jak chciałem obejść swoje sołectwo, to musiałem jechać autobusem, i to z dwiema przesiadkami!” [51](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3993)
+
+### Cegła za darmo
+
+Na początku lat sześćdziesiątych wieś postanowiła zbudować dom kultury. Traktorem i końmi zwieziono 20 tysięcy cegieł z rozebranych domów w Debrznie. Nic nie kosztowały. [47](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65710) Trzykilometrowa droga do Słupi była taka, że wiosną i jesienią wozy tonęły w błocie po osie. Mieszkańcy obu wsi obiecali kamienie z własnych pól i wycięcie 150 drzew. [47](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65710)
+
+Na nowy dom kultury trzeba było jednak czekać dwadzieścia lat. Zaczęto go w 1986 roku, a budowa trwała dwa i pół roku. [51](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3993)
+
+### Strażaczki
+
+W latach sześćdziesiątych wieś miała żeńską drużynę strażacką. Kobiety sprawdzały, czy zagrody są bezpieczne, i prowadziły zespół estradowy. [49](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66664) Jedna z nich miała 22 lata, prowadziła gospodarstwo prawie sama i była jeszcze radną. [48](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66025)
+
+### Własne sanie
+
+Zima 1970 roku zasypała drogi. W Strzeczonie, Przechlewie i Chrząstowie listonosze wyjeżdżali z pocztą własnymi saniami. Pomagali im gospodarze. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70452)
+
+### Jak uratowano szkołę
+
+W 2001 roku dziecko w szkole w Strzeczonie kosztowało gminę prawie trzy razy więcej niż w Debrznie. „Gdyby na zimno odnosić się do liczb”, szkołę trzeba by zamknąć, mówił burmistrz. Zaproponowano więc zamianę: starsze dzieci ze Strzeczony pojadą do Debrzna, a młodsze z Debrzna do Strzeczony. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67571) Tak się stało. Dwa lata później uczyły się tu najmłodsze klasy, a część dzieci dowożono z miasta. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74563) W 2005 roku znów mówiono o zamknięciu. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81767)
+
+### Strzeczonianki
+
+We wrześniu 2003 roku, podczas dożynek, otwarto wyremontowany dom kultury. Pierwsze wystąpiły Strzeczonianki. Osiem kobiet i „grajek” występowało już od prawie trzydziestu lat. Śpiewali, a w przerwach opowiadali dowcipy. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74563)
+
+### „Trzeba konie kupić”
+
+W 2010 roku straż nie miała czym jeździć, bo stary wóz wycofano, a nowego nie było. „Czasami żartujemy, że trzeba konie kupić”, mówiła gazecie sołtyska. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82629) W 2021 roku w Strzeczonie mieszkało 358 osób. [58](https://www.polskawliczbach.pl/wies_Strzeczona)
+
+## Kalendarium
+
+Wybierz datę, aby przejść do odpowiedniej części kroniki.
+
+**ok. 1060** — Ktoś zakopuje garnuszek ze srebrem. [1](https://polona.pl/preview/4ba9361c-819e-4c12-b50b-16179b441b72)
+
+**1 II 1340** — Przywilej dla sześciu braci Schindeman. [5](https://archive.org/details/dlibra.bibliotekaelblaska.pl.10102_300.167990010/page/n11/mode/1up)
+
+**1352** — Wieś dostaje rycerz Paul Stange. [5](https://archive.org/details/dlibra.bibliotekaelblaska.pl.10102_300.167990010/page/n11/mode/1up)
+
+**18 X 1358** — Nycolaus Steger zostaje sołtysem. [3](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+**1 X 1399** — Pieniądze dla uczniów. [6](https://www.digitale-sammlungen.de/de/view/bsb11811786?page=48)
+
+**9 V 1542** — Sołtys Dawid może warzyć piwo. [8](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+
+**1570** — Kościół, młyn i dwie karczmy. [9](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf)
+
+**15 IX 1622** — Nowy przywilej dla Anny Reten. [10](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+
+**1664** — Z 23 gburów zostało sześciu. [11](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
+
+**1672** — Budowa kościoła, według gazety. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82629)
+
+**28 X 1696** — Ziemia dla Jakuba Sampolskiego. [13](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+
+**1823** — 338 mieszkańców. [18](https://www.digitale-sammlungen.de/de/view/bsb10000948?page=404)
+
+**1 IX 1861** — List Kauna w berlińskiej reklamie. [21](https://www.digitale-sammlungen.de/de/view/bsb10486308?page=588)
+
+**1 XII 1863** — Opłata za przejazd szosą. [23](https://archive.org/details/pbc.gda.pl.Nr_47_75012/page/n1/mode/1up)
+
+**29 VI 1866** — Strzelec Hahlweg ranny pod Jičínem. [24](https://www.digitale-sammlungen.de/de/view/bsb10000677?page=671)
+
+**21 I 1884** — Śmiertelna pomyłka u inspektora Bartscha. [27](https://archive.org/details/kpbc.umk.pl.KM_01427_1884_021_151425/page/n2/mode/1up)
+
+**IX 1889** — Fałszywy nauczyciel przyjeżdża z meblami. [30](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72212836/page/n1/mode/1up)
+
+**15 VIII 1892** — Rodzi się Walther Nehring. [31](https://www.digitale-sammlungen.de/de/view/bsb00016337?page=55)
+
+**1 IV 1899** — Otwarcie poczty. [35](https://archive.org/details/pbc.gda.pl.Nr_013_73999)
+
+**1904** — Pług wyoruje skarb. [1](https://polona.pl/preview/4ba9361c-819e-4c12-b50b-16179b441b72)
+
+**2 XI 1921** — Wyrok sądu w Pile. [40](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS021474_71070985/page/n3/mode/1up)
+
+**1 V 1927** — 126 uczniów. [41](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n85/mode/1up)
+
+**25 II 1945** — Radziecki korpus pancerny pod wsią. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3324)
+
+**1948** — Gmina Strzeczona z pięcioma gromadami. [46](https://polona.pl/preview/99632b29-96ee-4580-bfce-e6edf7f204bb)
+
+**1957** — Bolesław Neska zostaje sołtysem. [51](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3993)
+
+**23 II 1958** — Kościół w rejestrze zabytków. [57](https://pl.wikipedia.org/wiki/Strzeczona)
+
+**zima 1970** — Listonosze na własnych saniach. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70452)
+
+**1986** — Początek budowy domu kultury. [51](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3993)
+
+**II 2001** — Pomysł zamiany klas z Debrznem. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67571)
+
+**IX 2003** — Otwarcie wyremontowanego domu kultury. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74563)
+
+**2009** — Nowa droga z Barkowa. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82452)
+
+## Liczby, nazwy, osoby
+
+### Ile osób mieszkało w Strzeczonie?
+
+*Wieś bez dworu i osad, chyba że zaznaczono inaczej*
+
+| Rok | Osoby | Co policzono |
+|---|---|---|
+| 1823 | 338 | Osobno młyn, 6 osób. [18](https://www.digitale-sammlungen.de/de/view/bsb10000948?page=404) |
+| 1868 | 675 | 551 ewangelików, 115 katolików. Osobno młyn, 33 osoby. [25](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n229/mode/1up) |
+| 1885 | 836 | 93 domy. 663 ewangelików, 163 katolików, 9 Żydów, 1 inna osoba. [28](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=176) |
+| 1895 | 893 | 96 domów. [34](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) |
+| 1905 | 802 | 94 domy. [38](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n69/mode/1up) |
+| 1910 | 771 | 752 osoby podały język niemiecki, 19 polski. [39](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) |
+| 1939 | 904 | Z majątkiem Schildberg i osadami. [42](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/pr-friedland) |
+| 2010 | 285 | Osobno Kamień, 115 osób. Dane z gazety. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82629) |
+| 2021 | 358 | Spis powszechny. [58](https://www.polskawliczbach.pl/wies_Strzeczona) |
+
+### Imiona i nazwiska
+
+**Heinrich, Ewerhard, Gebehard, Tizcemann, Friedrich i Johann Schindeman** — sześciu braci, 1340 rok
+
+**Dietrich von Altenburg** — wielki mistrz
+
+**Paul Stange** — rycerz, pan wsi od 1352 roku
+
+**Nycolaus Steger** — sołtys w 1358 roku
+
+**Ksiądz Petir** — proboszcz w 1358 roku
+
+**Claus Ringe** — młynarz
+
+**Dawid** — sołtys w 1542 roku
+
+**Anna Reten i Hans Schröder** — wdowa i jej mąż, karczmarz
+
+**Jakub Sampolski** — odbudował dom na pustym miejscu
+
+**Kaun** — właściciel ziemski, 1861 rok
+
+**Albert Hahlweg** — strzelec ranny w 1866 roku
+
+**Inspektor Bartsch, Ziegenhagen** — gospodarz przyjęcia i jego gość, 1884 rok
+
+**Johannes Müller** — fałszywy nauczyciel
+
+**Syn gospodarza Redmanna** — zmarł w 1899 roku
+
+**Walther Nehring** — generał, urodzony tu w 1892 roku
+
+**Anna Redmann** — zmarła w 1919 roku
+
+**Bolesław Neska** — rolnik, sołtys od 1957 roku
+
+### Gdzie szukać śladów rodziny?
+
+W niemieckich wykazach szukaj zestawu *Stretzin, Kreis Schlochau*. Spotyka się też zapis Streczin. Osobno zapisywano młyn, *Stretzinermühle*, folwark Buchhof i osadę Neu Stretzin.
+
+W 1910 roku Strzeczona miała własny urząd stanu cywilnego. Ewangelicy należeli do parafii w Barkowie, a katolicy do parafii w Uniechowie. [39](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) Wcześniej, na przykład w 1789 roku, tutejszy kościół był filią katolickiej parafii w Debrznie. [17](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=156) Starszych metryk katolickich trzeba więc szukać także tam.
+
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [60](https://adamzorib.github.io/czarne/przodkowie.html)
+
+### Co warto odnaleźć w domowych zbiorach?
+
+Zdjęcie żeńskiej drużyny strażackiej z lat sześćdziesiątych. Nagranie Strzeczonianek. Fotografię listonosza na saniach.
+
+## Mapa okolicy
+
+Dotknij punktu na mapie, aby poznać jego związek ze Strzeczoną. Możesz przełączać polskie i niemieckie podpisy.
+
+### Strzeczona (Stretzin)
+
+Wieś, w której schodzą się drogi z czterech stron. [43](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2469_Pr_Friedland_1938.jpg)
+
+### Debrzno (Preußisch Friedland)
+
+Zostało miastem w 1354 roku, choć targ miała też mieć Strzeczona. [5](https://archive.org/details/dlibra.bibliotekaelblaska.pl.10102_300.167990010/page/n11/mode/1up)
+
+### Barkowo (Barkenfelde)
+
+Gospodarze stamtąd orali, siali i kosili na strzeczońskim folwarku. [12](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+
+### Uniechów (Heinrichswalde)
+
+Jego mieszkańcy musieli mleć zboże w młynie w Strzeczonie. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+### Słupia (Steinborn)
+
+W 1965 roku obie wsie wspólnie szykowały budowę drogi. [47](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65710)
+
+### Buchowo (Buchhof)
+
+Folwark przy drodze do Barkowa, w 1903 roku część dóbr Schildberg. Dziś osobne sołectwo. [37](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n181/mode/1up) [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82629)
+
+### Podlasie (Schildberg)
+
+Majątek. W 1903 roku miał 922 hektary i gorzelnię parową. [37](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n181/mode/1up) [46](https://polona.pl/preview/99632b29-96ee-4580-bfce-e6edf7f204bb)
+
+### Młyn (Stretziner Mühle)
+
+W 1868 roku mieszkały tu 33 osoby. [25](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n229/mode/1up)
+
+### Chrząstowo (Christfelde)
+
+Zimą 1970 roku i tam listonosz jeździł saniami. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70452)
+
+**Kroniki okolicy** [Biernatka](https://adamzorib.github.io/biernatka/) · [Bińcze](https://adamzorib.github.io/bincze/) · [Łoża](https://adamzorib.github.io/loza/) · [Raciniewo](https://adamzorib.github.io/raciniewo/) · [Wyczechy](https://adamzorib.github.io/wyczechy/) · [Nadziejewo](https://adamzorib.github.io/nadziejewo/) · [Domisław](https://adamzorib.github.io/domislaw/) · [Sokole](https://adamzorib.github.io/sokole/) · [Krzemieniewo](https://adamzorib.github.io/krzemieniewo/) · [Sierpowo](https://adamzorib.github.io/sierpowo/) · [Kijno](https://adamzorib.github.io/kijno/) · [Olszanowo](https://adamzorib.github.io/olszanowo/) · [Gwieździn](https://adamzorib.github.io/gwiezdzin/)
+
+## Spacer po Strzeczonie z mapy
+
+Mapa z 1938 roku pokazuje wieś tuż przed wojną. Zaczynamy przy kościele, a kończymy przy wielkim głazie w polu.
+
+### Kościół (Kirche)
+
+Święty Wawrzyniec, budynek o drewnianym szkielecie. Zabytek od 1958 roku. [43](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2469_Pr_Friedland_1938.jpg) [57](https://pl.wikipedia.org/wiki/Strzeczona)
+
+### Rozstaj (Dorfmitte)
+
+Tu spotykają się drogi z Barkowa, Słupi i Debrzna. [43](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2469_Pr_Friedland_1938.jpg)
+
+### Cmentarz (Friedhof)
+
+Zaznaczony krzyżami przy drodze na północ. [43](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2469_Pr_Friedland_1938.jpg)
+
+### Wiatrak (Windmühle)
+
+Stał na północ od wsi. W 1885 roku mieszkało przy nim sześć osób. [43](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2469_Pr_Friedland_1938.jpg) [28](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=176)
+
+### Buchowo (Buchhof)
+
+Dwór z parkiem i folwarkiem. [43](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2469_Pr_Friedland_1938.jpg)
+
+### Wybudowanie (zu Stretzin)
+
+Zagrody rozrzucone wzdłuż drogi. Na takim wybudowaniu, nie wiemy którym, w 1904 roku znaleziono skarb. [43](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2469_Pr_Friedland_1938.jpg) [2](https://archive.org/details/dlibra.bibliotekaelblaska.pl.10106_300.253496834)
+
+### Głaz (Erratischer Block)
+
+Wielki kamień przyniesiony przez lodowiec. Kartograf uznał, że warto go zaznaczyć. [43](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2469_Pr_Friedland_1938.jpg)
+
+## Stretzin im Kreis Schlochau
+
+Strzeczona, bis 1945 Stretzin, liegt vier Kilometer nördlich von Preußisch Friedland. 1904 pflügte man hier einen Topf mit fast anderthalb Kilogramm Silber aus, vergraben um 1060. [1](https://polona.pl/preview/4ba9361c-819e-4c12-b50b-16179b441b72) [2](https://archive.org/details/dlibra.bibliotekaelblaska.pl.10106_300.253496834) Am 1. Februar 1340 gab der Hochmeister das Gut sechs Brüdern Schindeman, mit freiem Markt, Brot- und Fleischbänken. Vermutlich sollte eine Stadt entstehen. [5](https://archive.org/details/dlibra.bibliotekaelblaska.pl.10102_300.167990010/page/n11/mode/1up)
+
+1399 beschenkte der Hochmeister die Schüler im Dorf. Nach dem Schwedenkrieg gab es 1664 nur noch sechs von einst 23 Bauern. [6](https://www.digitale-sammlungen.de/de/view/bsb11811786?page=48) [11](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
+
+1889 zog ein falscher Lehrer mit Frau und Möbeln nach Stretzin, wo beide Stellen besetzt waren. 1892 wurde hier der spätere General Walther Nehring geboren. [29](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81703079/page/n2/mode/1up) [31](https://www.digitale-sammlungen.de/de/view/bsb00016337?page=55)
+
+Einwohner: 675 im Jahr 1868, 893 im Jahr 1895, 771 im Jahr 1910. [25](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n229/mode/1up) [34](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) [39](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up)
+
+Zur Familienforschung: 1910 eigenes Standesamt, evangelische Pfarrei Barkenfelde, katholische Pfarrei Heinrichswalde. [39](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up)
+
+## Źródła i opracowania
+
+Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego sprawdzenia” zbiera rozbieżności w datach i statystykach oraz teczki znane z opisów. W grupie niemieckiej są także indeksy niemieckich dokumentów.
+
+1. [M. Gumowski, Wykopaliska monet i srebra, Toruń 1907](https://polona.pl/preview/4ba9361c-819e-4c12-b50b-16179b441b72) · PL  
+   S. 37–38 (obrazy 45–46): skarb ze Strzeczony wyorany w 1904 r. – 3 funty srebra, naszyjnik, 800 monet całych i 540 ułamków, ukryty ok. 1060 r. — Odczyt ze skanu · XII 2026
+
+2. [Altpreussische Forschungen 15, 1938, z. 1](https://archive.org/details/dlibra.bibliotekaelblaska.pl.10106_300.253496834) · DE  
+   Wzmianka: w 1904 r. na wybudowaniu Stretzin („Stretzin-Abbau”) znaleziono skarb siekanego srebra. — Tekst rozpoznany maszynowo · XII 2026
+
+3. [P. Panske, Handfesten der Komturei Schlochau, Gdańsk 1921](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) · DE  
+   Nr 68, s. 83 (obraz 105): 18 X 1358 rycerz Paul Stange nadaje urząd sołtysa w Strzeczonie swojemu słudze Nycolausowi Stegerowi (w druku „Nycolao Steger”). — Odczyt ze skanu · XII 2026
+
+4. [P. Panske, Handfesten der Komturei Schlochau, Gdańsk 1921](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) · DE  
+   Nr 156, s. 164 (obraz 186): komtur Wilhelm Folkolt nadaje Clausowi Ringe młyn „tzum Stretczin”; bez daty, w wydaniu między dokumentami z ok. 1401 r. — Odczyt ze skanu · XII 2026
+
+5. [P. Panske, artykuł o najstarszych przywilejach ziemi człuchowskiej, Altpreussische Forschungen 11, 1934, z. 1](https://archive.org/details/dlibra.bibliotekaelblaska.pl.10102_300.167990010/page/n11/mode/1up) · DE  
+   S. 4–7 (obrazy n11–n14): pełne teksty nadań z 1 II 1340 (bracia Schindeman) i 1352 (Paul Stange) z omówieniem. — Odczyt ze skanu · XII 2026
+
+6. [Das Marienburger Tresslerbuch der Jahre 1399–1409, wyd. E. Joachim, 1896](https://www.digitale-sammlungen.de/de/view/bsb11811786?page=48) · DE  
+   S. 32: 1 i 2 X 1399 wielki mistrz daje pół wiardunku uczniom w Streczynie, wiardunek mnichom ze Szczecinka i wiardunek „uf die towfel”. — Sprawdzono ze źródłem · XII 2026
+
+7. [Erziehung und Unterricht im Deutschen Ordenslande bis 1525, 1907](https://archive.org/details/IA41548224_0052) · DE  
+   Strzeczona na liście czterech wsi, których uczniowie są poświadczeni już w XIV w. — Tekst rozpoznany maszynowo · XII 2026
+
+8. [Documenta Capitaneatus Slochoviensis 1471–1770, wyd. P. Panske, Toruń 1935](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) · ŁAC  
+   Nr 14, s. 20 (obraz 42): Wilno, 9 V 1542, Zygmunt I pozwala sołtysowi Dawidowi ze Strzeczony warzyć i sprzedawać piwo. — Odczyt ze skanu · XII 2026
+
+9. [A. Pawiński / wydanie rejestru poborowego 1570 r., powiat człuchowski](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf) · ŁAC  
+   S. 223 (strona pliku 243): „Sterczin villa in qua templum, habet 58 mansos”; parafia Streczin. — Tekst rozpoznany maszynowo · XII 2026
+
+10. [Documenta Capitaneatus Slochoviensis 1471–1770, Toruń 1935](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) · DE  
+   Nr 68 i 69, s. 88–89 (obrazy 110–111): 15 IX i 15 XI 1622, nowy przywilej na karczmę dla wdowy Anny Reten. — Odczyt ze skanu · XII 2026
+
+11. [Opis królewszczyzn w województwach chełmińskim, pomorskim i malborskim w r. 1664, wyd. J. Paczkowski, Toruń 1938](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2) · PL  
+   S. 158–159 (obrazy 176–177): wieś i „Folwark Strzeczonowski”; s. 175 (obraz 193): „Młyn Strzeczonski”. — Odczyt ze skanu · XII 2026
+
+12. [Documenta Capitaneatus Slochoviensis 1471–1770, Toruń 1935](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) · PL  
+   Nr 136, s. 154 (obraz 176): 15 VII 1696, gburzy z Barkowa mają orać, siać, żąć i kosić dla folwarku „Strzecionskiego”. — Tekst rozpoznany maszynowo · XII 2026
+
+13. [Documenta Capitaneatus Slochoviensis 1471–1770, Toruń 1935](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) · PL  
+   Nr 146, s. 166–167 (obrazy 188–189): Biała, 28 X 1696, Karol Stanisław Radziwiłł nadaje lemaństwo Jakubowi Sampolskiemu. — Odczyt ze skanu · XII 2026
+
+14. [Słownik geograficzny Królestwa Polskiego, t. 11, 1890](https://polona.pl/preview/6f2cefa6-f12f-42fd-8521-6de2c7c50a72) · PL  
+   S. 452–453 (obrazy 456–457), hasło Strzeczona ks. Fr[ydrychowicza]: 1885 r., szkoła, nadania, wizytacja Jezierskiego z lat 1680–1687. — Odczyt ze skanu · XII 2026
+
+15. [Rys historyczny – Barkowo (wg A. Kisielowskiego), strona Urzędu Gminy Człuchów, kopia z 2020 r.](http://web.archive.org/web/2020/https://ugczluchow.pl/rys-historyczny-barkowo.html) · PL  
+   Zasadzka z 1612 r. z udziałem chłopów ze Strzeczony; pańszczyzna na folwarku według lustracji 1565 r. Bez przypisów. — Opracowanie wtórne · odczyt XII 2026
+
+16. [Heimatkalender für den Kreis Deutsch Krone 1936](https://archive.org/details/dlibra.bibliotekaelblaska.pl.1936_300.173371465) · DE  
+   Opowiadanie o napadzie na żołnierzy Dönhoffa w 1612 r. Beletrystyka, nie źródło. — Tekst rozpoznany maszynowo · XII 2026
+
+17. [J. F. Goldbeck, Vollständige Topographie des Königreichs Preussen, cz. 2, 1789](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=156) · DE  
+   Kościół filialny Debrzna: „Briesen, Buchholz, Firchau, Steinborn und Stretzin kathol. Filialkirchen von Friedland”. — Sprawdzono ze źródłem · XII 2026
+
+18. [A. A. Mützell, Neues Topographisch-statistisch-geographisches Wörterbuch des Preussischen Staats, t. 4, 1823](https://www.digitale-sammlungen.de/de/view/bsb10000948?page=404) · DE  
+   S. 396, nr 7439–7440: „Streczin (Stretzin)”, wieś królewska, 338 dusz, filia Debrzna; młyn, 6 dusz. — Odczyt ze skanu · XII 2026
+
+19. [Schroetter i Engelhardt, Karte von Ost-Preussen nebst Preussisch Litthauen und West-Preussen, arkusz XIV](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg) · MAPA  
+   Mapa 1∶150 000 z pomiarów w latach 1796–1802. Egzemplarz ze zbiorów Davida Rumseya. — Odczyt ze skanu · XII 2026
+
+20. [Amtsblatt der Kgl. Regierung zu Marienwerder, 1845](https://www.digitale-sammlungen.de/de/view/bsb10014917?page=711) · DE  
+   Podział i scalanie gruntów w Strzeczonie, komisarz Märtins w Człuchowie. — Tekst rozpoznany maszynowo · XII 2026
+
+21. [„National-Zeitung”, Berlin, 1 IX 1861, ogłoszenie J. Hoffa](https://www.digitale-sammlungen.de/de/view/bsb10486308?page=588) · DE  
+   List właściciela ziemskiego (Gutsbesitzer) Kauna ze Stretzin w reklamie wyrobów słodowych. — Odczyt ze skanu · XII 2026
+
+22. [Amtsblatt der Kgl. Regierung zu Marienwerder, 1861](https://www.digitale-sammlungen.de/de/view/bsb10014933?page=318) · DE  
+   Od grudnia 1861 r. poczta osobowa Człuchów–Debrzno zabiera pasażerów w Strzeczonie. — Tekst rozpoznany maszynowo · XII 2026
+
+23. [Amts-Blatt der Kgl. Regierung zu Marienwerder, nr 47 z 25 XI 1863](https://archive.org/details/pbc.gda.pl.Nr_47_75012/page/n1/mode/1up) · DE  
+   Pkt 3, obwieszczenie z 17 XI: od 1 XII 1863 punkt poboru myta w Strzeczonie (odczyt przy Biernatce). — Sprawdzono ze źródłem · XII 2026
+
+24. [Lista strat armii pruskiej 1866 r. (dodatek do Amtsblatt, Frankfurt n. Odrą)](https://www.digitale-sammlungen.de/de/view/bsb10000677?page=671) · DE  
+   S. 17: bitwa pod Gitschin (Jičín) 29 VI 1866, strzelec Alb. Ed. Hahlweg „aus Strezin, Kr. Schlochau”, „Schuß in beide Beine”. — Odczyt ze skanu · XII 2026
+
+25. [J. Jacobson, Topographisch-statistisches Handbuch für den Regierungsbezirk Marienwerder, 1868](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n229/mode/1up) · DE  
+   S. 144–145, nr 309 i 310: wieś (675 mieszkańców) i Stretzinermühle (33). — Odczyt ze skanu · XII 2026
+
+26. [Karte des Deutschen Reiches 1∶100 000, arkusz 160 Friedland i. Westpr.](http://maps.mapywig.org/m/German_maps/series/100K_KDR_Generalstabskarte/600dpi/KDR100_160_Friedland_i._Westpr._nnvmklZ_BN_Sygn.ZZK_S-4_547.jpg) · MAPA  
+   Pomiar z 1874 roku z późniejszymi uzupełnieniami, druk bez daty. Biblioteka Narodowa, ZZK S-4 547, serwis Mapster. — Odczyt ze skanu · XII 2026
+
+27. [„Thorner Presse” nr 21 z 25 I 1884](https://archive.org/details/kpbc.umk.pl.KM_01427_1884_021_151425/page/n2/mode/1up) · DE  
+   „Ein scharfer Trank”: karbol wypity zamiast wódki u inspektora Bartscha w Strzeczonie. — Odczyt ze skanu · XII 2026
+
+28. [Gemeindelexikon für die Provinz Westpreußen, spis z 1 XII 1885](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=176) · DE  
+   S. 162–163, nr 81: 836 mieszkańców, wyznania, Neu Stretzin, folwark, wiatrak. — Odczyt ze skanu · XII 2026
+
+29. [„Danziger Zeitung” nr 18122 z 2 II 1890](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81703079/page/n2/mode/1up) · DE  
+   Fałszywy nauczyciel Johannes Müller wiezie żonę do Strzeczony, gdzie obie posady są zajęte. — Odczyt ze skanu · XII 2026
+
+30. [„Thorner Ostdeutsche Zeitung” nr 62 z 14 III 1890](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72212836/page/n1/mode/1up) · DE  
+   Rozprawa przeciw Müllerowi w Chojnicach 11 III 1890. — Odczyt ze skanu · XII 2026
+
+31. [Neue Deutsche Biographie, t. 19, 1999](https://www.digitale-sammlungen.de/de/view/bsb00016337?page=55) · DE  
+   Walther Nehring, ur. 15 VIII 1892 w Stretzin, syn właściciela dóbr Emila Nehringa i Marthy Weiß. — Tekst rozpoznany maszynowo · XII 2026
+
+32. [Oeffentlicher Anzeiger do Amtsblatt, nr 36 z 1898 r.](https://archive.org/details/pbc.gda.pl.Nr_036_73081) · DE  
+   Emil Nehring i Martha z d. Weiß, „früher in Stretzin, jetzt in Zoppot”. — Tekst rozpoznany maszynowo · XII 2026
+
+33. [„Der Gesellige”, Grudziądz, nr 195 z 21 VIII 1897](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_195_264680) · DE  
+   56 marek z gminy Strzeczona dla powodzian. — Tekst rozpoznany maszynowo · XII 2026
+
+34. [Gemeindelexikon für die Provinz Westpreußen, spis z 2 XII 1895](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) · DE  
+   S. 158–159, nr 81: 893 mieszkańców; leśniczówka, Neu Stretzin, folwark, młyn wodny, wiatrak. — Odczyt ze skanu · XII 2026
+
+35. [Amtsblatt der Kgl. Regierung zu Marienwerder, nr 13 z 1899 r.](https://archive.org/details/pbc.gda.pl.Nr_013_73999) · DE  
+   Od 1 IV 1899 r. agencja pocztowa w Strzeczonie. — Tekst rozpoznany maszynowo · XII 2026
+
+36. [„Der Gesellige”, Grudziądz, nr 271 z 17 XI 1899](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_271_259515) · DE  
+   Dwunastoletni syn gospodarza Redmanna umiera na zakażenie krwi po upadku na szosie. — Tekst rozpoznany maszynowo · XII 2026
+
+37. [Westpreussisches Güter-Adressbuch, 1903](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n181/mode/1up) · DE  
+   S. 146: osobnego dworu Stretzin nie ma; „Schildberg, Rittergut mit Vorwerk Buchhof”, 922 ha, gorzelnia parowa. — Odczyt ze skanu · XII 2026
+
+38. [Gemeindelexikon für die Provinz Westpreußen, spis z 1 XII 1905](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n69/mode/1up) · DE  
+   S. 114–115, nr 84: 802 mieszkańców; Buchhof, leśniczówka, Neu Stretzin, młyn, wiatrak. — Odczyt ze skanu · XII 2026
+
+39. [Gemeindelexikon, Regierungsbezirk Marienwerder, spis z 1 XII 1910](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) · DE  
+   S. 54–55, nr 84: 771 mieszkańców, język i wyznanie. — Odczyt ze skanu · XII 2026
+
+40. [„Posener Tageblatt” nr 210 z 4 XI 1921](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS021474_71070985/page/n3/mode/1up) · DE  
+   Sąd przysięgłych w Pile, 2 XI 1921: Marie Kopelke ze Stretzin skazana na śmierć za otrucie Anny Redmann. — Odczyt ze skanu · XII 2026
+
+41. [Statystyka szkół ludowych, stan z 1 V 1927](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n85/mode/1up) · DE  
+   S. 78, nr 429: szkoła symultanna w Strzeczonie, 4 klasy, 126 dzieci, 3 nauczycieli. — Odczyt ze skanu · XII 2026
+
+42. [Heimatkreis Schlochau, Pr. Friedland und umliegende Gemeinden (wg M. Vollacka, Der Kreis Schlochau, 1976)](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/pr-friedland) · DE  
+   Stretzin: 2733 ha, 904 mieszkańców, 195 gospodarstw domowych; Buchhof, Neu Stretzin, Schildberg, młyn wodny i wiatrak. — Opracowanie wtórne · odczyt XII 2026
+
+43. [Meßtischblatt 1∶25 000, arkusz 2469 Pr. Friedland, 1938](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2469_Pr_Friedland_1938.jpg) · MAPA  
+   Wieś, Buchhof, wiatrak, wybudowania. Wycinek złożono z sąsiednim arkuszem 2369 Christfelde, 1935. Serwis Mapster. — Odczyt ze skanu · XII 2026
+
+44. [Reichstelefonbuch 1942 (plik RTB_4_Karbow-Quittainen)](https://archive.org/details/rtb-1-aach-berlichingen) · DE  
+   Centrala Pr. Friedland: abonenci w Strzeczonie i na wybudowaniach. — Tekst rozpoznany maszynowo · XII 2026
+
+45. [S. Żurawski, Podziały administracyjne Ziemi Człuchowskiej w latach 1945–1976, Słupskie Studia Historyczne 2, 1993](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1993-tom-2/slupskie_studia_historyczne-r1993-t2-s155-162.pdf) · PL  
+   S. 155–162: gmina Strzeczona z pięcioma gromadami, gromada Strzeczona, włączenie do Debrzna. — Opracowanie wtórne · odczyt XII 2026
+
+46. [Szczeciński Dziennik Wojewódzki, r. 4, nr 13 z 5 VIII 1948](https://polona.pl/preview/99632b29-96ee-4580-bfce-e6edf7f204bb) · PL  
+   S. 18 (obraz 19): „Gmina wiejska Strzeczona – Stretzin” i jej gromady; Buchowo majątek, Nowa Strzeczona kolonia, Podlasie (Schildberg) majątek. — Odczyt ze skanu · XII 2026
+
+47. [„Głos Koszaliński” / „Głos Słupski” nr 4 z 5 I 1965](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65710) · PL  
+   Reportaż Stanisława Ramsa ze Strzeczony. Tekst z kopii pobranej wcześniej; serwis dziś niedostępny automatycznie. — Tekst rozpoznany maszynowo · XII 2026
+
+48. [„Głos Koszaliński” nr 287, XI 1965](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66025) · PL  
+   Radna, przewodnicząca koła młodzieży i strażaczka. Tekst z kopii pobranej wcześniej; serwis dziś niedostępny automatycznie. — Tekst rozpoznany maszynowo · XII 2026
+
+49. [„Głos Koszaliński” nr 159, VII 1967](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66664) · PL  
+   Żeńska drużyna strażacka w Strzeczonie. Tekst z kopii pobranej wcześniej; serwis dziś niedostępny automatycznie. — Tekst rozpoznany maszynowo · XII 2026
+
+50. [„Głos Koszaliński” nr 119 z 29 IV 1970](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70452) · PL  
+   Najlepsi doręczyciele, Stefan Rychanicz. Wcześniej nr 153, VI 1969 (wydanie 69777). Tekst z kopii pobranej wcześniej; serwis dziś niedostępny automatycznie. — Tekst rozpoznany maszynowo · XII 2026
+
+51. [„Głos Pomorza” nr 114, V 1989](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3993) · PL  
+   Rozmowa z sołtysem Neską. Tekst z kopii pobranej wcześniej; serwis dziś niedostępny automatycznie. — Tekst rozpoznany maszynowo · XII 2026
+
+52. [„Dziennik Bałtycki” nr 5 z 2 II 2001](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67571) · PL  
+   Propozycja wymiany klas między Debrznem a Strzeczoną. Tekst z kopii pobranej wcześniej; serwis dziś niedostępny automatycznie. — Tekst rozpoznany maszynowo · XII 2026
+
+53. [„Dziennik Bałtycki” z 27 VI 2003](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74563) · PL  
+   Remont Wiejskiego Domu Kultury. O otwarciu: 12 IX 2003 (wydanie 74582). Tekst z kopii pobranej wcześniej; serwis dziś niedostępny automatycznie. — Tekst rozpoznany maszynowo · XII 2026
+
+54. [„Dziennik Bałtycki” z 28 I 2005](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81767) · PL  
+   Nieoficjalnie o planach likwidacji szkoły. Tekst z kopii pobranej wcześniej; serwis dziś niedostępny automatycznie. — Tekst rozpoznany maszynowo · XII 2026
+
+55. [„Dziennik Bałtycki” z 21 VIII 2009](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82452) · PL  
+   Droga Barkowo–Strzeczona. Tekst z kopii pobranej wcześniej; serwis dziś niedostępny automatycznie. — Tekst rozpoznany maszynowo · XII 2026
+
+56. [„Dziennik Bałtycki” z 4 VI 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82629) · PL  
+   Portret wsi: ludność, kościół, straż, biblioteka. Tekst z kopii pobranej wcześniej; serwis dziś niedostępny automatycznie. — Tekst rozpoznany maszynowo · XII 2026
+
+57. [Strzeczona, Wikipedia](https://pl.wikipedia.org/wiki/Strzeczona) · PL  
+   Kościół w rejestrze zabytków, gmina i gromada. — Opracowanie wtórne · odczyt XII 2026
+
+58. [Strzeczona, Polska w liczbach (dane GUS)](https://www.polskawliczbach.pl/wies_Strzeczona) · PL  
+   Położenie, ludność w 2021 r. — Sprawdzono ze źródłem · XII 2026
+
+59. [„Głos Pomorza”, II 1985](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3324) · PL  
+   3 Korpus Pancerny Gwardii skupia się 25 II 1945 o ósmej rano w rejonie Chrząstowo–Barkowo–Strzeczona (odczyt przy Chrząstowie). — Tekst rozpoznany maszynowo · XII 2026
+
+60. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+   Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
+
+## O opracowaniu
+
+**O opracowaniu** · Wydanie pierwsze, 24 grudnia 2026 r. Niezależna kronika lokalna, opracowana z pomocą sztucznej inteligencji na podstawie wymienionych źródeł. Teksty niemieckie i łacińskie omówiono po polsku. Daty gazet oznaczają dni publikacji. Artykuły z gazet po 1945 roku i część druków niemieckich czytaliśmy z tekstu rozpoznanego maszynowo, dlatego nazwiska mogą zawierać błędy. Liczba monet w skarbie różni się w dwóch opracowaniach: 1340 albo 1420 sztuk razem z ułamkami. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).
