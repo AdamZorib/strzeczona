@@ -204,7 +204,7 @@ W latach sześćdziesiątych wieś miała żeńską drużynę strażacką. Kobi
 
 ### Własne sanie
 
-Zima 1970 roku zasypała drogi. W Strzeczonie, Przechlewie i Chrząstowie listonosze wyjeżdżali z pocztą własnymi saniami. Pomagali im gospodarze. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70452)
+Zima 1970 roku zasypała drogi. W Strzeczonie, [Przechlewie](https://adamzorib.github.io/przechlewo/) i Chrząstowie listonosze wyjeżdżali z pocztą własnymi saniami. Pomagali im gospodarze. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70452)
 
 ### Wieś kontra wieś
 
