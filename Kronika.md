@@ -142,6 +142,10 @@ Sprawozdanie z sądu w gazecie z 14 marca 1890 roku. [30](https://archive.or
 
 W 1885 roku do dwóch nauczycieli chodziło 168 dzieci. [14](https://polona.pl/preview/6f2cefa6-f12f-42fd-8521-6de2c7c50a72) Dziesięć lat później wieś miała 893 mieszkańców. [34](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) Od kwietnia 1899 roku działała tu poczta. [35](https://archive.org/details/pbc.gda.pl.Nr_013_73999) W sierpniu 1897 roku gmina zebrała 56 marek dla powodzian. [33](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_195_264680)
 
+### Czternaście sztuk bydła
+
+W październiku 1898 roku ogień zniszczył stodoły i obory właściciela młyna, Ottona Kuchenbeckera. Spłonęły całe zapasy zboża i paszy, maszyny rolnicze i czternaście sztuk bydła. [60](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_246_259307)
+
 ### Zadrapanie
 
 Jesienią 1899 roku dwunastoletni syn gospodarza Redmanna przewrócił się na szosie. Rana na goleni była ledwie widoczna. Wdało się zakażenie krwi i mimo pomocy lekarza chłopiec umarł. [36](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_271_259515)
@@ -252,6 +256,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **15 VIII 1892** — Rodzi się Walther Nehring. [31](https://www.digitale-sammlungen.de/de/view/bsb00016337?page=55)
 
+**X 1898** — Pożar u właściciela młyna Kuchenbeckera. [60](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_246_259307)
+
 **1 IV 1899** — Otwarcie poczty. [35](https://archive.org/details/pbc.gda.pl.Nr_013_73999)
 
 **1904** — Pług wyoruje skarb. [1](https://polona.pl/preview/4ba9361c-819e-4c12-b50b-16179b441b72)
@@ -324,6 +330,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **Johannes Müller** — fałszywy nauczyciel
 
+**Otto Kuchenbecker** — właściciel młyna w 1898 roku
+
 **Syn gospodarza Redmanna** — zmarł w 1899 roku
 
 **Walther Nehring** — generał, urodzony tu w 1892 roku
@@ -338,7 +346,7 @@ W niemieckich wykazach szukaj zestawu *Stretzin, Kreis Schlochau*. Spotyka się
 
 W 1910 roku Strzeczona miała własny urząd stanu cywilnego. Ewangelicy należeli do parafii w Barkowie, a katolicy do parafii w Uniechowie. [39](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) Wcześniej, na przykład w 1789 roku, tutejszy kościół był filią katolickiej parafii w Debrznie. [17](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=156) Starszych metryk katolickich trzeba więc szukać także tam.
 
-Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [60](https://adamzorib.github.io/czarne/przodkowie.html)
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [61](https://adamzorib.github.io/czarne/przodkowie.html)
 
 ### Co warto odnaleźć w domowych zbiorach?
 
@@ -611,7 +619,10 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 59. [„Głos Pomorza”, II 1985](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3324) · PL  
    3 Korpus Pancerny Gwardii skupia się 25 II 1945 o ósmej rano w rejonie Chrząstowo–Barkowo–Strzeczona (odczyt przy Chrząstowie). — Tekst rozpoznany maszynowo · XII 2026
 
-60. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+60. [„Der Gesellige”, nr 246, 20 X 1898](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_246_259307) · DE  
+   Pożar stodół i obór właściciela młyna Ottona Kuchenbeckera w Stretzin w połowie października. — Tekst rozpoznany maszynowo · XII 2026
+
+61. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
