@@ -392,7 +392,7 @@ W 1868 roku mieszkały tu 33 osoby. [25](https://archive.org/details/bub_gb_cQ
 
 Zimą 1970 roku i tam listonosz jeździł saniami. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70452)
 
-**Kroniki okolicy** [Biernatka](https://adamzorib.github.io/biernatka/) · [Bińcze](https://adamzorib.github.io/bincze/) · [Łoża](https://adamzorib.github.io/loza/) · [Raciniewo](https://adamzorib.github.io/raciniewo/) · [Wyczechy](https://adamzorib.github.io/wyczechy/) · [Nadziejewo](https://adamzorib.github.io/nadziejewo/) · [Domisław](https://adamzorib.github.io/domislaw/) · [Sokole](https://adamzorib.github.io/sokole/) · [Krzemieniewo](https://adamzorib.github.io/krzemieniewo/) · [Sierpowo](https://adamzorib.github.io/sierpowo/) · [Kijno](https://adamzorib.github.io/kijno/) · [Olszanowo](https://adamzorib.github.io/olszanowo/) · [Gwieździn](https://adamzorib.github.io/gwiezdzin/)
+**Kroniki okolicy** [Barkowo](https://adamzorib.github.io/barkowo/) · [Chrząstowo](https://adamzorib.github.io/chrzastowo/) · [Uniechów](https://adamzorib.github.io/uniechow/) · [Biskupnica](https://adamzorib.github.io/biskupnica/) · [Bińcze](https://adamzorib.github.io/bincze/) · [Cierznie](https://adamzorib.github.io/cierznie/) · [Biernatka](https://adamzorib.github.io/biernatka/) · [Olszanowo](https://adamzorib.github.io/olszanowo/) · [Domisław](https://adamzorib.github.io/domislaw/) · [Krzemieniewo](https://adamzorib.github.io/krzemieniewo/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Spacer po Strzeczonie z mapy
 
