@@ -202,6 +202,12 @@ Jesienią 1899 roku dwunastoletni syn gospodarza Redmanna przewrócił się na 
 
 15 sierpnia 1892 roku urodził się w Strzeczonie Walther Nehring, syn właściciela ziemskiego. Rodzice szybko się stąd wyprowadzili, w 1898 roku mieszkali już w Sopocie. Nehring był potem generałem armii hitlerowskich Niemiec i dowodził wojskami pancernymi. [34](https://www.digitale-sammlungen.de/de/view/bsb00016337?page=55) [35](https://archive.org/details/pbc.gda.pl.Nr_036_73081)
 
+### Burmistrz Jastrowia
+
+Bernhard Hempel, syn właściciela majątku, urodził się w Strzeczonie 19 sierpnia 1860 roku. Zdał maturę w Szczecinku, a w 1907 roku był burmistrzem Jastrowia. [83](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n49)
+
+Trzech chłopaków ze Strzeczony skończyło progimnazjum w Debrznie: Paul Hass w 1898, Bruno Panknin w 1906 i Paul Warnke w 1907 roku. Hass chciał być urzędnikiem w wojsku, a Warnke pracować na poczcie. [84](https://archive.org/details/kpbc.umk.pl.1771_Preusich_Friedland_Konigliches_Progymnasium_zu_1898_001_243522/page/n11) [85](https://archive.org/details/kpbc.umk.pl.1778_Preusich_Friedland_Konigliches_Progymnasium_zu_1906_001_243529/page/n12) [86](https://archive.org/details/kpbc.umk.pl.1780_Preusich_Friedland_Konigliches_Progymnasium_zu_1907_001_243531/page/n12)
+
 ### Ciężko ranny
 
 We wrześniu 1914 roku, w pierwszych tygodniach wojny światowej, na liście strat znalazł się sierżant Richard Zander ze Strzeczony. Służył w pułku dragonów, czyli w konnicy, w Saarbrücken. Był ciężko ranny. [82](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS021474_71069217/page/n5) Czy przeżył, nie wiemy.
@@ -768,6 +774,18 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 82. [Posener Tageblatt nr 419, wrzesień 1914](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS021474_71069217/page/n5) · DE  
    Lista strat: sierżant Richard Zander ze Stretzin, pułk dragonów nr 7, ciężko ranny. — Odczyt ze skanu · XII 2026
+
+83. [Program gimnazjum w Szczecinku (Neustettin), 1907](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n49) · DE  
+   S. 48: spis maturzystów gimnazjum w Szczecinku (Th. Beyer, Verzeichnis der Abiturienten). — Odczyt ze skanu · XII 2026
+
+84. [Program progimnazjum w Debrznie (Pr. Friedland), 1898](https://archive.org/details/kpbc.umk.pl.1771_Preusich_Friedland_Konigliches_Progymnasium_zu_1898_001_243522/page/n11) · DE  
+   S. 12: absolwenci ze świadectwem dojrzałości do obersekundy i początek spisu uczniów 1897/98. — Odczyt ze skanu · XII 2026
+
+85. [Program progimnazjum w Debrznie (Pr. Friedland), 1906](https://archive.org/details/kpbc.umk.pl.1778_Preusich_Friedland_Konigliches_Progymnasium_zu_1906_001_243529/page/n12) · DE  
+   S. 13: absolwenci ze świadectwem dojrzałości do obersekundy, rok szkolny 1905/06. — Odczyt ze skanu · XII 2026
+
+86. [Program progimnazjum w Debrznie (Pr. Friedland), 1907](https://archive.org/details/kpbc.umk.pl.1780_Preusich_Friedland_Konigliches_Progymnasium_zu_1907_001_243531/page/n12) · DE  
+   S. 13: absolwenci ze świadectwem dojrzałości do obersekundy, rok szkolny 1906/07. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
