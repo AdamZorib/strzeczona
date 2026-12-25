@@ -46,6 +46,12 @@ Rachunki wielkiego mistrza, wydanie z 1896 roku. [6](https://www.digitale-samm
 
 ### Młyn dla dwóch wsi
 
+Młyn stał w Strzeczonie już około 1350 roku. Wspomina o nim najstarszy dokument Uniechowa. Tamtejszy sołtys i ksiądz mogli łowić ryby w stawie przy młynie. [75](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Księdzu potwierdzono to prawo w 1366 roku. [76](https://polona.pl/preview/76ae15ea-82f7-4f7c-8622-a6cd88bb49ec)
+
+![Ryby ze stawu przy młynie](assets/rybystaw1366.webp)
+
+Łaciński zapis z osiemnastego wieku: ksiądz z Uniechowa może łowić „w stawie młyna Stretzin”. [76](https://polona.pl/preview/76ae15ea-82f7-4f7c-8622-a6cd88bb49ec)
+
 Pod koniec stulecia wieś była już własnością zakonu. Komtur oddał młyn Clausowi Ringe i dopisał, że mieszkańcy Strzeczony i [Uniechowa](https://adamzorib.github.io/uniechow/) mają mleć tylko u niego. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) W 1588 roku młynarz Christoff Golnick postarał się o odpis tego starego dokumentu. Wystawiono go aż w Królewcu. [11](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
 ## 1454–1772 · Sześciu z dwudziestu trzech
@@ -98,6 +104,8 @@ Miasto Debrzno miało przy granicy lasek Below i kawałek ziemi zwany Rehwinkel
 
 Kościół o drewnianym szkielecie stoi do dziś i jest zabytkiem. [63](https://pl.wikipedia.org/wiki/Strzeczona) Gazeta podała, że zbudowano go w 1672 roku. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82629) Inne opracowania podają osiemnasty wiek. [63](https://pl.wikipedia.org/wiki/Strzeczona) Do wcześniejszej daty pasuje dawny opis. W latach 1680–1687 kościelny wizytator zastał we wsi drewniany kościół „niedawno pobudowany”, jeszcze niepoświęcony. Ksiądz przyjeżdżał z Debrzna co drugą niedzielę. [16](https://polona.pl/preview/6f2cefa6-f12f-42fd-8521-6de2c7c50a72)
 
+Obok kościoła stoi drewniana dzwonnica z dziewiętnastego wieku. W 2010 roku budynek był świeżo po remoncie. Na odnowienie czekały jeszcze ambona, chrzcielnica i wieża. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82629)
+
 ## 1772–1871 · Przystanek przy szosie
 
 ### 338 mieszkańców
@@ -124,11 +132,33 @@ W grudniu 1861 roku nową szosą ruszył wóz pocztowy z Człuchowa do Debrzn
 
 29 czerwca 1866 roku Prusy biły się z Austrią pod Jičínem w Czechach. W spisie rannych jest strzelec Albert Hahlweg ze Strzeczony: „strzał w obie nogi”. [26](https://www.digitale-sammlungen.de/de/view/bsb10000677?page=671) Czy wrócił do domu, nie wiemy.
 
+### Czerwona Góra
+
+6 sierpnia 1870 roku Prusacy zaatakowali Francuzów pod Spicheren, tuż przy granicy. Na liście poległych pułku piechoty numer 74 jest strzelec Arndt, urodzony w Strzeczonie. [77](https://www.digitale-sammlungen.de/de/view/bsb00070858?page=636)
+
+![Lista poległych](assets/arndt1870.webp)
+
+Numer trzeci: „Arndt, strzelec, urodzony w Stretzin”. [77](https://www.digitale-sammlungen.de/de/view/bsb00070858?page=636)
+
+Jego kompania ruszyła krótko po pierwszej po południu. Żołnierze zostawili plecaki i szli przez pole w stronę Czerwonej Góry. Kule uderzały o ziemię z hałasem „jak silny grad”, zapamiętał dowódca. Gdy trafiono kilku naraz i szereg się zachwiał, ktoś krzyknął: „Pamiętajcie o Waterloo, koledzy!”. Część żołnierzy wspięła się wyżej, ale Francuzi zepchnęli ich z powrotem. Pod górą batalion spędził mniej więcej godzinę. [78](https://www.digitale-sammlungen.de/de/view/bsb00070858?page=103)
+
+W którym miejscu zginął Arndt, nie wiemy. Na liście nie ma jego imienia, a zamiast rodzaju rany stoi słowo „nieznana”. [77](https://www.digitale-sammlungen.de/de/view/bsb00070858?page=636)
+
 ## 1871–1918 · Wóz pełen mebli
 
 ### Sołectwo na sprzedaż
 
 Wiosną 1872 roku spadkobiercy wystawili w Strzeczonie na sprzedaż wolne sołectwo, około 370 mórg po obu stronach szosy. [29](https://archive.org/details/jbc.bj.uj.edu.pl.0119_NDIGCZAS042923_103066356) Kto je kupił, nie wiemy.
+
+### Nauczyciel zabiera głos
+
+27 września 1876 roku do Złotowa zjechało około 75 nauczycieli z czterech powiatów. Prawie jednogłośnie uchwalili, że miejscowy nadzór nad szkołą trzeba znieść, bo nie służy powadze nauczyciela. [79](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77302117/page/n1)
+
+![Nauczyciel Kaun](assets/kaun1876.webp)
+
+Gazeta z Torunia o wystąpieniu Kauna ze Strzeczony. [79](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77302117/page/n1)
+
+Głos zabrał też nauczyciel Kaun ze Strzeczony. Chciał, żeby seminaria, które kształciły nauczycieli, były bliżej zwykłych szkół. Zaproponował coroczne spotkania. [79](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77302117/page/n1)
 
 ### „Co wy robicie z tym karbolem?”
 
@@ -148,11 +178,19 @@ Müller pokazał wtedy fałszywe pisma o innych posadach, w końcu aż nad Ren
 
 Sprawozdanie z sądu w gazecie z 14 marca 1890 roku. [33](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72212836/page/n1/mode/1up)
 
+### Rok dwóch chorób
+
+W 1892 roku chorowały zwierzęta i ludzie. Bydło i owce kupca Lazarusa miały pryszczycę. Na początku lipca zaraza w jego stadzie już wygasła. [81](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_157_245899/page/n1)
+
+W tym samym roku na tyfus zachorowało w Strzeczonie dziesięć osób. Lekarze ustalili, że ludzie zarażali się jeden od drugiego. W [Krępsku](https://adamzorib.github.io/krepsk/) winna miała być woda ze strumienia. [80](https://www.digitale-sammlungen.de/de/view/bsb12039332?page=104) Czy ktoś w Strzeczonie umarł, sprawozdanie nie podaje.
+
 ### Prawie dziewięćset osób
 
 W 1885 roku do dwóch nauczycieli chodziło 168 dzieci. [16](https://polona.pl/preview/6f2cefa6-f12f-42fd-8521-6de2c7c50a72) W wykazie z 1887 roku stoją przy tej liczbie nazwiska: ewangelik Gustav Kaun i katolik Klemens Steinke. [70](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n91/mode/1up) Kaun pochodził najpewniej z [Biskupnicy](https://adamzorib.github.io/biskupnica/#kaun), gdzie wcześniej uczył inny nauczyciel Kaun. W 1895 roku wieś miała 893 mieszkańców. [37](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) Od kwietnia 1899 roku działała tu poczta. [38](https://archive.org/details/pbc.gda.pl.Nr_013_73999) W sierpniu 1897 roku gmina zebrała 56 marek dla powodzian. [36](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_195_264680)
 
 ### Czternaście sztuk bydła
+
+W 1891 roku młyn miał już dwie turbiny. Woda spadała na nie z wysokości 2,6 metra. Za młynem struga płynęła szybko po żwirze, między olchami. [74](https://archive.org/details/dlibra.bibliotekaelblaska.pl.B3_400.255985311/page/n132)
 
 W październiku 1898 roku ogień zniszczył stodoły i obory właściciela młyna, Ottona Kuchenbeckera. Spłonęły całe zapasy zboża i paszy, maszyny rolnicze i czternaście sztuk bydła. [66](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_246_259307)
 
@@ -163,6 +201,10 @@ Jesienią 1899 roku dwunastoletni syn gospodarza Redmanna przewrócił się na 
 ### Generał
 
 15 sierpnia 1892 roku urodził się w Strzeczonie Walther Nehring, syn właściciela ziemskiego. Rodzice szybko się stąd wyprowadzili, w 1898 roku mieszkali już w Sopocie. Nehring był potem generałem armii hitlerowskich Niemiec i dowodził wojskami pancernymi. [34](https://www.digitale-sammlungen.de/de/view/bsb00016337?page=55) [35](https://archive.org/details/pbc.gda.pl.Nr_036_73081)
+
+### Ciężko ranny
+
+We wrześniu 1914 roku, w pierwszych tygodniach wojny światowej, na liście strat znalazł się sierżant Richard Zander ze Strzeczony. Służył w pułku dragonów, czyli w konnicy, w Saarbrücken. Był ciężko ranny. [82](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS021474_71069217/page/n5) Czy przeżył, nie wiemy.
 
 ## 1918–1945 · Mleko z arszenikiem
 
@@ -240,6 +282,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1 II 1340** — Przywilej dla sześciu braci Schindeman. [5](https://archive.org/details/dlibra.bibliotekaelblaska.pl.10102_300.167990010/page/n11/mode/1up)
 
+**Około 1350** — Młyn w Strzeczonie już stoi. [75](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
 **1352** — Wieś dostaje rycerz Paul Stange. [5](https://archive.org/details/dlibra.bibliotekaelblaska.pl.10102_300.167990010/page/n11/mode/1up)
 
 **18 X 1358** — Nycolaus Steger zostaje sołtysem. [3](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
@@ -270,9 +314,15 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **29 VI 1866** — Strzelec Hahlweg ranny pod Jičínem. [26](https://www.digitale-sammlungen.de/de/view/bsb10000677?page=671)
 
+**6 VIII 1870** — Strzelec Arndt ginie pod Spicheren. [77](https://www.digitale-sammlungen.de/de/view/bsb00070858?page=636)
+
+**27 IX 1876** — Nauczyciel Kaun przemawia w Złotowie. [79](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77302117/page/n1)
+
 **21 I 1884** — Śmiertelna pomyłka u inspektora Bartscha. [30](https://archive.org/details/kpbc.umk.pl.KM_01427_1884_021_151425/page/n2/mode/1up)
 
 **IX 1889** — Fałszywy nauczyciel przyjeżdża z meblami. [33](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72212836/page/n1/mode/1up)
+
+**1892** — Dziesięć osób choruje na tyfus. [80](https://www.digitale-sammlungen.de/de/view/bsb12039332?page=104)
 
 **15 VIII 1892** — Rodzi się Walther Nehring. [34](https://www.digitale-sammlungen.de/de/view/bsb00016337?page=55)
 
@@ -691,6 +741,33 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 73. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
+
+74. [Mittheilungen des Westpreußischen Fischerei-Vereins, t. 3, nr 7–9, luty 1891](https://archive.org/details/dlibra.bibliotekaelblaska.pl.B3_400.255985311/page/n132) · DE  
+   S. 119: młyn w Stretzin, spad 2,6 metra, dwie turbiny. — Odczyt ze skanu · XII 2026
+
+75. [P. Panske, Handfesten der Komturei Schlochau, 1921, nr 27](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) · ŁAC  
+   S. 40–42: przywilej komtura Ludolfa Hakego dla „Heynrichswalde”, bez daty (wydawca kładzie go przy 1350 r.): 114 łanów, sołtys Henning, jezioro wspólne dla wszystkich. — Odczyt ze skanu · XII 2026
+
+76. [G. Schwengel, Apparatus pauper, połowa XVIII wieku, wydanie drukowane](https://polona.pl/preview/76ae15ea-82f7-4f7c-8622-a6cd88bb49ec) · ŁAC  
+   S. 468, hasło Henrichswald (Uniechów): kościół z 1 II 1366, cztery włóki i wolny połów w stawie młyna Stretzin. — Odczyt ze skanu · XII 2026
+
+77. [Historia 1. hanowerskiego pułku piechoty nr 74, załącznik 5](https://www.digitale-sammlungen.de/de/view/bsb00070858?page=636) · DE  
+   Lista poległych 1870/71, 9. kompania, poz. 3: Arndt, urodzony w Stretzin, rana nieznana. — Odczyt ze skanu · XII 2026
+
+78. [Historia 1. hanowerskiego pułku piechoty nr 74](https://www.digitale-sammlungen.de/de/view/bsb00070858?page=103) · DE  
+   S. 76–80: atak 9. kompanii pod Czerwoną Górą, 6 VIII 1870, ze wspomnieniami dowódcy, kapitana von Gabaina. — Sprawdzono ze źródłem · XII 2026
+
+79. [Thorner Zeitung nr 230, 1876](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77302117/page/n1) · DE  
+   Zjazd nauczycieli w Złotowie 27 IX 1876, wystąpienie Kauna ze Stretzin. — Odczyt ze skanu · XII 2026
+
+80. [Das Sanitätswesen des Preussischen Staates während der Jahre 1892, 1893 und 1894, Berlin 1899](https://www.digitale-sammlungen.de/de/view/bsb12039332?page=104) · DE  
+   S. 85–86, tyfus, okręg Marienwerder, 1892: dziesięć zachorowań w Stretzin, zarażenie od człowieka do człowieka. — Sprawdzono ze źródłem · XII 2026
+
+81. [Der Gesellige nr 157, lipiec 1892](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_157_245899/page/n1) · DE  
+   Wiadomość z 6 VII: pryszczyca w stadzie kupca Lazarusa w Stretzin wygasła. — Odczyt ze skanu · XII 2026
+
+82. [Posener Tageblatt nr 419, wrzesień 1914](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS021474_71069217/page/n5) · DE  
+   Lista strat: sierżant Richard Zander ze Stretzin, pułk dragonów nr 7, ciężko ranny. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
