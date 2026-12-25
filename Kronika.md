@@ -214,6 +214,10 @@ Bernhard Hempel, syn właściciela majątku, urodził się w Strzeczonie 19 sie
 
 Trzech chłopaków ze Strzeczony skończyło progimnazjum w Debrznie: Paul Hass w 1898, Bruno Panknin w 1906 i Paul Warnke w 1907 roku. Hass chciał być urzędnikiem w wojsku, a Warnke pracować na poczcie. [84](https://archive.org/details/kpbc.umk.pl.1771_Preusich_Friedland_Konigliches_Progymnasium_zu_1898_001_243522/page/n11) [85](https://archive.org/details/kpbc.umk.pl.1778_Preusich_Friedland_Konigliches_Progymnasium_zu_1906_001_243529/page/n12) [86](https://archive.org/details/kpbc.umk.pl.1780_Preusich_Friedland_Konigliches_Progymnasium_zu_1907_001_243531/page/n12)
 
+### Kupiec od bydła
+
+Na początku 1907 roku majątek Schildberg pod Strzeczoną kupił Max Joseph, handlarz bydła. Zapłacił 300 000 marek. Wcześniej majątek należał do Hugona Bartza. [88](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599108/page/n1) W 1903 roku majątek razem z folwarkiem w Buchowie miał 922 hektary i gorzelnię parową. Właścicielem był wtedy Hermann Buchler. [40](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n181/mode/1up) Teraz zostało 1200 mórg, czyli około 300 hektarów. Gazeta nazwała to resztówką, czyli tym, co zostaje po podziale majątku. [88](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599108/page/n1) Kto dostał pozostałą ziemię, nie wiemy.
+
 ### Ciężko ranny
 
 We wrześniu 1914 roku, w pierwszych tygodniach wojny światowej, na liście strat znalazł się sierżant Richard Zander ze Strzeczony. Służył w pułku dragonów, czyli w konnicy, w Saarbrücken. Był ciężko ranny. [82](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS021474_71069217/page/n5) Czy przeżył, nie wiemy.
@@ -345,6 +349,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1 IV 1899** — Otwarcie poczty. [38](https://archive.org/details/pbc.gda.pl.Nr_013_73999)
 
 **1904** — Pług wyoruje skarb. [1](https://polona.pl/preview/4ba9361c-819e-4c12-b50b-16179b441b72)
+
+**II 1907** — Max Joseph kupuje majątek Schildberg za 300 000 marek. [88](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599108/page/n1)
 
 **2 XI 1921** — Wyrok sądu w Pile. [43](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS021474_71070985/page/n3/mode/1up)
 
@@ -797,6 +803,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 87. [Jahrbücher Johannes Lindenblatts oder Chronik Johannes von der Pusilie, wyd. J. Voigt i F. W. Schubert, Królewiec 1823, lista zamawiających](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=37) · DE  
    S. XXXI: „Die Dorfschule zu Stretzin”. — Odczyt ze skanu · XII 2026
+
+88. [Thorner Zeitung, 3 II 1907](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599108/page/n1) · DE  
+   Krótka wiadomość z Debrzna: handlarz bydła Max Joseph kupił od Hugona Bartza resztówkę („Restgut”) Schildberg, 1200 mórg, za 300 000 marek. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
