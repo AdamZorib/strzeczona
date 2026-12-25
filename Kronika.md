@@ -112,7 +112,7 @@ Tak mapa podpisuje samotne zagrody poza wsią. [27](http://maps.mapywig.org/m/Ge
 
 ### Poczta i myto
 
-W grudniu 1861 roku nową szosą ruszył wóz pocztowy z Człuchowa do Debrzna. W Strzeczonie można było wsiąść. [23](https://www.digitale-sammlungen.de/de/view/bsb10014933?page=318) Od grudnia 1863 roku pobierano tu też opłatę za przejazd. [24](https://archive.org/details/pbc.gda.pl.Nr_47_75012/page/n1/mode/1up)
+W grudniu 1861 roku nową szosą ruszył wóz pocztowy z [Człuchowa](https://adamzorib.github.io/czluchow/) do Debrzna. W Strzeczonie można było wsiąść. [23](https://www.digitale-sammlungen.de/de/view/bsb10014933?page=318) Od grudnia 1863 roku pobierano tu też opłatę za przejazd. [24](https://archive.org/details/pbc.gda.pl.Nr_47_75012/page/n1/mode/1up)
 
 ### Postrzał w obie nogi
 
