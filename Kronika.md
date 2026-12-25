@@ -88,6 +88,12 @@ W Strzeczonie był folwark starosty. W 1663 roku zebrano na nim 330 kop żyta
 
 Prawie czterdzieści lat po wojnie wciąż było widać jej ślady. Jakub Sampolski, dawny sługa Radziwiłłów, postawił dom tam, „gdzie od woyny Szwedckiey zadnego nie było budynku”. W 1696 roku książę potwierdził mu tę własność i dodał dwa puste gospodarstwa, w nagrodę za kilkanaście lat służby. Mógł warzyć piwo i pędzić gorzałkę, ale tylko dla siebie. [14](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
+### Sto młodych dębów
+
+Miasto Debrzno miało przy granicy lasek Below i kawałek ziemi zwany Rehwinkel. Strzeczona też uważała go za swój. W 1721 roku ludzie ze wsi wycięli w Below około stu młodych dębów. Sędziowie i ławnicy z [Człuchowa](https://adamzorib.github.io/czluchow/), Czarnego i Białego Boru wycenili szkodę na 150 guldenów. [70](https://www.digitale-sammlungen.de/de/view/bsb11499112?page=14)
+
+31 stycznia 1739 roku miejski strażnik Christian Redlin przyłapał kilku mieszkańców, jak wynoszą z Rehwinkla gałęzie. Pobili go. Na zamku tłumaczyli, że ten kawałek należy do wsi. Sąd im nie uwierzył. W 1752 roku królewscy komisarze oddali Rehwinkel miastu. [70](https://www.digitale-sammlungen.de/de/view/bsb11499112?page=14)
+
 ### Kościół świętego Wawrzyńca
 
 Kościół o drewnianym szkielecie stoi do dziś i jest zabytkiem. [61](https://pl.wikipedia.org/wiki/Strzeczona) Gazeta podała, że zbudowano go w 1672 roku. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82629) Inne opracowania podają osiemnasty wiek. [61](https://pl.wikipedia.org/wiki/Strzeczona) Do wcześniejszej daty pasuje dawny opis. W latach 1680–1687 kościelny wizytator zastał we wsi drewniany kościół „niedawno pobudowany”, jeszcze niepoświęcony. Ksiądz przyjeżdżał z Debrzna co drugą niedzielę. [15](https://polona.pl/preview/6f2cefa6-f12f-42fd-8521-6de2c7c50a72)
@@ -112,7 +118,7 @@ Tak mapa podpisuje samotne zagrody poza wsią. [27](http://maps.mapywig.org/m/Ge
 
 ### Poczta i myto
 
-W grudniu 1861 roku nową szosą ruszył wóz pocztowy z [Człuchowa](https://adamzorib.github.io/czluchow/) do Debrzna. W Strzeczonie można było wsiąść. [23](https://www.digitale-sammlungen.de/de/view/bsb10014933?page=318) Od grudnia 1863 roku pobierano tu też opłatę za przejazd. [24](https://archive.org/details/pbc.gda.pl.Nr_47_75012/page/n1/mode/1up)
+W grudniu 1861 roku nową szosą ruszył wóz pocztowy z Człuchowa do Debrzna. W Strzeczonie można było wsiąść. [23](https://www.digitale-sammlungen.de/de/view/bsb10014933?page=318) Od grudnia 1863 roku pobierano tu też opłatę za przejazd. [24](https://archive.org/details/pbc.gda.pl.Nr_47_75012/page/n1/mode/1up)
 
 ### Postrzał w obie nogi
 
@@ -250,6 +256,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **28 X 1696** — Ziemia dla Jakuba Sampolskiego. [14](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
+**1721** — Sto młodych dębów z lasu miasta. [70](https://www.digitale-sammlungen.de/de/view/bsb11499112?page=14)
+
 **1823** — 338 mieszkańców. [19](https://www.digitale-sammlungen.de/de/view/bsb10000948?page=404)
 
 **1 IX 1861** — List Kauna w berlińskiej reklamie. [22](https://www.digitale-sammlungen.de/de/view/bsb10486308?page=588)
@@ -365,7 +373,7 @@ W niemieckich wykazach szukaj zestawu *Stretzin, Kreis Schlochau*. Spotyka się
 
 W 1910 roku Strzeczona miała własny urząd stanu cywilnego. Ewangelicy i katolicy należeli do parafii w Debrznie, tak samo jak w 1868 roku. [40](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) [26](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n229/mode/1up) Już w 1789 roku tutejszy kościół był filią katolickiej parafii w Debrznie. [18](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=156) Metryk trzeba więc szukać właśnie tam.
 
-Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [70](https://adamzorib.github.io/czarne/przodkowie.html)
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [71](https://adamzorib.github.io/czarne/przodkowie.html)
 
 ### Co warto odnaleźć w domowych zbiorach?
 
@@ -668,7 +676,10 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 69. [M. Rademacher, Deutsche Verwaltungsgeschichte, wykaz gmin](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) · DE  
    Mieszkańcy gminy Stretzin: 1925: 859, 1933: 932, 1939: 903. — Sprawdzono ze źródłem · XII 2026
 
-70. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+70. [P. Brennecke, Urkunden der Stadt Pr. Friedland aus den Jahren 1650–1750, program progimnazjum, 1886](https://www.digitale-sammlungen.de/de/view/bsb11499112?page=14) · DE  
+   S. 14–15: spory miasta ze Strzeczoną i Rozworami o łąki, las Below i Rehwinkel, 1717–1752. — Odczyt ze skanu · XII 2026
+
+71. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
