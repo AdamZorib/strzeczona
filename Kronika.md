@@ -4,7 +4,7 @@ Kronika lokalna wsi w gminie Rzeczenica. Kopia tekstu strony, utworzona skryptem
 
 ## Do 1454 · Prawo do targu
 
-Strzeczona leży cztery kilometry na północ od Debrzna, tam gdzie schodzą się drogi z Debrzna, Barkowa, Uniechowa i [Słupi](https://adamzorib.github.io/slupia/). [44](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2469_Pr_Friedland_1938.jpg) Do 1945 roku nazywała się Stretzin. Nazwa jest starsza niż pierwszy przywilej. Już w 1340 roku pisarz z Malborka zanotował ją jako „Tstrezcino”. [5](https://archive.org/details/dlibra.bibliotekaelblaska.pl.10102_300.167990010/page/n11/mode/1up)
+Strzeczona leży cztery kilometry na północ od [Debrzna](https://adamzorib.github.io/debrzno/), tam gdzie schodzą się drogi z Debrzna, Barkowa, Uniechowa i [Słupi](https://adamzorib.github.io/slupia/). [44](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2469_Pr_Friedland_1938.jpg) Do 1945 roku nazywała się Stretzin. Nazwa jest starsza niż pierwszy przywilej. Już w 1340 roku pisarz z Malborka zanotował ją jako „Tstrezcino”. [5](https://archive.org/details/dlibra.bibliotekaelblaska.pl.10102_300.167990010/page/n11/mode/1up)
 
 ### Garnuszek pełen srebra
 
@@ -419,7 +419,7 @@ W latach sześćdziesiątych XIX wieku mieszkały tu 33 osoby. [26](https://arc
 
 Zimą 1970 roku i tam listonosz jeździł saniami. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70452)
 
-**Kroniki okolicy** [Słupia](https://adamzorib.github.io/slupia/) · [Barkowo](https://adamzorib.github.io/barkowo/) · [Myśligoszcz](https://adamzorib.github.io/mysligoszcz/) · [Chrząstowo](https://adamzorib.github.io/chrzastowo/) · [Uniechów](https://adamzorib.github.io/uniechow/) · [Mosiny](https://adamzorib.github.io/mosiny/) · [Nowe Gronowo](https://adamzorib.github.io/nowe-gronowo/) · [Rozwory](https://adamzorib.github.io/rozwory/) · [Biskupnica](https://adamzorib.github.io/biskupnica/) · [Bińcze](https://adamzorib.github.io/bincze/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+**Kroniki okolicy** [Słupia](https://adamzorib.github.io/slupia/) · [Debrzno](https://adamzorib.github.io/debrzno/) · [Barkowo](https://adamzorib.github.io/barkowo/) · [Myśligoszcz](https://adamzorib.github.io/mysligoszcz/) · [Chrząstowo](https://adamzorib.github.io/chrzastowo/) · [Uniechów](https://adamzorib.github.io/uniechow/) · [Mosiny](https://adamzorib.github.io/mosiny/) · [Nowe Gronowo](https://adamzorib.github.io/nowe-gronowo/) · [Rozwory](https://adamzorib.github.io/rozwory/) · [Biskupnica](https://adamzorib.github.io/biskupnica/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Spacer po Strzeczonie z mapy
 
