@@ -120,6 +120,12 @@ Zwarta wieś na północ od Debrzna. Jasny pas to płótno pod pociętym arkusze
 
 Tak mapa podpisuje samotne zagrody poza wsią. [28](http://maps.mapywig.org/m/German_maps/series/100K_KDR_Generalstabskarte/600dpi/KDR100_160_Friedland_i._Westpr._nnvmklZ_BN_Sygn.ZZK_S-4_547.jpg)
 
+### Książka z Królewca
+
+W 1823 roku wydrukowano w Królewcu starą kronikę o Krzyżakach i ich wojnach. Na początku książki jest lista tych, którzy ją zamówili. Stoi na niej „Die Dorfschule zu Stretzin”, czyli szkoła wiejska w Strzeczonie. [87](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=37) Ponad czterysta lat wcześniej tutejsi uczniowie dostali od wielkiego mistrza pół wiardunku. Teraz mogli poczytać o jego wojnach.
+
+Wiejskich szkół jest na tej liście pięćdziesiąt dziewięć. [87](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=37) [Czterdzieści trzy](https://adamzorib.github.io/czarne/szkoly.html#kronika1823) to najpewniej wsie z naszego portalu. Kto zdecydował o zakupie i kto zapłacił, nie wiemy.
+
 ### Pan Kaun poleca
 
 1 września 1861 roku berlińska gazeta wydrukowała list właściciela ziemskiego Kauna. Jego żona cierpiała na żołądek. Pomógł jej ekstrakt słodowy z browaru Hoffa, prosi więc o następne dwa pudełka. Pyta też, czy przetrwają podróż w takim upale. [23](https://www.digitale-sammlungen.de/de/view/bsb10486308?page=588) Była to reklama. Czy list był prawdziwy, nie da się już sprawdzić.
@@ -313,6 +319,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1721** — Sto młodych dębów z lasu miasta. [72](https://www.digitale-sammlungen.de/de/view/bsb11499112?page=14)
 
 **1823** — 338 mieszkańców. [20](https://www.digitale-sammlungen.de/de/view/bsb10000948?page=404)
+
+**1823** — Szkoła w Strzeczonie zamawia kronikę wydaną w Królewcu. [87](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=37)
 
 **1 IX 1861** — List Kauna w berlińskiej reklamie. [23](https://www.digitale-sammlungen.de/de/view/bsb10486308?page=588)
 
@@ -786,6 +794,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 86. [Program progimnazjum w Debrznie (Pr. Friedland), 1907](https://archive.org/details/kpbc.umk.pl.1780_Preusich_Friedland_Konigliches_Progymnasium_zu_1907_001_243531/page/n12) · DE  
    S. 13: absolwenci ze świadectwem dojrzałości do obersekundy, rok szkolny 1906/07. — Odczyt ze skanu · XII 2026
+
+87. [Jahrbücher Johannes Lindenblatts oder Chronik Johannes von der Pusilie, wyd. J. Voigt i F. W. Schubert, Królewiec 1823, lista zamawiających](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=37) · DE  
+   S. XXXI: „Die Dorfschule zu Stretzin”. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
