@@ -176,9 +176,9 @@ Wiadomość z gazety toruńskiej z 25 stycznia 1884 roku. [30](https://archiv
 
 ### Nauczyciel, którego nie było
 
-Johannes Müller z Debrzna nie skończył seminarium nauczycielskiego. Powiedział jednak leśniczemu z [Polnicy](https://adamzorib.github.io/polnica/), że zdał egzamin i dostał posadę w Strzeczonie. 2 września 1889 roku ożenił się z jego osiemnastoletnią córką. Kilka dni później młodzi pojechali tu z meblami i pościelą. We wsi nikt o nowym nauczycielu nie słyszał. Obie posady były zajęte. [32](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81703079/page/n2/mode/1up) [33](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72212836/page/n1/mode/1up)
+Johannes Müller z Debrzna nie skończył seminarium nauczycielskiego. Powiedział jednak leśniczemu z Polnicy, że zdał egzamin i dostał posadę w Strzeczonie. 2 września 1889 roku ożenił się z jego osiemnastoletnią córką. Kilka dni później młodzi pojechali tu z meblami i pościelą. We wsi nikt o nowym nauczycielu nie słyszał. Obie posady były zajęte. [32](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81703079/page/n2/mode/1up) [33](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72212836/page/n1/mode/1up)
 
-Müller pokazał wtedy fałszywe pisma o innych posadach, w końcu aż nad Renem. Potem uciekł do Ameryki, wrócił i sam zgłosił się do prokuratora. W marcu 1890 roku sąd w Chojnicach przekazał sprawę sądowi przysięgłych. [32](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81703079/page/n2/mode/1up) [33](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72212836/page/n1/mode/1up) Wyroku nie znaleźliśmy.
+Müller pokazał wtedy fałszywe pisma o innych posadach, w końcu aż nad Renem. Potem uciekł do Ameryki, wrócił i sam zgłosił się do prokuratora. W marcu 1890 roku sąd w Chojnicach przekazał sprawę sądowi przysięgłych. [32](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81703079/page/n2/mode/1up) [33](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72212836/page/n1/mode/1up) W czerwcu dostał cztery lata ciężkiego więzienia. Wyrok opisuje [kronika Polnicy](https://adamzorib.github.io/polnica/#oszust).
 
 ![Posada, której nie było](assets/oszust1890.webp)
 
