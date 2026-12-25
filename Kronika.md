@@ -4,7 +4,7 @@ Kronika lokalna wsi w gminie Rzeczenica. Kopia tekstu strony, utworzona skryptem
 
 ## Do 1454 · Prawo do targu
 
-Strzeczona leży cztery kilometry na północ od [Debrzna](https://adamzorib.github.io/debrzno/), tam gdzie schodzą się drogi z Debrzna, Barkowa, Uniechowa i [Słupi](https://adamzorib.github.io/slupia/). [46](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2469_Pr_Friedland_1938.jpg) Do 1945 roku nazywała się Stretzin. Nazwa jest starsza niż pierwszy przywilej. Już w 1340 roku pisarz z Malborka zanotował ją jako „Tstrezcino”. [5](https://archive.org/details/dlibra.bibliotekaelblaska.pl.10102_300.167990010/page/n11/mode/1up)
+Strzeczona leży cztery kilometry na północ od Debrzna, tam gdzie schodzą się drogi z Debrzna, Barkowa, Uniechowa i [Słupi](https://adamzorib.github.io/slupia/). [46](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2469_Pr_Friedland_1938.jpg) Do 1945 roku nazywała się Stretzin. Nazwa jest starsza niż pierwszy przywilej. Już w 1340 roku pisarz z Malborka zanotował ją jako „Tstrezcino”. [5](https://archive.org/details/dlibra.bibliotekaelblaska.pl.10102_300.167990010/page/n11/mode/1up)
 
 ### Garnuszek pełen srebra
 
@@ -184,6 +184,10 @@ Müller pokazał wtedy fałszywe pisma o innych posadach, w końcu aż nad Ren
 
 Sprawozdanie z sądu w gazecie z 14 marca 1890 roku. [33](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72212836/page/n1/mode/1up)
 
+### Msza dla sąsiadów
+
+W piątek 24 kwietnia 1891 roku władze zamknęły stary kościół katolicki w [Debrznie](https://adamzorib.github.io/debrzno/). Wcześniej obejrzał go budowniczy powiatowy. Dwa dni później, w niedzielę, katolicy z miasta mieli mszę w Strzeczonie. [89](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_097_245541/page/n2)
+
 ### Rok dwóch chorób
 
 W 1892 roku chorowały zwierzęta i ludzie. Bydło i owce kupca Lazarusa miały pryszczycę. Na początku lipca zaraza w jego stadzie już wygasła. [81](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_157_245899/page/n1)
@@ -339,6 +343,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **21 I 1884** — Śmiertelna pomyłka u inspektora Bartscha. [30](https://archive.org/details/kpbc.umk.pl.KM_01427_1884_021_151425/page/n2/mode/1up)
 
 **IX 1889** — Fałszywy nauczyciel przyjeżdża z meblami. [33](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72212836/page/n1/mode/1up)
+
+**26 IV 1891** — Katolicy z Debrzna mają mszę w Strzeczonie. [89](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_097_245541/page/n2)
 
 **1892** — Dziesięć osób choruje na tyfus. [80](https://www.digitale-sammlungen.de/de/view/bsb12039332?page=104)
 
@@ -806,6 +812,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 88. [Thorner Zeitung, 3 II 1907](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599108/page/n1) · DE  
    Krótka wiadomość z Debrzna: handlarz bydła Max Joseph kupił od Hugona Bartza resztówkę („Restgut”) Schildberg, 1200 mórg, za 300 000 marek. — Odczyt ze skanu · XII 2026
+
+89. [„Der Gesellige”, Grudziądz, nr 97, 1891](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_097_245541/page/n2) · DE  
+   Wiadomość z Debrzna z 26 kwietnia: msza dla katolików z Debrzna w Strzeczonie — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
