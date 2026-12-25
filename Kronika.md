@@ -90,7 +90,7 @@ Prawie czterdzieści lat po wojnie wciąż było widać jej ślady. Jakub Sampol
 
 ### Sto młodych dębów
 
-Miasto Debrzno miało przy granicy lasek Below i kawałek ziemi zwany Rehwinkel. Strzeczona też uważała go za swój. W 1721 roku ludzie ze wsi wycięli w Below około stu młodych dębów. Sędziowie i ławnicy z [Człuchowa](https://adamzorib.github.io/czluchow/), Czarnego i Białego Boru wycenili szkodę na 150 guldenów. [70](https://www.digitale-sammlungen.de/de/view/bsb11499112?page=14)
+Miasto Debrzno miało przy granicy lasek Below i kawałek ziemi zwany Rehwinkel. Strzeczona też uważała go za swój. W 1721 roku ludzie ze wsi wycięli w Below około stu młodych dębów. Sędziowie i ławnicy z [Człuchowa](https://adamzorib.github.io/czluchow/), Czarnego i [Białego Boru](https://adamzorib.github.io/bialy-bor/) wycenili szkodę na 150 guldenów. [70](https://www.digitale-sammlungen.de/de/view/bsb11499112?page=14)
 
 31 stycznia 1739 roku miejski strażnik Christian Redlin przyłapał kilku mieszkańców, jak wynoszą z Rehwinkla gałęzie. Pobili go. Na zamku tłumaczyli, że ten kawałek należy do wsi. Sąd im nie uwierzył. W 1752 roku królewscy komisarze oddali Rehwinkel miastu. [70](https://www.digitale-sammlungen.de/de/view/bsb11499112?page=14)
 
