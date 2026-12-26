@@ -579,7 +579,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | Rok | Osoby | Co policzono |
 |---|---|---|
 | 1823 | 338 | Osobno młyn, 6 osób. [20](https://www.digitale-sammlungen.de/de/view/bsb10000948?page=404) |
-| przed 1867 | 675 | Sama wieś. 551 ewangelików, 115 katolików. Osobno młyn, 33 osoby. Druk z 1868 roku. [27](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n229/mode/1up) |
+| 1864 | 675 | Sama wieś. 551 ewangelików, 115 katolików. Osobno młyn, 33 osoby. Druk z 1868 roku. [27](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n229/mode/1up) |
 | 1867 | 792 | Cała gmina. [69](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) |
 | 1871 | 810 | Cała gmina, 89 domów. 635 ewangelików, 168 katolików, 7 Żydów. [69](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) |
 | 1885 | 836 | 93 domy. 663 ewangelików, 163 katolików, 9 Żydów, 1 inna osoba. [31](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=176) |
