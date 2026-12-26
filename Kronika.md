@@ -366,6 +366,10 @@ Bolesław Neska, późniejszy sołtys, przyjechał z Kieleckiego. Nie wszyscy n
 
 Nie wszyscy przyjechali z wyboru. We wrześniu 1947 roku obok 113 rodzin polskich mieszkały tu 23 ukraińskie, wysiedlone z południowego wschodu w [akcji „Wisła”](https://adamzorib.github.io/czarne/slownik.html#akcja). [67](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
 
+### Kto miał młyn
+
+W marcu 1947 roku dziennik urzędowy ze Szczecina wydrukował wykaz przedsiębiorstw, które przechodziły na własność państwa. Jest tam młyn wodny w Strzeczonie, a przy nim „Zühl Erich”. [139](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038538_106406085/page/n59/mode/1up) W 1900 roku ogłoszenie z młyna podpisał H. Sültz. [98](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_081_260180/page/n10) Może „Zühl” to przekręcony Sültz, ale to tylko domysł.
+
 ### Własna gmina
 
 Po wojnie Strzeczona była siedzibą gminy. Należały do niej tylko Barkowo, Myśligoszcz, Słupia, Uniechów i sama Strzeczona. Żadna gmina w powiecie nie miała mniej gromad. [49](https://polona.pl/preview/99632b29-96ee-4580-bfce-e6edf7f204bb) [48](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1993-tom-2/slupskie_studia_historyczne-r1993-t2-s155-162.pdf)
@@ -539,6 +543,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **24 II 1945** — Wieś zajmuje radziecka 19. armia. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236)
 
 **25 II 1945** — Radziecki korpus pancerny pod wsią. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3324)
+
+**15 III 1947** — Młyn wodny na wykazie przedsiębiorstw, które przejmuje państwo. [139](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038538_106406085/page/n59/mode/1up)
 
 **14 IX 1947** — 113 rodzin polskich i 23 ukraińskie. [67](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
 
@@ -1146,6 +1152,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 138. [Deutsche Tageszeitung, 14 I 1914](https://www.deutsche-digitale-bibliothek.de/newspaper/item/246BNXZO5MCFJPKPQB4C4JU24Q6UZKFA?issuepage=13) · DE  
    S. 13: A. Zander ze Stretzin kupuje Babusch od Fenglera. — Tekst rozpoznany maszynowo · XII 2026
+
+139. [Szczeciński Dziennik Wojewódzki, nr 5, 15 III 1947](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038538_106406085/page/n59/mode/1up) · PL  
+   Poz. 33, wykaz przedsiębiorstw przechodzących na własność Państwa. S. 158, nr 4163: młyn wodny, Strzeczona, Zühl Erich. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
