@@ -202,6 +202,10 @@ Sprawozdanie z sądu w gazecie z 14 marca 1890 roku. [33](https://archive.or
 
 W piątek 24 kwietnia 1891 roku władze zamknęły stary kościół katolicki w [Debrznie](https://adamzorib.github.io/debrzno/). Wcześniej obejrzał go budowniczy powiatowy. Dwa dni później, w niedzielę, katolicy z miasta mieli mszę w Strzeczonie. [89](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_097_245541/page/n2)
 
+### Kaun w sądzie
+
+W maju 1891 roku urzędowa gazeta podała skład nowego sądu rozjemczego w Człuchowie. Rozstrzygał on spory o renty dla starych i niezdolnych do pracy robotników. Zasiadali w nim ławnicy: dziesięciu od pracodawców i dziesięciu od ubezpieczonych. [130](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XTOSVX7KZDNPQ22WN5V4CX5E4AWPTRWG?issuepage=7) Pracodawców reprezentował między innymi Albert Kaun, właściciel dóbr w Strzeczonie. [130](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XTOSVX7KZDNPQ22WN5V4CX5E4AWPTRWG?issuepage=7) Najpewniej ten sam Albert Kaun od 1884 roku stał na czele wiejskiej kasy. [108](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BMMWOQMW5W4OVSOHLVO3JL6ET6CFFGII?issuepage=15) Czy to on trzydzieści lat wcześniej był w reklamie słodu, nie wiemy.
+
 ### Rok dwóch chorób
 
 W 1892 roku chorowały zwierzęta i ludzie. Bydło i owce kupca Lazarusa miały pryszczycę. Na początku lipca zaraza w jego stadzie już wygasła. [81](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_157_245899/page/n1)
@@ -453,6 +457,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **IX 1889** — Fałszywy nauczyciel przyjeżdża z meblami. [33](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72212836/page/n1/mode/1up)
 
 **26 IV 1891** — Katolicy z Debrzna mają mszę w Strzeczonie. [89](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_097_245541/page/n2)
+
+**V 1891** — Albert Kaun jest ławnikiem w sądzie do spraw rent. [130](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XTOSVX7KZDNPQ22WN5V4CX5E4AWPTRWG?issuepage=7)
 
 **1892** — Dziesięć osób choruje na tyfus. [80](https://www.digitale-sammlungen.de/de/view/bsb12039332?page=104)
 
@@ -1073,6 +1079,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 129. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 29 IX 2006](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81635) · PL  
    S. 12: wiejskie dożynki w Strzeczonie, pokaz mody młodzieży. — Tekst rozpoznany maszynowo · XII 2026
+
+130. [Deutscher Reichsanzeiger, 12 V 1891](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XTOSVX7KZDNPQ22WN5V4CX5E4AWPTRWG?issuepage=7) · DE  
+   S. 7: ławnicy sądu do spraw rent w Człuchowie, wśród nich Albert Kaun ze Strzeczony. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
