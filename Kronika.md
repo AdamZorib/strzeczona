@@ -90,6 +90,12 @@ Wieś i folwark po wojnie szwedzkiej. Fragment złożony z dwóch stron druku.
 
 W Strzeczonie był folwark starosty. W 1663 roku zebrano na nim 330 kop żyta. [13](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2) Pracowali tu także obcy. Umowa z 1696 roku kazała gospodarzom z Barkowa zorać i obsiać dla folwarku po trzy morgi oziminy i trzy zboża jarego, zebrać plon, a przez trzy dni kosić i grabić łąki. [14](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
+### Kościół świętego Wawrzyńca
+
+Kościół o drewnianym szkielecie stoi do dziś i jest zabytkiem. [63](https://pl.wikipedia.org/wiki/Strzeczona) Gazeta podała, że zbudowano go w 1672 roku. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82629) Inne opracowania podają osiemnasty wiek. [63](https://pl.wikipedia.org/wiki/Strzeczona) Do wcześniejszej daty pasuje dawny opis. W latach 1680–1687 kościelny wizytator zastał we wsi drewniany kościół „niedawno pobudowany”, jeszcze niepoświęcony. Ksiądz przyjeżdżał z Debrzna co drugą niedzielę. [16](https://polona.pl/preview/6f2cefa6-f12f-42fd-8521-6de2c7c50a72)
+
+Obok kościoła stoi drewniana dzwonnica z dziewiętnastego wieku. W 2010 roku budynek był świeżo po remoncie. Na odnowienie czekały jeszcze ambona, chrzcielnica i wieża. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82629)
+
 ### Dom na pustym miejscu
 
 Prawie czterdzieści lat po wojnie ze Szwedami wciąż było widać jej ślady. Jakub Sampolski, dawny sługa Radziwiłłów, postawił dom tam, „gdzie od woyny Szwedckiey zadnego nie było budynku”. W 1696 roku książę potwierdził mu tę własność i dodał dwa puste gospodarstwa, w nagrodę za kilkanaście lat służby. Mógł warzyć piwo i pędzić gorzałkę, ale tylko dla siebie. [15](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
@@ -99,12 +105,6 @@ Prawie czterdzieści lat po wojnie ze Szwedami wciąż było widać jej ślady. 
 Miasto Debrzno miało przy granicy lasek Below i kawałek ziemi zwany Rehwinkel. Strzeczona też uważała go za swój. W 1721 roku ludzie ze wsi wycięli w Below około stu młodych dębów. Sędziowie i ławnicy z [Człuchowa](https://adamzorib.github.io/czluchow/), Czarnego i [Białego Boru](https://adamzorib.github.io/bialy-bor/) wycenili szkodę na 150 guldenów. [72](https://www.digitale-sammlungen.de/de/view/bsb11499112?page=14)
 
 31 stycznia 1739 roku miejski strażnik Christian Redlin przyłapał kilku mieszkańców, jak wynoszą z Rehwinkla gałęzie. Pobili go. Na zamku tłumaczyli, że ten kawałek należy do wsi. Sąd im nie uwierzył. W 1752 roku królewscy komisarze oddali Rehwinkel miastu. [72](https://www.digitale-sammlungen.de/de/view/bsb11499112?page=14)
-
-### Kościół świętego Wawrzyńca
-
-Kościół o drewnianym szkielecie stoi do dziś i jest zabytkiem. [63](https://pl.wikipedia.org/wiki/Strzeczona) Gazeta podała, że zbudowano go w 1672 roku. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82629) Inne opracowania podają osiemnasty wiek. [63](https://pl.wikipedia.org/wiki/Strzeczona) Do wcześniejszej daty pasuje dawny opis. W latach 1680–1687 kościelny wizytator zastał we wsi drewniany kościół „niedawno pobudowany”, jeszcze niepoświęcony. Ksiądz przyjeżdżał z Debrzna co drugą niedzielę. [16](https://polona.pl/preview/6f2cefa6-f12f-42fd-8521-6de2c7c50a72)
-
-Obok kościoła stoi drewniana dzwonnica z dziewiętnastego wieku. W 2010 roku budynek był świeżo po remoncie. Na odnowienie czekały jeszcze ambona, chrzcielnica i wieża. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82629)
 
 ## 1772–1871 · Przystanek przy szosie
 
@@ -200,6 +200,10 @@ Wiadomość z gazety toruńskiej z 25 stycznia 1884 roku. [30](https://archiv
 
 W marcu 1920 roku powstała nowa. W zarządzie zasiadł nauczyciel Walter Nitz. [114](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3Z5BW3ETSUGVXVRU7C6TYDKY5UIEQR2T?issuepage=43) Po jedenastu latach, 28 marca 1931 roku, członkowie rozwiązali i tę kasę. [117](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Z5NRFGUA3Z53CBFIEGLZHCJINIBCBLM6?issuepage=16) Dlaczego, urzędowa gazeta nie podaje.
 
+### Razem po nawozy
+
+24 stycznia 1889 roku zebrało się towarzystwo rolnicze z Człuchowa. Rolników postanowiono podzielić na dziesięć małych związków. Każdy miał razem kupować ziarno do siewu i sztuczne nawozy. Strzeczona trafiła do jednego z [Barkowem](https://adamzorib.github.io/barkowo/) i [Uniechowem](https://adamzorib.github.io/uniechow/). Przewodniczył Kaun z Barkowa, a zastępował go Hennecke z Uniechowa. [136](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84926)
+
 ### Nauczyciel, którego nie było
 
 Johannes Müller z Debrzna nie skończył seminarium nauczycielskiego. Powiedział jednak leśniczemu z Polnicy, że zdał egzamin i dostał posadę w Strzeczonie. 2 września 1889 roku ożenił się z jego osiemnastoletnią córką. Kilka dni później młodzi pojechali tu z meblami i pościelą. We wsi nikt o nowym nauczycielu nie słyszał. Obie posady były zajęte. [32](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81703079/page/n2/mode/1up) [33](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72212836/page/n1/mode/1up)
@@ -264,6 +268,10 @@ Po polsku: mój wiatrak holenderski. Stretzin to dawna nazwa Strzeczony. [97](ht
 
 W kwietniu 1900 roku H. Sültz szukał młynarza do stałej pracy. Podpisał się „Stretziner Mühle”, czyli młyn w Strzeczonie. [98](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_081_260180/page/n10) Czy pisał o wiatraku, czy o młynie wodnym, nie wiadomo. Nie wiemy też, czy i komu sprzedał wiatrak.
 
+### Mokre łąki
+
+W grudniu 1899 roku dzierżawcy łąk z czterech wsi spotkali się w [Dębnicy](https://adamzorib.github.io/debnica/). Byli wśród nich ludzie ze Strzeczony. Naradę prowadził urzędnik z Kwidzyna. Chodziło o osuszenie łąk. Młyn w [Chrząstowie](https://adamzorib.github.io/chrzastowo/#lakimlyn) musiał z tego powodu zniknąć, a młynarz miał dostać 7000 marek. Połowę kosztów brało na siebie państwo. [137](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_293_259537/page/n4)
+
 ### Lekcja przy armatach
 
 17 września 1900 roku szkoła w Strzeczonie odwołała lekcje. Pod [Debrznem](https://adamzorib.github.io/debrzno/) odbywały się wielkie manewry i dzieci mogły pójść je oglądać. [90](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_220_260897/page/n4)
@@ -291,6 +299,10 @@ Otto Zander ze Strzeczony uczył się na weterynarza w Hanowerze. W grudniu 19
 ### Podpalona stodoła
 
 Pod koniec sierpnia 1913 roku w nocy spłonęła stodoła Th. Panknina na wybudowaniach pod Strzeczoną. Były w niej maszyny i zboże. Zginęło czterdzieści świń i dwadzieścia owiec. Według gazety było to podpalenie. [113](https://www.deutsche-digitale-bibliothek.de/newspaper/item/O3YAGC7H4R6VWUV7AVJPLHRKF6DIIMCO?issuepage=14) Kto to zrobił, nie wiemy.
+
+### Zander kupuje majątek
+
+W styczniu 1914 roku gazeta podała, że rolnik A. Zander ze Strzeczony kupił majątek Babusch pod [Debrznem](https://adamzorib.github.io/debrzno/#babusch1864). Miał 530 mórg, czyli ponad 130 hektarów, i kosztował 360 000 marek. Wcześniej Zander mieszkał w Barkowie. [138](https://www.deutsche-digitale-bibliothek.de/newspaper/item/246BNXZO5MCFJPKPQB4C4JU24Q6UZKFA?issuepage=13) Czy był krewnym weterynarza Ottona, nie wiemy.
 
 ### Ciężko ranny
 
@@ -348,6 +360,12 @@ W 1939 roku gmina miała 904 mieszkańców, razem z majątkiem Schildberg i 
 
 ## Od 1945 · „Ci, co zostali, polubili nasze strony”
 
+### Kto został
+
+Bolesław Neska, późniejszy sołtys, przyjechał z Kieleckiego. Nie wszyscy nowi mieszkańcy wytrzymali. „Dużo ludzi uciekło z powrotem do swoich rodzinnych stron”, mówił Neska. „Porzucili gospodarki. Ale ci, co zostali, polubili nasze strony”. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65710) On sam przyjechał w 1945 roku jako szesnastolatek, a sołtysem był od 1957 roku. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3993) Prowadził też kółko rolnicze, które kupowało wspólne traktory. Gazeta nazwała go gospodarzem na dwóch zagrodach. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68708) W 1957 roku, na początku, miał pod sobą 120 gospodarstw. „Jak chciałem obejść swoje sołectwo, to musiałem jechać autobusem, i to z dwiema przesiadkami!” [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3993)
+
+Nie wszyscy przyjechali z wyboru. We wrześniu 1947 roku obok 113 rodzin polskich mieszkały tu 23 ukraińskie, wysiedlone z południowego wschodu w [akcji „Wisła”](https://adamzorib.github.io/czarne/slownik.html#akcja). [67](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
+
 ### Własna gmina
 
 Po wojnie Strzeczona była siedzibą gminy. Należały do niej tylko Barkowo, Myśligoszcz, Słupia, Uniechów i sama Strzeczona. Żadna gmina w powiecie nie miała mniej gromad. [49](https://polona.pl/preview/99632b29-96ee-4580-bfce-e6edf7f204bb) [48](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1993-tom-2/slupskie_studia_historyczne-r1993-t2-s155-162.pdf)
@@ -357,12 +375,6 @@ Po wojnie Strzeczona była siedzibą gminy. Należały do niej tylko Barkowo, My
 Pięć gromad w dzienniku urzędowym, z polskimi i niemieckimi nazwami. [49](https://polona.pl/preview/99632b29-96ee-4580-bfce-e6edf7f204bb)
 
 Jesienią 1954 roku gminę zniesiono, a Strzeczona została siedzibą [gromady](https://adamzorib.github.io/czarne/slownik.html#gromada). Należała do niej jeszcze tylko [Słupia](https://adamzorib.github.io/slupia/). [100](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773) Przetrwała siedem lat. Z początkiem 1962 roku zniesiono gromady Strzeczona i [Cierznie](https://adamzorib.github.io/cierznie/), a w ich miejsce powstała gromada [Debrzno](https://adamzorib.github.io/debrzno/). [48](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1993-tom-2/slupskie_studia_historyczne-r1993-t2-s155-162.pdf)
-
-### Kto został
-
-Bolesław Neska, późniejszy sołtys, przyjechał z Kieleckiego. Nie wszyscy nowi mieszkańcy wytrzymali. „Dużo ludzi uciekło z powrotem do swoich rodzinnych stron”, mówił Neska. „Porzucili gospodarki. Ale ci, co zostali, polubili nasze strony”. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65710) On sam przyjechał w 1945 roku jako szesnastolatek, a sołtysem był od 1957 roku. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3993) Prowadził też kółko rolnicze, które kupowało wspólne traktory. Gazeta nazwała go gospodarzem na dwóch zagrodach. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68708) W 1957 roku, na początku, miał pod sobą 120 gospodarstw. „Jak chciałem obejść swoje sołectwo, to musiałem jechać autobusem, i to z dwiema przesiadkami!” [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3993)
-
-Nie wszyscy przyjechali z wyboru. We wrześniu 1947 roku obok 113 rodzin polskich mieszkały tu 23 ukraińskie, wysiedlone z południowego wschodu w [akcji „Wisła”](https://adamzorib.github.io/czarne/slownik.html#akcja). [67](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
 
 ### Cegła za darmo
 
@@ -474,6 +486,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **31 I 1884** — Powstaje wiejska kasa pożyczkowa. [108](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BMMWOQMW5W4OVSOHLVO3JL6ET6CFFGII?issuepage=15)
 
+**24 I 1889** — Rolnicy z trzech wsi mają razem kupować nawozy. [136](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84926)
+
 **IX 1889** — Fałszywy nauczyciel przyjeżdża z meblami. [33](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72212836/page/n1/mode/1up)
 
 **26 IV 1891** — Katolicy z Debrzna mają mszę w Strzeczonie. [89](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_097_245541/page/n2)
@@ -492,6 +506,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **31 X 1899** — Ogłoszenie o sprzedaży wiatraka. [97](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_256_259500/page/n6)
 
+**XII 1899** — Narada o osuszeniu łąk. [137](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_293_259537/page/n4)
+
 **17 IX 1900** — Szkoła odwołuje lekcje z powodu manewrów. [90](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_220_260897/page/n4)
 
 **XII 1900** — Ogłoszenie o sprzedaży ziemi pani Lazarus. [99](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_300_260991/page/n7)
@@ -504,11 +520,13 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **VIII 1913** — Płonie stodoła Panknina. [113](https://www.deutsche-digitale-bibliothek.de/newspaper/item/O3YAGC7H4R6VWUV7AVJPLHRKF6DIIMCO?issuepage=14)
 
+**I 1914** — Gazeta: A. Zander kupuje majątek Babusch. [138](https://www.deutsche-digitale-bibliothek.de/newspaper/item/246BNXZO5MCFJPKPQB4C4JU24Q6UZKFA?issuepage=13)
+
 **1914–1919** — Listy strat z wojny. Przy 28 nazwiskach słowo „nie żyje”. [91](https://doi.org/10.5281/zenodo.18330751)
 
 **9 III 1920** — Statut nowej kasy. [114](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3Z5BW3ETSUGVXVRU7C6TYDKY5UIEQR2T?issuepage=43)
 
-**2 XI 1921** — Wyrok sądu w Pile. [43](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS021474_71070985/page/n3/mode/1up)
+**29 X 1921** — Wyrok sądu w Pile. [115](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GRNKCNIDPWTFJ7BRDEPMKO4SLBPXCIIJ?issuepage=3)
 
 **1 V 1927** — 126 uczniów. [44](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n85/mode/1up)
 
@@ -1119,6 +1137,15 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 135. [„Die Presse”, Toruń, nr 208, 5 IX 1902](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_208_164103/page/n1) · DE  
    Zmiany właścicieli: Buchler sprzedał Schildberg Barzowi ze Szczecinka — Odczyt ze skanu · XII 2026
+
+136. [Konitzer Tageblatt, nr 39, 15 II 1889](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84926) · DE  
+   Wiadomość z Człuchowa z 13 lutego: dziesięć związków rolników, w trzecim Stretzin, Barkenfelde i Heinrichswalde. — Odczyt ze skanu · XII 2026
+
+137. [„Der Gesellige”, Grudziądz, nr 293, 14 XII 1899](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_293_259537/page/n4) · DE  
+   Dodatek, wiadomość z powiatu człuchowskiego z 12 grudnia: narada w Dębnicy o osuszeniu łąk. — Tekst rozpoznany maszynowo · XII 2026
+
+138. [Deutsche Tageszeitung, 14 I 1914](https://www.deutsche-digitale-bibliothek.de/newspaper/item/246BNXZO5MCFJPKPQB4C4JU24Q6UZKFA?issuepage=13) · DE  
+   S. 13: A. Zander ze Stretzin kupuje Babusch od Fenglera. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
