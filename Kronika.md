@@ -328,6 +328,12 @@ W listopadzie 1937 roku powstała tu chłopska spółdzielnia. Członkowie prz
 
 W październiku 1906 roku do rejestru firm wpisano kupca ze Strzeczony, Josepha Gottfelda. [110](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DGW6JQA3CU6VUD2RN6J674CUEEHJP2RP?issuepage=18) Firma działała ponad trzydzieści lat. W październiku 1938 roku urzędowa gazeta podała jej nową nazwę, Josef Gottfeld-Stretzin. W tym samym ogłoszeniu zmieniono też wpisy kilku firm z Debrzna. [120](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DVGKA6OD4OJC6E4EBR7D2UTJULKWHZVN?issuepage=13) 28 marca 1940 roku ją wykreślono. [122](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YPEJMUC4EQFATQHY24PPJ26U53CLQEKP?issuepage=19) Czym Gottfeld handlował, dlaczego firma zniknęła i co się z nim stało, nie wiemy.
 
+Na liście Żydów wywiezionych w lutym 1940 roku ze Szczecina pod Lublin jest Meyer Gottfeld, handlarz skór, urodzony 21 listopada 1871 roku. Jako miejsce urodzenia wpisano mu Szczecin, po niemiecku Stettin. Potem ktoś to skreślił i dopisał ręcznie „Stretzin”, czyli Strzeczona. Meyer najpewniej więc urodził się tutaj. Zmarł na tyfus plamisty w getcie w Piaskach 3 listopada 1941 roku. Miał 69 lat. Czy był krewnym Josepha, nie wiemy. [134](https://www.statistik-des-holocaust.de/list_ger_brb_400213.html)
+
+![Stettin czy Stretzin](assets/u_gottfeld1941.webp)
+
+Wiersz z listy rady żydowskiej w Lublinie. Przy Meyerze Gottfeldzie ktoś skreślił Szczecin i dopisał Strzeczonę. [134](https://www.statistik-des-holocaust.de/list_ger_brb_400213.html)
+
 ![Firma J. Gottfeld-Stretzin](assets/u_gottfeld1906.webp)
 
 Sąd w Debrznie wpisuje firmę do rejestru 17 października 1906 roku. [110](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DGW6JQA3CU6VUD2RN6J674CUEEHJP2RP?issuepage=18)
@@ -509,6 +515,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **VII 1937** — Zapowiedź podziału majątku Schildberg. [118](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ICOQZX7NBAHKH2EGDHPEEWX3UPGJAA5U?issuepage=13)
 
 **28 III 1940** — Firma Gottfelda znika z rejestru. [122](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YPEJMUC4EQFATQHY24PPJ26U53CLQEKP?issuepage=19)
+
+**3 XI 1941** — W getcie w Piaskach umiera Meyer Gottfeld, najpewniej urodzony w Strzeczonie. [134](https://www.statistik-des-holocaust.de/list_ger_brb_400213.html)
 
 **24 II 1945** — Wieś zajmuje radziecka 19. armia. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236)
 
@@ -1105,6 +1113,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 133. [Breslauer Zeitung, 9 V 1848](https://www.deutsche-digitale-bibliothek.de/newspaper/item/R24UTNEHJFQ3GWDLK2J2ZYON4F7BXJUN?issuepage=9) · DE  
    warunki dobrowolnej pożyczki państwowej na pięć procent — Odczyt ze skanu · XII 2026
+
+134. [Lista wywiezionych ze Szczecina pod Lublin, 1940–1942](https://www.statistik-des-holocaust.de/list_ger_brb_400213.html) · DE  
+   poz. 315: Meyer Gottfeld, handlarz skór, ur. 21 XI 1871; miejsce urodzenia „Stettin” poprawione ręcznie na „Stretzin”; spis zmarłych z listopada 1941 roku — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
