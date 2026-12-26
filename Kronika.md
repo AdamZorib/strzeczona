@@ -136,6 +136,8 @@ Według urzędu w Człuchowie miał przedtem okraść Friedricha Bonina, młode
 
 1 września 1861 roku berlińska gazeta wydrukowała list właściciela ziemskiego Kauna. Jego żona cierpiała na żołądek. Pomógł jej ekstrakt słodowy z browaru Hoffa, prosi więc o następne dwa pudełka. Pyta też, czy przetrwają podróż w takim upale. [23](https://www.digitale-sammlungen.de/de/view/bsb10486308?page=588) Była to reklama. Czy list był prawdziwy, nie da się już sprawdzić.
 
+Rok później podobna reklama ukazała się w Królewcu. Kaun znowu prosił o dwa pudełka. Tym razem słód pomógł już nie na żołądek żony, ale na jego własny. [107](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4OHT3EXVWEK34WSOWBPVOYN7JNW52Z2D?issuepage=9)
+
 ### Poczta i myto
 
 W grudniu 1861 roku nową szosą ruszył wóz pocztowy z Człuchowa do Debrzna. W Strzeczonie można było wsiąść. [24](https://www.digitale-sammlungen.de/de/view/bsb10014933?page=318) Od grudnia 1863 roku pobierano tu też opłatę za przejazd. [25](https://archive.org/details/pbc.gda.pl.Nr_47_75012/page/n1/mode/1up)
@@ -179,6 +181,12 @@ Głos zabrał też nauczyciel Kaun ze Strzeczony. Chciał, żeby seminaria, któ
 ![„Mocny trunek”](assets/karbol1884.webp)
 
 Wiadomość z gazety toruńskiej z 25 stycznia 1884 roku. [30](https://archive.org/details/kpbc.umk.pl.KM_01427_1884_021_151425/page/n2/mode/1up)
+
+### Kasa zakładana dwa razy
+
+31 stycznia 1884 roku gospodarze ze Strzeczony założyli kasę. Przyjmowała oszczędności i dawała pożyczki, a jej członkowie wspólnie za nią ręczyli. Na czele stał Albert Kaun, a pieniądze liczył nauczyciel Gustav Kaun. [108](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BMMWOQMW5W4OVSOHLVO3JL6ET6CFFGII?issuepage=15) Po dwunastu latach kasę rozwiązano. Członkowie uchwalili to na dwóch zebraniach, 29 października 1895 roku i 4 lutego 1896 roku. [109](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IZ6HDPBJJ24QDJU4OFPVY5GBH65OYLN6?issuepage=26)
+
+W marcu 1920 roku powstała nowa. W zarządzie zasiadł nauczyciel Walter Nitz. [114](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3Z5BW3ETSUGVXVRU7C6TYDKY5UIEQR2T?issuepage=43) Po jedenastu latach, 28 marca 1931 roku, członkowie rozwiązali i tę kasę. [117](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Z5NRFGUA3Z53CBFIEGLZHCJINIBCBLM6?issuepage=16) Dlaczego, urzędowa gazeta nie podaje.
 
 ### Nauczyciel, którego nie było
 
@@ -260,6 +268,14 @@ Trzech chłopaków ze Strzeczony skończyło progimnazjum w Debrznie: Paul Hass
 
 Na początku 1907 roku majątek Schildberg pod Strzeczoną kupił Max Joseph, handlarz bydła. Zapłacił 300 000 marek. Wcześniej majątek należał do Hugona Bartza. [88](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599108/page/n1) W 1903 roku majątek razem z folwarkiem w Buchowie miał 922 hektary i gorzelnię parową. Właścicielem był wtedy Hermann Buchler. [40](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n181/mode/1up) Teraz zostało 1200 mórg, czyli około 300 hektarów. Gazeta nazwała to resztówką, czyli tym, co zostaje po podziale majątku. [88](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599108/page/n1) Kto dostał pozostałą ziemię, nie wiemy.
 
+### Doktor od świnek morskich
+
+Otto Zander ze Strzeczony uczył się na weterynarza w Hanowerze. W grudniu 1910 roku gazeta podała, że zdał egzamin. [111](https://www.deutsche-digitale-bibliothek.de/newspaper/item/V4NQVI37Z3MQXLKHPND7TPA7QXJYA53M?issuepage=5) W marcu 1912 roku gazeta wymieniła go wśród nowych doktorów. Pisał o świnkach morskich chorych na gruźlicę i o tym, jak gwałtownie ich ciała reagują na trzy odmiany tuberkuliny. [112](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5LPSV55NKKYDU7TBWB2LYFSSIZ7RHKRJ?issuepage=5) Tuberkulina to preparat z zarazków gruźlicy.
+
+### Podpalona stodoła
+
+Pod koniec sierpnia 1913 roku w nocy spłonęła stodoła Th. Panknina na wybudowaniach pod Strzeczoną. Były w niej maszyny i zboże. Zginęło czterdzieści świń i dwadzieścia owiec. Według gazety było to podpalenie. [113](https://www.deutsche-digitale-bibliothek.de/newspaper/item/O3YAGC7H4R6VWUV7AVJPLHRKF6DIIMCO?issuepage=14) Kto to zrobił, nie wiemy.
+
 ### Ciężko ranny
 
 We wrześniu 1914 roku, w pierwszych tygodniach wojny światowej, na liście strat znalazł się sierżant Richard Zander ze Strzeczony. Służył w pułku dragonów, czyli w konnicy, w Saarbrücken. Był ciężko ranny. [82](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS021474_71069217/page/n5) Czy przeżył, nie wiemy.
@@ -276,7 +292,7 @@ Reinhard Zander z tej listy służył w artylerii. To nie jest Richard Zander 
 
 ### Sprawa z Piły
 
-8 września 1919 roku ktoś dosypał arszeniku do mleka Anny Redmann, starszej kobiety z jednego z gospodarstw. Umarła. Dwa lata później sąd przysięgłych w Pile uznał, że zrobiła to osoba z tej samej wsi i że próbowała otruć jeszcze dwie osoby, w tym pielęgniarkę. Zapadł wyrok śmierci. [43](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS021474_71070985/page/n3/mode/1up) Czy go wykonano i jaki był motyw, gazeta nie pisze.
+8 września 1919 roku ktoś dosypał arszeniku do mleka Anny Redmann, starszej kobiety z jednego z gospodarstw. Umarła. Dwa lata później sąd przysięgłych w Pile uznał, że zrobiła to osoba z tej samej wsi i że próbowała otruć jeszcze dwie osoby, w tym pielęgniarkę. Zapadł wyrok śmierci. [43](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS021474_71070985/page/n3/mode/1up) W styczniu 1922 roku gazeta z Dortmundu napisała, że Sąd Rzeszy, najwyższy sąd w Niemczech, odrzucił skargę na ten wyrok. Według niej skazana była siostrzenicą Anny Redmann, przez kilka lat u niej pracowała i najpewniej chciała przejąć gospodarstwo. Za datę otrucia ta gazeta podaje marzec 1919 roku. [115](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GRNKCNIDPWTFJ7BRDEPMKO4SLBPXCIIJ?issuepage=3) Czy wyrok wykonano, nie wiemy.
 
 ### Cztery klasy, dwa wyznania
 
@@ -285,6 +301,20 @@ W 1927 roku do szkoły chodziło razem 93 ewangelików i 33 katolików. Uczy�
 ![Cztery klasy, 126 dzieci](assets/szkola1927.webp)
 
 Strzeczona pod numerem 429 w spisie szkół. [44](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n85/mode/1up)
+
+### Podział Schildbergu
+
+Majątek Schildberg miał kłopoty już w 1925 roku. Należał wtedy do Paula Patzera i był pod nadzorem sądu. Taki nadzór miał chronić dłużnika przed bankructwem. W grudniu sąd zmienił nadzorcę. Został nim Gollnick, zarządca majątku ze Strzeczony. [116](https://www.deutsche-digitale-bibliothek.de/newspaper/item/NFXDOUM5RT4PB4AVFJN6JSB3QFFPPEUN?issuepage=4) W lipcu 1937 roku gazety podały, że majątek idzie do podziału. Mieli go dostać nowi gospodarze. [118](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ICOQZX7NBAHKH2EGDHPEEWX3UPGJAA5U?issuepage=13)
+
+W listopadzie 1937 roku powstała tu chłopska spółdzielnia. Członkowie przywozili ziemniaki i na wspólny rachunek robili z nich spirytus. [119](https://www.deutsche-digitale-bibliothek.de/newspaper/item/EFNY2Q6VT2RQCO4H4DNQBG2LDE2L7FZE?issuepage=16) W maju 1939 roku gazeta napisała, że osiedle oglądali ludzie z SA. Przyjechali na kurs z całych Niemiec. Gazeta chwaliła, że osiedle zbudowano według zasad nazistów. [121](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UOYHH63EYSDN43SA5JPHKCU6DIQCKTNQ?issuepage=3) To prasa, którą naziści sterowali. Ilu osadników tu przyszło i skąd, nie napisano.
+
+### Firma Gottfelda
+
+W październiku 1906 roku do rejestru firm wpisano kupca ze Strzeczony, Josepha Gottfelda. [110](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DGW6JQA3CU6VUD2RN6J674CUEEHJP2RP?issuepage=18) Firma działała ponad trzydzieści lat. W październiku 1938 roku urzędowa gazeta podała jej nową nazwę, Josef Gottfeld-Stretzin. W tym samym ogłoszeniu zmieniono też wpisy kilku firm z Debrzna. [120](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DVGKA6OD4OJC6E4EBR7D2UTJULKWHZVN?issuepage=13) 28 marca 1940 roku ją wykreślono. [122](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YPEJMUC4EQFATQHY24PPJ26U53CLQEKP?issuepage=19) Czym Gottfeld handlował, dlaczego firma zniknęła i co się z nim stało, nie wiemy.
+
+![Firma J. Gottfeld-Stretzin](assets/u_gottfeld1906.webp)
+
+Sąd w Debrznie wpisuje firmę do rejestru 17 października 1906 roku. [110](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DGW6JQA3CU6VUD2RN6J674CUEEHJP2RP?issuepage=18)
 
 ### Dziewiętnaście telefonów
 
@@ -398,6 +428,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1 IX 1861** — List Kauna w berlińskiej reklamie. [23](https://www.digitale-sammlungen.de/de/view/bsb10486308?page=588)
 
+**14 IX 1862** — Drugi list Kauna w reklamie. [107](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4OHT3EXVWEK34WSOWBPVOYN7JNW52Z2D?issuepage=9)
+
 **1 XII 1863** — Opłata za przejazd szosą. [25](https://archive.org/details/pbc.gda.pl.Nr_47_75012/page/n1/mode/1up)
 
 **29 VI 1866** — Strzelec Hahlweg ranny pod Jičínem. [26](https://www.digitale-sammlungen.de/de/view/bsb10000677?page=671)
@@ -407,6 +439,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **27 IX 1876** — Nauczyciel Kaun przemawia w Złotowie. [79](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77302117/page/n1)
 
 **21 I 1884** — Śmiertelna pomyłka u inspektora Bartscha. [30](https://archive.org/details/kpbc.umk.pl.KM_01427_1884_021_151425/page/n2/mode/1up)
+
+**31 I 1884** — Powstaje wiejska kasa pożyczkowa. [108](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BMMWOQMW5W4OVSOHLVO3JL6ET6CFFGII?issuepage=15)
 
 **IX 1889** — Fałszywy nauczyciel przyjeżdża z meblami. [33](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72212836/page/n1/mode/1up)
 
@@ -430,13 +464,23 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1904** — Pług wyoruje skarb. [1](https://polona.pl/preview/4ba9361c-819e-4c12-b50b-16179b441b72)
 
+**17 X 1906** — Firma Josepha Gottfelda w rejestrze. [110](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DGW6JQA3CU6VUD2RN6J674CUEEHJP2RP?issuepage=18)
+
 **II 1907** — Max Joseph kupuje majątek Schildberg za 300 000 marek. [88](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599108/page/n1)
 
+**VIII 1913** — Płonie stodoła Panknina. [113](https://www.deutsche-digitale-bibliothek.de/newspaper/item/O3YAGC7H4R6VWUV7AVJPLHRKF6DIIMCO?issuepage=14)
+
 **1914–1919** — Listy strat z wojny. Przy 28 nazwiskach słowo „nie żyje”. [91](https://doi.org/10.5281/zenodo.18330751)
+
+**9 III 1920** — Statut nowej kasy. [114](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3Z5BW3ETSUGVXVRU7C6TYDKY5UIEQR2T?issuepage=43)
 
 **2 XI 1921** — Wyrok sądu w Pile. [43](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS021474_71070985/page/n3/mode/1up)
 
 **1 V 1927** — 126 uczniów. [44](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n85/mode/1up)
+
+**VII 1937** — Zapowiedź podziału majątku Schildberg. [118](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ICOQZX7NBAHKH2EGDHPEEWX3UPGJAA5U?issuepage=13)
+
+**28 III 1940** — Firma Gottfelda znika z rejestru. [122](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YPEJMUC4EQFATQHY24PPJ26U53CLQEKP?issuepage=19)
 
 **24 II 1945** — Wieś zajmuje radziecka 19. armia. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236)
 
@@ -950,6 +994,54 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 106. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 27 XI 2009](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82466) · PL  
    S. 4: rozmowa z proboszczem z Debrzna, remonty w kościele w Strzeczonie. — Tekst rozpoznany maszynowo · XII 2026
+
+107. [„Königsberger Hartungsche Zeitung”, 14 IX 1862](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4OHT3EXVWEK34WSOWBPVOYN7JNW52Z2D?issuepage=9) · DE  
+   S. 9: reklama słodu Hoffa z drugim listem Kauna — Odczyt ze skanu · XII 2026
+
+108. [„Deutscher Reichsanzeiger”, 21 II 1884](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BMMWOQMW5W4OVSOHLVO3JL6ET6CFFGII?issuepage=15) · DE  
+   S. 15: wpis kasy pożyczkowej w Stretzin z nazwiskami zarządu — Odczyt ze skanu · XII 2026
+
+109. [„Deutscher Reichsanzeiger”, 24 II 1896](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IZ6HDPBJJ24QDJU4OFPVY5GBH65OYLN6?issuepage=26) · DE  
+   S. 26: rozwiązanie kasy, uchwały z 29 października 1895 i 4 lutego 1896 roku — Odczyt ze skanu · XII 2026
+
+110. [„Deutscher Reichsanzeiger”, 25 X 1906](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DGW6JQA3CU6VUD2RN6J674CUEEHJP2RP?issuepage=18) · DE  
+   S. 18: wpis firmy J. Gottfeld-Stretzin, 17 października 1906 — Odczyt ze skanu · XII 2026
+
+111. [„Hannoverscher Kurier”, 24 XII 1910](https://www.deutsche-digitale-bibliothek.de/newspaper/item/V4NQVI37Z3MQXLKHPND7TPA7QXJYA53M?issuepage=5) · DE  
+   S. 5: lista nowych weterynarzy — Odczyt tekstu maszynowego · XII 2026
+
+112. [„Hannoverscher Kurier”, 30 III 1912](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5LPSV55NKKYDU7TBWB2LYFSSIZ7RHKRJ?issuepage=5) · DE  
+   S. 5: lista nowych doktorów z tytułami prac — Odczyt tekstu maszynowego · XII 2026
+
+113. [„Königsberger Hartungsche Zeitung”, 31 VIII 1913](https://www.deutsche-digitale-bibliothek.de/newspaper/item/O3YAGC7H4R6VWUV7AVJPLHRKF6DIIMCO?issuepage=14) · DE  
+   S. 14: podpalenie stodoły Panknina — Odczyt ze skanu · XII 2026
+
+114. [„Deutscher Reichsanzeiger”, 14 V 1920](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3Z5BW3ETSUGVXVRU7C6TYDKY5UIEQR2T?issuepage=43) · DE  
+   S. 43: wpis nowej kasy, statut z 9 marca 1920 roku — Odczyt ze skanu · XII 2026
+
+115. [„Dortmunder Zeitung”, 11 I 1922](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GRNKCNIDPWTFJ7BRDEPMKO4SLBPXCIIJ?issuepage=3) · DE  
+   S. 3: Sąd Rzeszy odrzuca skargę na wyrok. Podobny tekst: „Echo der Gegenwart”, 12 I 1922 — Odczyt tekstu maszynowego · XII 2026
+
+116. [„Berliner Börsen-Zeitung”, 19 XII 1925](https://www.deutsche-digitale-bibliothek.de/newspaper/item/NFXDOUM5RT4PB4AVFJN6JSB3QFFPPEUN?issuepage=4) · DE  
+   S. 4: nadzór sądowy nad majątkiem Paula Patzera w Schildbergu — Odczyt ze skanu · XII 2026
+
+117. [„Deutscher Reichsanzeiger”, 28 IV 1931](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Z5NRFGUA3Z53CBFIEGLZHCJINIBCBLM6?issuepage=16) · DE  
+   S. 16: rozwiązanie kasy 28 marca 1931 roku — Odczyt ze skanu · XII 2026
+
+118. [„Stuttgarter neues Tagblatt”, 8 VII 1937](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ICOQZX7NBAHKH2EGDHPEEWX3UPGJAA5U?issuepage=13) · DE  
+   S. 13: zapowiedź podziału majątku Schildberg. Prasa sterowana przez nazistów — Odczyt ze skanu · XII 2026
+
+119. [„Deutscher Reichsanzeiger”, 22 I 1938](https://www.deutsche-digitale-bibliothek.de/newspaper/item/EFNY2Q6VT2RQCO4H4DNQBG2LDE2L7FZE?issuepage=16) · DE  
+   S. 16: wpis chłopskiej spółdzielni gorzelnianej Schildberg — Odczyt ze skanu · XII 2026
+
+120. [„Deutscher Reichsanzeiger”, 19 X 1938](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DVGKA6OD4OJC6E4EBR7D2UTJULKWHZVN?issuepage=13) · DE  
+   S. 13: zmiana nazwy firmy na Josef Gottfeld-Stretzin — Odczyt ze skanu · XII 2026
+
+121. [„Der Ammerländer”, 15 V 1939](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UOYHH63EYSDN43SA5JPHKCU6DIQCKTNQ?issuepage=3) · DE  
+   S. 3: kurs SA w Człuchowie i zwiedzanie Schildbergu. Prasa sterowana przez nazistów — Odczyt tekstu maszynowego · XII 2026
+
+122. [„Deutscher Reichsanzeiger”, 5 IV 1940](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YPEJMUC4EQFATQHY24PPJ26U53CLQEKP?issuepage=19) · DE  
+   S. 19: firma Gottfelda wykreślona, 28 marca 1940 roku — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
