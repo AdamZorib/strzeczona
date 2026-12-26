@@ -392,6 +392,12 @@ Na nowy dom kultury trzeba było jednak czekać dwadzieścia lat. Zaczęto go w�
 
 W latach sześćdziesiątych wieś miała żeńską drużynę strażacką. Kobiety sprawdzały, czy zagrody są bezpieczne, i prowadziły zespół estradowy. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66664) Jedna z nich miała 22 lata, prowadziła gospodarstwo prawie sama i była jeszcze radną. [51](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66025) W lipcu 2005 roku gazeta opisała sześćdziesięciolecie straży w Strzeczonie. Świętowano je w Debrznie, razem z tamtejszą jednostką. W zawodach gminy strażacy ze Strzeczony byli wtedy czwarci na cztery drużyny. [127](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81945)
 
+### Dzień w kolejce z gęśmi
+
+Sołtys Bolesław Neska przez wiele lat był w wojewódzkich władzach partii, czyli PZPR. [143](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71181) Przemawiał na jej konferencjach, a „Głos Słupski”, gazeta tej partii, to drukował. W październiku 1968 roku najpierw pochwalił politykę partii. Potem wyliczył kłopoty. Opowiedział, że w Debrznie wielu rolników czekało cały dzień, żeby załatwić sprzedaż gęsi. „Przecież w tym czasie można było kopać ziemniaki na polach”, mówił. Traktory nie miały kabin. Pytał więc, kto w takich warunkach zechce być traktorzystą. [140](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68720)
+
+W marcu 1970 roku gazeta przypomniała inne jego pytanie, z grudniowej narady o rolnictwie. Czy zebrani wyobrażają sobie, ile pracy kosztuje usunięcie obornika, który przez zimę zbiera się od dziesięciu sztuk bydła? A potem trzeba to jeszcze widłami załadować na wóz. [141](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70276) Rok później mówił o „klęsce urodzaju”, czyli o latach, kiedy magazyny są pełne, brakuje wagonów i zboże niszczeje. [142](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70783) We wrześniu 1971 roku, w dniu ogólnopolskich dożynek w Opolu, dostał Krzyż Kawalerski Orderu Odrodzenia Polski. [143](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71181)
+
 ### Własne sanie
 
 Zima 1970 roku zasypała drogi. W Strzeczonie, [Przechlewie](https://adamzorib.github.io/przechlewo/) i Chrząstowie listonosze wyjeżdżali z pocztą własnymi saniami. Pomagali im gospodarze. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70452)
@@ -404,11 +410,19 @@ W 1969 roku państwowa firma z Koszalina szukała w Strzeczonie chętnych do
 
 W 2001 roku dziecko w szkole w Strzeczonie kosztowało gminę prawie trzy razy więcej niż w Debrznie. „Gdyby na zimno odnosić się do liczb”, szkołę trzeba by zamknąć, mówił burmistrz. Zaproponowano więc zamianę: starsze dzieci ze Strzeczony pojadą do Debrzna, a młodsze z Debrzna do Strzeczony. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67571) Tak się stało. Dwa lata później uczyły się tu najmłodsze klasy, a część dzieci dowożono z miasta. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74563) W 2005 roku znów mówiono o zamknięciu. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81767) Najmłodsi mieli jeździć do [Myśligoszczy](https://adamzorib.github.io/mysligoszcz/), a w szkole planowano mieszkania. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81767) Pod koniec roku gazeta podsumowała, że filia w Strzeczonie przestała istnieć. [101](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81972)
 
+### Rogi diabła
+
+Wiosną 2000 roku młody rolnik ze Strzeczony pojechał do Gdańska na olimpiadę wiedzy dla rolników. Gazeta wymieniła go na szóstym miejscu. Najtrudniejsze były pytania o ekonomię i Unię Europejską. Nazywano je „rogami diabła”. [144](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66010)
+
+W następnym roku wygrał eliminacje w Człuchowie, a w województwie znowu był szósty. W 2002 roku startował w Człuchowie czwarty raz i zajął drugie miejsce. Największy kłopot miał z pytaniem, jakie instytucje europejskie są w Luksemburgu. Chciał próbować dalej, dopóki pozwoli regulamin, czyli do ukończenia 35 lat. [145](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67394)
+
 ### Strzeczonianki
 
 We wrześniu 2003 roku, podczas dożynek, otwarto wyremontowany dom kultury. Pierwsze wystąpiły Strzeczonianki. Osiem kobiet i „grajek” występowało już od prawie trzydziestu lat. Śpiewali i opowiadali dowcipy. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74563)
 
 W 2003 roku wieś miała też filię biblioteki z Debrzna. [102](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74544)
+
+W listopadzie 2007 roku Strzeczonianki były na przeglądzie zespołów w [Debrznie](https://adamzorib.github.io/debrzno/). Przyjechało około tysiąca wykonawców z północnej Polski. Zespoły z okolicy dopuszczono do konkursu pierwszy raz. „Zespół jest dla nas jak rodzina”, mówiło dwoje jego członków. Śpiewano także na korytarzu i w restauracji. W domu, w którym nocowała część gości, zabawa trwała podobno do piątej rano. [146](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82270)
 
 ### Film na andrzejki
 
@@ -556,11 +570,17 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **23 II 1958** — Kościół w rejestrze zabytków. [63](https://pl.wikipedia.org/wiki/Strzeczona)
 
+**X 1968** — Sołtys Neska skarży się na kolejki do sprzedaży gęsi. [140](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68720)
+
 **zima 1970** — Listonosze na własnych saniach. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70452)
+
+**5 IX 1971** — Bolesław Neska dostaje w Opolu Krzyż Kawalerski. [143](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71181)
 
 **1984** — Turniej ze Słupią. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3436)
 
 **1986** — Początek budowy domu kultury. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3993)
+
+**III 2000** — Rolnik ze Strzeczony na olimpiadzie w Gdańsku. [144](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66010)
 
 **II 2001** — Pomysł zamiany klas z Debrznem. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67571)
 
@@ -573,6 +593,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **VII 2005** — Gazeta pisze o meczu kobiet z mężczyznami. [103](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81943)
 
 **V 2007** — Mróz niszczy kwiaty w sadach. [104](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82052)
+
+**XI 2007** — Strzeczonianki na przeglądzie w Debrznie. [146](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82270)
 
 **2009** — Nowa droga z Barkowa. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82452)
 
@@ -1155,6 +1177,27 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 139. [Szczeciński Dziennik Wojewódzki, nr 5, 15 III 1947](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038538_106406085/page/n59/mode/1up) · PL  
    Poz. 33, wykaz przedsiębiorstw przechodzących na własność Państwa. S. 158, nr 4163: młyn wodny, Strzeczona, Zühl Erich. — Odczyt ze skanu · XII 2026
+
+140. [Głos Słupski, nr 247 z 14 X 1968](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68720) · PL  
+   S. 5: Bolesław Neska, „Czas rolnika jest drogi”. — Tekst rozpoznany maszynowo · XII 2026
+
+141. [Głos Słupski, nr 85 z 26 III 1970](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70276) · PL  
+   S. 5: artykuł o maszynach dla gospodarstw, pytanie Bolesława Neski. — Tekst rozpoznany maszynowo · XII 2026
+
+142. [Głos Słupski, nr 74 z 15 III 1971](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70783) · PL  
+   S. 3: wystąpienie Bolesława Neski na konferencji partyjnej. — Tekst rozpoznany maszynowo · XII 2026
+
+143. [Głos Słupski, nr 249 z 6 IX 1971](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71181) · PL  
+   S. 2: odznaczenia na dożynkach w Opolu. — Tekst rozpoznany maszynowo · XII 2026
+
+144. [Dziennik Bałtycki, 29 III 2000](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66010) · PL  
+   S. 5: „Łamali czarcie rogi”, olimpiada młodych rolników w Gdańsku. — Tekst rozpoznany maszynowo · XII 2026
+
+145. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 15 III 2002](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67394) · PL  
+   S. 2: „O rolnictwie wiedzą wszystko”, eliminacje w Człuchowie. — Tekst rozpoznany maszynowo · XII 2026
+
+146. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 16 XI 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82270) · PL  
+   S. 13: przegląd zespołów w Debrznie, rozmowa ze Strzeczoniankami. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
