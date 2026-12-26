@@ -126,6 +126,12 @@ W 1823 roku wydrukowano w Królewcu starą kronikę o Krzyżakach i ich woj
 
 Wiejskich szkół jest na tej liście pięćdziesiąt dziewięć. [87](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=37) [Czterdzieści trzy](https://adamzorib.github.io/czarne/szkoly.html#kronika1823) to najpewniej wsie z naszego portalu. Kto zdecydował o zakupie i kto zapłacił, nie wiemy.
 
+### Zielony surdut
+
+Czeladnik szewski Johann Friedrich Lay przebywał w Strzeczonie od 15 marca 1842 roku. Pochodził z Miastka i miał 44 lata. W nocy z 26 na 27 czerwca po cichu zniknął. [92](https://archive.org/details/pbc.gda.pl.Nr_028_75806/page/n8)
+
+Według urzędu w Człuchowie miał przedtem okraść Friedricha Bonina, młodego krawca. Miał mu zabrać zielony surdut, czerwoną chustkę do nosa i parę białych skórzanych rękawiczek. Urząd wydrukował list gończy. Lay miał czarne włosy, czarne bokobrody i twarz ze śladami po ospie. Na jednej ręce miał tatuaż: swoje inicjały albo podpis i jakiś rok. [92](https://archive.org/details/pbc.gda.pl.Nr_028_75806/page/n8) Czy go złapano, nie wiemy.
+
 ### Pan Kaun poleca
 
 1 września 1861 roku berlińska gazeta wydrukowała list właściciela ziemskiego Kauna. Jego żona cierpiała na żołądek. Pomógł jej ekstrakt słodowy z browaru Hoffa, prosi więc o następne dwa pudełka. Pyta też, czy przetrwają podróż w takim upale. [23](https://www.digitale-sammlungen.de/de/view/bsb10486308?page=588) Była to reklama. Czy list był prawdziwy, nie da się już sprawdzić.
@@ -194,9 +200,21 @@ W 1892 roku chorowały zwierzęta i ludzie. Bydło i owce kupca Lazarusa mia
 
 W tym samym roku na tyfus zachorowało w Strzeczonie dziesięć osób. Lekarze ustalili, że ludzie zarażali się jeden od drugiego. W [Krępsku](https://adamzorib.github.io/krepsk/) winna miała być woda ze strumienia. [80](https://www.digitale-sammlungen.de/de/view/bsb12039332?page=104) Czy ktoś w Strzeczonie umarł, sprawozdanie nie podaje.
 
+### Miliony po panu Kautzu
+
+W marcu 1896 roku sąd w Inowrocławiu wezwał Hinza, wyrobnika z Debrzna. Hinz miał udowodnić, że należy mu się część milionów po panu Kautzu. Miał wszystkie papiery oprócz jednego świadectwa ślubu. Gazeta dodała, że ludzie z takim samym prawem do spadku mieszkają też w Strzeczonie. [93](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_066_257570/page/n1) Nazwisk nie podała.
+
+![„Millionen-Erbschaftssache”](assets/u_kautz1896.webp)
+
+Po polsku: sprawa milionowego spadku. Strzeczona, czyli Stretzin, jest w przedostatnim wierszu. [93](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_066_257570/page/n1)
+
+Chętnych było wielu. Już na pierwszy termin w lutym zgłosiły się 94 osoby. [94](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_034_257459/page/n5) W październiku sąd odpowiedział wszystkim, którzy nazywali się Kautz, że nie uzna ich praw do spadku. Zmarły nazywał się naprawdę Hieronymus Switalski. Johann Gottlob Kautz tylko go adoptował. [95](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_239_257802/page/n4) Czy ktoś ze Strzeczony coś odziedziczył, nie wiemy.
+
 ### Prawie dziewięćset osób
 
 W 1885 roku do dwóch nauczycieli chodziło 168 dzieci. [16](https://polona.pl/preview/6f2cefa6-f12f-42fd-8521-6de2c7c50a72) W wykazie z 1887 roku stoją przy tej liczbie nazwiska: ewangelik Gustav Kaun i katolik Klemens Steinke. [70](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n91/mode/1up) Kaun pochodził najpewniej z [Biskupnicy](https://adamzorib.github.io/biskupnica/#kaun), gdzie wcześniej uczył inny nauczyciel Kaun. W 1895 roku wieś miała 893 mieszkańców. [37](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) Od kwietnia 1899 roku działała tu poczta. [38](https://archive.org/details/pbc.gda.pl.Nr_013_73999) W sierpniu 1897 roku gmina zebrała 56 marek dla powodzian. [36](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_195_264680)
+
+W 1898 roku planowano też małą kolej z Uniechowa przez Strzeczonę i Debrzno do Lipki. [96](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_241_259302/page/n4) Więcej o niej jest w [kronice Uniechowa](https://adamzorib.github.io/uniechow/#wezel1898).
 
 ### Czternaście sztuk bydła
 
@@ -208,9 +226,25 @@ W październiku 1898 roku ogień zniszczył stodoły i obory właściciela m�
 
 Jesienią 1899 roku dwunastoletni syn gospodarza Redmanna przewrócił się na szosie. Rana na goleni była ledwie widoczna. Wdało się zakażenie krwi i mimo pomocy lekarza chłopiec umarł. [39](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_271_259515)
 
+### Wiatrak na sprzedaż
+
+Strzeczona miała nie tylko młyn na wodzie. Pod koniec października 1899 roku Sültz ogłosił w gazecie, że tanio sprzeda swój wiatrak. Dodawał do niego dwadzieścia mórg ziemi. Zachwalał, że ma wielu klientów, a miejsce do mieszkania jest „rzadkiej urody”. Sam kupił większy młyn, najpewniej na licytacji. [97](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_256_259500/page/n6)
+
+![„Meine Holländer-Mühle”](assets/u_wiatrak1899.webp)
+
+Po polsku: mój wiatrak holenderski. Stretzin to dawna nazwa Strzeczony. [97](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_256_259500/page/n6)
+
+W kwietniu 1900 roku H. Sültz szukał młynarza do stałej pracy. Podpisał się „Stretziner Mühle”, czyli młyn w Strzeczonie. [98](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_081_260180/page/n10) Czy pisał o wiatraku, czy o młynie wodnym, nie wiadomo. Nie wiemy też, czy i komu sprzedał wiatrak.
+
 ### Lekcja przy armatach
 
 17 września 1900 roku szkoła w Strzeczonie odwołała lekcje. Pod [Debrznem](https://adamzorib.github.io/debrzno/) odbywały się wielkie manewry i dzieci mogły pójść je oglądać. [90](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_220_260897/page/n4)
+
+### Termin zaraz po świętach
+
+Pani Lazarus z Debrzna miała ziemię na wybudowaniach Strzeczony, czyli poza wsią. W grudniu 1900 roku część była już podzielona na działki. Zostało około trzystu mórg z budynkami, całym inwentarzem, zbożem i paszą. Kupcy mieli przyjść na miejsce 27 grudnia o pierwszej po południu. [99](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_300_260991/page/n7)
+
+Osiem lat wcześniej bydło i owce miał w Strzeczonie kupiec Lazarus. [81](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_157_245899/page/n1) Możliwe, że to ta sama rodzina. Kto kupił ziemię, nie wiemy.
 
 ### Generał
 
@@ -342,6 +376,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1823** — Szkoła w Strzeczonie zamawia kronikę wydaną w Królewcu. [87](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=37)
 
+**27 VI 1842** — W nocy znika czeladnik szewski Lay. [92](https://archive.org/details/pbc.gda.pl.Nr_028_75806/page/n8)
+
 **1 IX 1861** — List Kauna w berlińskiej reklamie. [23](https://www.digitale-sammlungen.de/de/view/bsb10486308?page=588)
 
 **1 XII 1863** — Opłata za przejazd szosą. [25](https://archive.org/details/pbc.gda.pl.Nr_47_75012/page/n1/mode/1up)
@@ -362,11 +398,17 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **15 VIII 1892** — Rodzi się Walther Nehring. [34](https://www.digitale-sammlungen.de/de/view/bsb00016337?page=55)
 
+**III 1896** — Gazeta pisze, że w Strzeczonie mieszkają możliwi spadkobiercy milionów. [93](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_066_257570/page/n1)
+
 **X 1898** — Pożar u właściciela młyna Kuchenbeckera. [66](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_246_259307)
 
 **1 IV 1899** — Otwarcie poczty. [38](https://archive.org/details/pbc.gda.pl.Nr_013_73999)
 
+**31 X 1899** — Ogłoszenie o sprzedaży wiatraka. [97](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_256_259500/page/n6)
+
 **17 IX 1900** — Szkoła odwołuje lekcje z powodu manewrów. [90](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_220_260897/page/n4)
+
+**XII 1900** — Ogłoszenie o sprzedaży ziemi pani Lazarus. [99](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_300_260991/page/n7)
 
 **1904** — Pług wyoruje skarb. [1](https://polona.pl/preview/4ba9361c-819e-4c12-b50b-16179b441b72)
 
@@ -837,6 +879,30 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 91. [Deutsche Verlustlisten des Ersten Weltkriegs, zbiór danych Verein für Computergenealogie, 2025, CC0](https://doi.org/10.5281/zenodo.18330751) · DE  
    Indeks niemieckich list strat: 138 wpisów z miejscem Stretzin, Kreis Schlochau, 116 różnych nazwisk z imieniem, 28 ze słowem „tot”. Także z przekręconą nazwą, na przykład Strzin. Wpisów bez nazwy powiatu nie liczono. Indeks, nie skan. — Sprawdzono ze źródłem · XII 2026
+
+92. [Dziennik Urzędowy rejencji kwidzyńskiej, nr 28, 1842, s. 253–254](https://archive.org/details/pbc.gda.pl.Nr_028_75806/page/n8) · DE  
+   List gończy z Człuchowa z 28 czerwca za czeladnikiem Johannem Friedrichem Layem — Odczyt ze skanu · XII 2026
+
+93. [„Der Gesellige”, Grudziądz, nr 66, 1896](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_066_257570/page/n1) · DE  
+   Wiadomość z Debrzna z 16 marca: możliwi spadkobiercy Kautza mieszkają też w Strzeczonie — Odczyt ze skanu · XII 2026
+
+94. [„Der Gesellige”, Grudziądz, nr 34, 1896](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_034_257459/page/n5) · DE  
+   Wiadomość z Inowrocławia z 6 lutego: pierwszy termin w sprawie spadku — Odczyt ze skanu · XII 2026
+
+95. [„Der Gesellige”, Grudziądz, nr 239, 1896](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_239_257802/page/n4) · DE  
+   Wiadomość z Inowrocławia z 8 października: odpowiedź sądu dla rodziny Kautzów — Odczyt ze skanu · XII 2026
+
+96. [„Der Gesellige”, Grudziądz, nr 241, 1898](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_241_259302/page/n4) · DE  
+   Wiadomość z Lędyczka z 11 października: plan dwóch małych kolei — Odczyt ze skanu · XII 2026
+
+97. [„Der Gesellige”, Grudziądz, nr 256, 31 X 1899](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_256_259500/page/n6) · DE  
+   Ogłoszenie Sültza: wiatrak w Strzeczonie na sprzedaż — Odczyt ze skanu · XII 2026
+
+98. [„Der Gesellige”, Grudziądz, nr 81, 6 IV 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_081_260180/page/n10) · DE  
+   Ogłoszenie H. Sültza z młyna w Strzeczonie: szuka młynarza — Odczyt ze skanu · XII 2026
+
+99. [„Der Gesellige”, Grudziądz, nr 300, 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_300_260991/page/n7) · DE  
+   Ogłoszenie z 20 grudnia: majątek pani Lazarus na sprzedaż — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
