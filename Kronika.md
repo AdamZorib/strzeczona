@@ -126,11 +126,23 @@ W 1823 roku wydrukowano w Królewcu starą kronikę o Krzyżakach i ich woj
 
 Wiejskich szkół jest na tej liście pięćdziesiąt dziewięć. [87](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=37) [Czterdzieści trzy](https://adamzorib.github.io/czarne/szkoly.html#kronika1823) to najpewniej wsie z naszego portalu. Kto zdecydował o zakupie i kto zapłacił, nie wiemy.
 
+### Dom i stajnia
+
+Na liście odszkodowań z 1842 roku jest Johann Müller ze Strzeczony. Spalił mu się dom i stajnia. Przyznano mu 115 talarów. [131](https://archive.org/details/bub_gb_r8kDAAAAcAAJ/page/n249/mode/1up)
+
 ### Zielony surdut
 
 Czeladnik szewski Johann Friedrich Lay przebywał w Strzeczonie od 15 marca 1842 roku. Pochodził z Miastka i miał 44 lata. W nocy z 26 na 27 czerwca po cichu zniknął. [92](https://archive.org/details/pbc.gda.pl.Nr_028_75806/page/n8)
 
 Według urzędu w Człuchowie miał przedtem okraść Friedricha Bonina, młodego krawca. Miał mu zabrać zielony surdut, czerwoną chustkę do nosa i parę białych skórzanych rękawiczek. Urząd wydrukował list gończy. Lay miał czarne włosy, czarne bokobrody i twarz ze śladami po ospie. Na jednej ręce miał tatuaż: swoje inicjały albo podpis i jakiś rok. [92](https://archive.org/details/pbc.gda.pl.Nr_028_75806/page/n8) Czy go złapano, nie wiemy.
+
+### Kościół pożycza państwu
+
+W 1848 roku państwo pruskie potrzebowało pieniędzy. Brało od mieszkańców dobrowolną pożyczkę i obiecywało pięć procent rocznie. [133](https://www.deutsche-digitale-bibliothek.de/newspaper/item/R24UTNEHJFQ3GWDLK2J2ZYON4F7BXJUN?issuepage=9) W ostatnim tygodniu września 150 talarów wpłacił katolicki kościół filialny w Strzeczonie, czyli kościół bez własnego proboszcza. [132](https://archive.org/details/pbc.gda.pl.Nr_040_74987/page/n3) O tej samej pożyczce pisze [kronika Prusinowa](https://adamzorib.github.io/prusinowo/).
+
+![Numer 915](assets/u_pozyczka1848.webp)
+
+Lista wpłat na pożyczkę państwową z września 1848 roku. Kościół ze Strzeczony wpłacił 150 talarów. [132](https://archive.org/details/pbc.gda.pl.Nr_040_74987/page/n3)
 
 ### Pan Kaun poleca
 
@@ -437,6 +449,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1823** — Szkoła w Strzeczonie zamawia kronikę wydaną w Królewcu. [87](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=37)
 
 **27 VI 1842** — W nocy znika czeladnik szewski Lay. [92](https://archive.org/details/pbc.gda.pl.Nr_028_75806/page/n8)
+
+**IX 1848** — Kościół pożycza państwu 150 talarów. [132](https://archive.org/details/pbc.gda.pl.Nr_040_74987/page/n3)
 
 **1 IX 1861** — List Kauna w berlińskiej reklamie. [23](https://www.digitale-sammlungen.de/de/view/bsb10486308?page=588)
 
@@ -1082,6 +1096,15 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 130. [Deutscher Reichsanzeiger, 12 V 1891](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XTOSVX7KZDNPQ22WN5V4CX5E4AWPTRWG?issuepage=7) · DE  
    S. 7: ławnicy sądu do spraw rent w Człuchowie, wśród nich Albert Kaun ze Strzeczony. — Odczyt ze skanu · XII 2026
+
+131. [Amtsblatt der Regierung zu Marienwerder, 1842, s. 100](https://archive.org/details/bub_gb_r8kDAAAAcAAJ/page/n249/mode/1up) · DE  
+   wypłaty dla pogorzelców, Johann Müller — Odczyt ze skanu · XII 2026
+
+132. [Amtsblatt der Regierung zu Marienwerder nr 40, 4 X 1848, s. 246](https://archive.org/details/pbc.gda.pl.Nr_040_74987/page/n3) · DE  
+   wpłaty na dobrowolną pożyczkę państwową od 24 do 30 września 1848 roku, pozycja 915 — Odczyt ze skanu · XII 2026
+
+133. [Breslauer Zeitung, 9 V 1848](https://www.deutsche-digitale-bibliothek.de/newspaper/item/R24UTNEHJFQ3GWDLK2J2ZYON4F7BXJUN?issuepage=9) · DE  
+   warunki dobrowolnej pożyczki państwowej na pięć procent — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
