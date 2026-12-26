@@ -224,11 +224,19 @@ Trzech chłopaków ze Strzeczony skończyło progimnazjum w Debrznie: Paul Hass
 
 ### Kupiec od bydła
 
-Na początku 1907 roku majątek Schildberg pod Strzeczoną kupił Max Joseph, handlarz bydła. Zapłacił 300 000 marek. Wcześniej majątek należał do Hugona Bartza. [88](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599108/page/n1) W 1903 roku majątek razem z folwarkiem w Buchowie miał 922 hektary i gorzelnię parową. Właścicielem był wtedy Hermann Buchler. [40](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n181/mode/1up) Teraz zostało 1200 mórg, czyli około 300 hektarów. Gazeta nazwała to resztówką, czyli tym, co zostaje po podziale majątku. [88](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599108/page/n1) Kto dostał pozostałą ziemię, nie wiemy.
+Na początku 1907 roku majątek Schildberg pod Strzeczoną kupił Max Joseph, handlarz bydła. Zapłacił 300 000 marek. Wcześniej majątek należał do Hugona Bartza. [88](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599108/page/n1) W 1903 roku majątek razem z folwarkiem w Buchowie miał 922 hektary i gorzelnię parową. Właścicielem był wtedy Hermann Buchler. [40](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n181/mode/1up) Teraz zostało 1200 mórg, czyli około 300 hektarów. Gazeta nazwała to resztówką, czyli tym, co zostaje po podziale majątku. [88](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599108/page/n1) Kto dostał pozostałą ziemię, nie wiemy.
 
 ### Ciężko ranny
 
 We wrześniu 1914 roku, w pierwszych tygodniach wojny światowej, na liście strat znalazł się sierżant Richard Zander ze Strzeczony. Służył w pułku dragonów, czyli w konnicy, w Saarbrücken. Był ciężko ranny. [82](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS021474_71069217/page/n5) Czy przeżył, nie wiemy.
+
+### Listy strat
+
+W czasie pierwszej wojny drukowano w Niemczech listy strat, z nazwiskami rannych, zaginionych i zabitych. Dzisiejszy indeks tych list ma 138 wpisów z miejscem Stretzin w powiecie człuchowskim. Nazwa bywa przekręcona, na przykład Strzin. To 116 osób, jeśli liczyć nazwisko z imieniem. Kto był ranny dwa razy, trafiał na listę dwa razy. Przy 28 nazwiskach stoi słowo „tot”, czyli „nie żyje”. [91](https://doi.org/10.5281/zenodo.18330751)
+
+Na listach z 1914 roku: Friedrich Schwanz, Kaul Krowke, Bernhard Templin, Albert Hauth, Reinhard Zander, Julius Stürmer II. Z 1915 roku: Johann Arndt, Karl Knop, Paul Papenfuß, Paul Volkmann, Johann Scharmer, Reinhard Sülz, Emil Glabau, Albert Kroll. Z 1916 roku: Emil Schramm, Johann Schramm, Ernst Arndt, Franz Modrow. Z 1917 roku: Wilhelm Koltermann, Albert Stöckmann. Z 1918 roku: Emil Schirkowski, Friedrich Dittmann, Paul Tolksdorf, Gustav Schülke, Emil Volkmann, Emil Steffen, Josef Papenfuß, Johann Becker. Przy nazwisku Albert Kroll późniejsza lista podaje jeszcze coś innego. To pomyłka albo dwóch ludzi. [91](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu. Wpisów bez nazwy powiatu nie liczono, więc zabitych mogło być więcej.
+
+Reinhard Zander z tej listy służył w artylerii. To nie jest Richard Zander z poprzedniego rozdziału, który był dragonem. Albert Rode był na liście zaginionych w czerwcu 1917 roku. Rok później podano, że wrócił. W grudniu 1918 roku stoi na liście jeńców wymienionych z Francją. [91](https://doi.org/10.5281/zenodo.18330751) To najpewniej wciąż ten sam człowiek. Miejsce na liście mogło być miejscem urodzenia, więc część tych ludzi mogła już mieszkać gdzie indziej.
 
 ## 1918–1945 · Mleko z arszenikiem
 
@@ -362,7 +370,9 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1904** — Pług wyoruje skarb. [1](https://polona.pl/preview/4ba9361c-819e-4c12-b50b-16179b441b72)
 
-**II 1907** — Max Joseph kupuje majątek Schildberg za 300 000 marek. [88](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599108/page/n1)
+**II 1907** — Max Joseph kupuje majątek Schildberg za 300 000 marek. [88](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599108/page/n1)
+
+**1914–1919** — Listy strat z wojny. Przy 28 nazwiskach słowo „nie żyje”. [91](https://doi.org/10.5281/zenodo.18330751)
 
 **2 XI 1921** — Wyrok sądu w Pile. [43](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS021474_71070985/page/n3/mode/1up)
 
@@ -616,7 +626,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    S. 396, nr 7439–7440: „Streczin (Stretzin)”, wieś królewska, 338 dusz, filia Debrzna; młyn, 6 dusz. — Odczyt ze skanu · XII 2026
 
 21. [Schroetter i Engelhardt, Karte von Ost-Preussen nebst Preussisch Litthauen und West-Preussen, arkusz XIV](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg) · MAPA  
-   Mapa 1∶150 000 z pomiarów w latach 1796–1802. Egzemplarz ze zbiorów Davida Rumseya. — Odczyt ze skanu · XII 2026
+   Mapa 1∶150 000 z pomiarów w latach 1796–1802. Egzemplarz ze zbiorów Davida Rumseya. — Odczyt ze skanu · XII 2026
 
 22. [Amtsblatt der Kgl. Regierung zu Marienwerder, 1845](https://www.digitale-sammlungen.de/de/view/bsb10014917?page=711) · DE  
    Podział i scalanie gruntów w Strzeczonie, komisarz Märtins w Człuchowie. — Tekst rozpoznany maszynowo · XII 2026
@@ -637,7 +647,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    S. 144–145, nr 309 i 310: wieś (675 mieszkańców) i Stretzinermühle (33). — Odczyt ze skanu · XII 2026
 
 28. [Karte des Deutschen Reiches 1∶100 000, arkusz 160 Friedland i. Westpr.](http://maps.mapywig.org/m/German_maps/series/100K_KDR_Generalstabskarte/600dpi/KDR100_160_Friedland_i._Westpr._nnvmklZ_BN_Sygn.ZZK_S-4_547.jpg) · MAPA  
-   Pomiar z 1874 roku z późniejszymi uzupełnieniami, druk bez daty. Biblioteka Narodowa, ZZK S-4 547, serwis Mapster. — Odczyt ze skanu · XII 2026
+   Pomiar z 1874 roku z późniejszymi uzupełnieniami, druk bez daty. Biblioteka Narodowa, ZZK S-4 547, serwis Mapster. — Odczyt ze skanu · XII 2026
 
 29. [„Stettiner Zeitung” nr 124 z 31 V 1872](https://archive.org/details/jbc.bj.uj.edu.pl.0119_NDIGCZAS042923_103066356) · DE  
    Sprzedaż wolnego sołectwa spadkobierców Mahlwega w Strzeczonie, ok. 370 mórg. — Tekst rozpoznany maszynowo · XII 2026
@@ -817,13 +827,16 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    S. XXXI: „Die Dorfschule zu Stretzin”. — Odczyt ze skanu · XII 2026
 
 88. [Thorner Zeitung, 3 II 1907](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599108/page/n1) · DE  
-   Krótka wiadomość z Debrzna: handlarz bydła Max Joseph kupił od Hugona Bartza resztówkę („Restgut”) Schildberg, 1200 mórg, za 300 000 marek. — Odczyt ze skanu · XII 2026
+   Krótka wiadomość z Debrzna: handlarz bydła Max Joseph kupił od Hugona Bartza resztówkę („Restgut”) Schildberg, 1200 mórg, za 300 000 marek. — Odczyt ze skanu · XII 2026
 
 89. [„Der Gesellige”, Grudziądz, nr 97, 1891](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_097_245541/page/n2) · DE  
    Wiadomość z Debrzna z 26 kwietnia: msza dla katolików z Debrzna w Strzeczonie — Odczyt ze skanu · XII 2026
 
 90. [„Der Gesellige”, Grudziądz, nr 220, 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_220_260897/page/n4) · DE  
    List czytelnika z Debrzna z 17 września: dzieci ze Strzeczony mają wolne z powodu manewrów — Odczyt ze skanu · XII 2026
+
+91. [Deutsche Verlustlisten des Ersten Weltkriegs, zbiór danych Verein für Computergenealogie, 2025, CC0](https://doi.org/10.5281/zenodo.18330751) · DE  
+   Indeks niemieckich list strat: 138 wpisów z miejscem Stretzin, Kreis Schlochau, 116 różnych nazwisk z imieniem, 28 ze słowem „tot”. Także z przekręconą nazwą, na przykład Strzin. Wpisów bez nazwy powiatu nie liczono. Indeks, nie skan. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
 
