@@ -4,7 +4,7 @@ Kronika lokalna wsi w gminie Rzeczenica. Kopia tekstu strony, utworzona skryptem
 
 ## Do 1454 · Prawo do targu
 
-Strzeczona leży cztery kilometry na północ od Debrzna, tam gdzie schodzą się drogi z Debrzna, Barkowa, Uniechowa i [Słupi](https://adamzorib.github.io/slupia/). [46](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2469_Pr_Friedland_1938.jpg) Do 1945 roku nazywała się Stretzin. Nazwa jest starsza niż pierwszy przywilej. Już w 1340 roku pisarz z Malborka zanotował ją jako „Tstrezcino”. [5](https://archive.org/details/dlibra.bibliotekaelblaska.pl.10102_300.167990010/page/n11/mode/1up)
+Strzeczona leży cztery kilometry na północ od Debrzna, tam gdzie schodzą się drogi z Debrzna, Barkowa, Uniechowa i Słupi. [46](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2469_Pr_Friedland_1938.jpg) Do 1945 roku nazywała się Stretzin. Nazwa jest starsza niż pierwszy przywilej. Już w 1340 roku pisarz z Malborka zanotował ją jako „Tstrezcino”. [5](https://archive.org/details/dlibra.bibliotekaelblaska.pl.10102_300.167990010/page/n11/mode/1up)
 
 ### Garnuszek pełen srebra
 
@@ -298,11 +298,13 @@ W 1939 roku gmina miała 904 mieszkańców, razem z majątkiem Schildberg i 
 
 ### Własna gmina
 
-Po wojnie Strzeczona była siedzibą gminy. Należały do niej tylko Barkowo, [Myśligoszcz](https://adamzorib.github.io/mysligoszcz/), Słupia, Uniechów i sama Strzeczona. Żadna gmina w powiecie nie miała mniej gromad. [49](https://polona.pl/preview/99632b29-96ee-4580-bfce-e6edf7f204bb) [48](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1993-tom-2/slupskie_studia_historyczne-r1993-t2-s155-162.pdf)
+Po wojnie Strzeczona była siedzibą gminy. Należały do niej tylko Barkowo, Myśligoszcz, Słupia, Uniechów i sama Strzeczona. Żadna gmina w powiecie nie miała mniej gromad. [49](https://polona.pl/preview/99632b29-96ee-4580-bfce-e6edf7f204bb) [48](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1993-tom-2/slupskie_studia_historyczne-r1993-t2-s155-162.pdf)
 
 ![Gmina Strzeczona](assets/gmina1948.webp)
 
 Pięć gromad w dzienniku urzędowym, z polskimi i niemieckimi nazwami. [49](https://polona.pl/preview/99632b29-96ee-4580-bfce-e6edf7f204bb)
+
+Jesienią 1954 roku gminę zniesiono, a Strzeczona została siedzibą [gromady](https://adamzorib.github.io/czarne/slownik.html#gromada). Należała do niej jeszcze tylko [Słupia](https://adamzorib.github.io/slupia/). [100](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773) Przetrwała siedem lat. Z początkiem 1962 roku zniesiono gromady Strzeczona i [Cierznie](https://adamzorib.github.io/cierznie/), a w ich miejsce powstała gromada [Debrzno](https://adamzorib.github.io/debrzno/). [48](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1993-tom-2/slupskie_studia_historyczne-r1993-t2-s155-162.pdf)
 
 ### Kto został
 
@@ -313,6 +315,8 @@ Nie wszyscy przyjechali z wyboru. We wrześniu 1947 roku obok 113 rodzin polsk
 ### Cegła za darmo
 
 Na początku lat sześćdziesiątych wieś postanowiła zbudować dom kultury. Traktorem i końmi zwieziono 20 tysięcy cegieł z rozebranych domów w Debrznie. Nic nie kosztowały. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65710) Trzykilometrowa droga do Słupi była taka, że wiosną i jesienią wozy tonęły w błocie po osie. Mieszkańcy obu wsi obiecali kamienie z własnych pól i wycięcie 150 drzew. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65710)
+
+W styczniu 1965 roku w środku wsi rósł też nowy sklep. „Dwa lata wspólnie »pyskowaliśmy« na różnych zebraniach”, wspominał jeden z gospodarzy. Otwarcie zapowiadano na wiosnę. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65710)
 
 Na nowy dom kultury trzeba było jednak czekać dwadzieścia lat. Zaczęto go w 1986 roku, a budowa trwała dwa i pół roku. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3993)
 
@@ -330,11 +334,25 @@ W 1969 roku państwowa firma z Koszalina szukała w Strzeczonie chętnych do
 
 ### Jak uratowano szkołę
 
-W 2001 roku dziecko w szkole w Strzeczonie kosztowało gminę prawie trzy razy więcej niż w Debrznie. „Gdyby na zimno odnosić się do liczb”, szkołę trzeba by zamknąć, mówił burmistrz. Zaproponowano więc zamianę: starsze dzieci ze Strzeczony pojadą do Debrzna, a młodsze z Debrzna do Strzeczony. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67571) Tak się stało. Dwa lata później uczyły się tu najmłodsze klasy, a część dzieci dowożono z miasta. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74563) W 2005 roku znów mówiono o zamknięciu. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81767)
+W 2001 roku dziecko w szkole w Strzeczonie kosztowało gminę prawie trzy razy więcej niż w Debrznie. „Gdyby na zimno odnosić się do liczb”, szkołę trzeba by zamknąć, mówił burmistrz. Zaproponowano więc zamianę: starsze dzieci ze Strzeczony pojadą do Debrzna, a młodsze z Debrzna do Strzeczony. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67571) Tak się stało. Dwa lata później uczyły się tu najmłodsze klasy, a część dzieci dowożono z miasta. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74563) W 2005 roku znów mówiono o zamknięciu. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81767) Najmłodsi mieli jeździć do [Myśligoszczy](https://adamzorib.github.io/mysligoszcz/), a w szkole planowano mieszkania. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81767) Pod koniec roku gazeta podsumowała, że filia w Strzeczonie przestała istnieć. [101](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81972)
 
 ### Strzeczonianki
 
 We wrześniu 2003 roku, podczas dożynek, otwarto wyremontowany dom kultury. Pierwsze wystąpiły Strzeczonianki. Osiem kobiet i „grajek” występowało już od prawie trzydziestu lat. Śpiewali i opowiadali dowcipy. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74563)
+
+W 2003 roku wieś miała też filię biblioteki z Debrzna. [102](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74544)
+
+### Dziesięć do dwóch
+
+Latem 2005 roku w Strzeczonie kobiety zagrały w piłkę z mężczyznami. Grali sami mieszkańcy. Mężczyźni wygrali 10:2, ale według gazety „walka była bardzo zacięta”. Rewanż miał być jeszcze w wakacje. [103](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81943) Czy był, nie wiemy.
+
+### Mróz w sadzie
+
+Wiosną 2007 roku mróz zniszczył kwiaty drzew. Sadownik ze Strzeczony wyliczał gazecie straty w sadach powiatu. Czereśnie zmarzły prawie wszystkie, wiśnie w siedemdziesięciu procentach, jabłonie w sześćdziesięciu. Najlepiej wyszły śliwy. [104](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82052) W 2008 roku sad w Strzeczonie miał 120 hektarów. Burmistrz Debrzna podał go wtedy jako przykład miejsca, gdzie mogłyby stanąć wiatraki. [105](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82591)
+
+### Nowe okna w kościele
+
+W listopadzie 2009 roku proboszcz z Debrzna opowiadał o remontach. W kościele w Strzeczonie odnowiono ołtarz, pomalowano wnętrze i wymieniono okna. [106](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82466)
 
 ### „Trzeba konie kupić”
 
@@ -428,6 +446,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1948** — Gmina Strzeczona z pięcioma gromadami. [49](https://polona.pl/preview/99632b29-96ee-4580-bfce-e6edf7f204bb)
 
+**5 X 1954** — Uchwała o gromadzie Strzeczona. [100](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773)
+
 **1957** — Bolesław Neska zostaje sołtysem. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3993)
 
 **23 II 1958** — Kościół w rejestrze zabytków. [63](https://pl.wikipedia.org/wiki/Strzeczona)
@@ -441,6 +461,12 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **II 2001** — Pomysł zamiany klas z Debrznem. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67571)
 
 **IX 2003** — Otwarcie wyremontowanego domu kultury. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74563)
+
+**2005** — Koniec szkolnej filii w Strzeczonie. [101](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81972)
+
+**VII 2005** — Gazeta pisze o meczu kobiet z mężczyznami. [103](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81943)
+
+**V 2007** — Mróz niszczy kwiaty w sadach. [104](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82052)
 
 **2009** — Nowa droga z Barkowa. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82452)
 
@@ -903,6 +929,27 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 99. [„Der Gesellige”, Grudziądz, nr 300, 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_300_260991/page/n7) · DE  
    Ogłoszenie z 20 grudnia: majątek pani Lazarus na sprzedaż — Odczyt ze skanu · XII 2026
+
+100. [Dziennik Urzędowy Wojewódzkiej Rady Narodowej w Koszalinie, 1954, nr 17, 27 XI 1954](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773) · PL  
+   S. 96, uchwała z 5 X 1954. Gromada Strzeczona: Strzeczona i Słupia. — Odczyt ze skanu · XII 2026
+
+101. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 30 XII 2005](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81972) · PL  
+   S. 4, przegląd roku: „Przestała natomiast istnieć filia debrzneńskiego Zespołu Szkół w Strzeczonie”. — Odczyt ze skanu · XII 2026
+
+102. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 4 IV 2003](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74544) · PL  
+   S. 5: biblioteka w Debrznie ma filie w Strzeczonie i Starym Gronowie. — Tekst rozpoznany maszynowo · XII 2026
+
+103. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 8 VII 2005](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81943) · PL  
+   S. 16: mecz drużyn kobiet i mężczyzn w Strzeczonie, 10:2. — Tekst rozpoznany maszynowo · XII 2026
+
+104. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 11 V 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82052) · PL  
+   S. 3: straty po przymrozkach, wylicza sadownik ze Strzeczony. — Tekst rozpoznany maszynowo · XII 2026
+
+105. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 24 XII 2008](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82591) · PL  
+   S. 4: burmistrz o wiatrakach i 120-hektarowym sadzie w Strzeczonie. — Tekst rozpoznany maszynowo · XII 2026
+
+106. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 27 XI 2009](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82466) · PL  
+   S. 4: rozmowa z proboszczem z Debrzna, remonty w kościele w Strzeczonie. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
