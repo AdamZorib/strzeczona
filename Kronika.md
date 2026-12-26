@@ -208,6 +208,10 @@ W październiku 1898 roku ogień zniszczył stodoły i obory właściciela m�
 
 Jesienią 1899 roku dwunastoletni syn gospodarza Redmanna przewrócił się na szosie. Rana na goleni była ledwie widoczna. Wdało się zakażenie krwi i mimo pomocy lekarza chłopiec umarł. [39](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_271_259515)
 
+### Lekcja przy armatach
+
+17 września 1900 roku szkoła w Strzeczonie odwołała lekcje. Pod [Debrznem](https://adamzorib.github.io/debrzno/) odbywały się wielkie manewry i dzieci mogły pójść je oglądać. [90](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_220_260897/page/n4)
+
 ### Generał
 
 15 sierpnia 1892 roku urodził się w Strzeczonie Walther Nehring, syn właściciela ziemskiego. Rodzice szybko się stąd wyprowadzili, w 1898 roku mieszkali już w Sopocie. Nehring był potem generałem armii hitlerowskich Niemiec i dowodził wojskami pancernymi. [34](https://www.digitale-sammlungen.de/de/view/bsb00016337?page=55) [35](https://archive.org/details/pbc.gda.pl.Nr_036_73081)
@@ -353,6 +357,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **X 1898** — Pożar u właściciela młyna Kuchenbeckera. [66](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_246_259307)
 
 **1 IV 1899** — Otwarcie poczty. [38](https://archive.org/details/pbc.gda.pl.Nr_013_73999)
+
+**17 IX 1900** — Szkoła odwołuje lekcje z powodu manewrów. [90](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_220_260897/page/n4)
 
 **1904** — Pług wyoruje skarb. [1](https://polona.pl/preview/4ba9361c-819e-4c12-b50b-16179b441b72)
 
@@ -815,6 +821,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 89. [„Der Gesellige”, Grudziądz, nr 97, 1891](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_097_245541/page/n2) · DE  
    Wiadomość z Debrzna z 26 kwietnia: msza dla katolików z Debrzna w Strzeczonie — Odczyt ze skanu · XII 2026
+
+90. [„Der Gesellige”, Grudziądz, nr 220, 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_220_260897/page/n4) · DE  
+   List czytelnika z Debrzna z 17 września: dzieci ze Strzeczony mają wolne z powodu manewrów — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
