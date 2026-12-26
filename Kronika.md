@@ -352,7 +352,7 @@ Na nowy dom kultury trzeba było jednak czekać dwadzieścia lat. Zaczęto go w�
 
 ### Strażaczki
 
-W latach sześćdziesiątych wieś miała żeńską drużynę strażacką. Kobiety sprawdzały, czy zagrody są bezpieczne, i prowadziły zespół estradowy. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66664) Jedna z nich miała 22 lata, prowadziła gospodarstwo prawie sama i była jeszcze radną. [51](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66025)
+W latach sześćdziesiątych wieś miała żeńską drużynę strażacką. Kobiety sprawdzały, czy zagrody są bezpieczne, i prowadziły zespół estradowy. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66664) Jedna z nich miała 22 lata, prowadziła gospodarstwo prawie sama i była jeszcze radną. [51](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66025) W lipcu 2005 roku gazeta opisała sześćdziesięciolecie straży w Strzeczonie. Świętowano je w Debrznie, razem z tamtejszą jednostką. W zawodach gminy strażacy ze Strzeczony byli wtedy czwarci na cztery drużyny. [127](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81945)
 
 ### Własne sanie
 
@@ -372,11 +372,19 @@ We wrześniu 2003 roku, podczas dożynek, otwarto wyremontowany dom kultury. Pi
 
 W 2003 roku wieś miała też filię biblioteki z Debrzna. [102](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74544)
 
+### Film na andrzejki
+
+W listopadzie 2003 roku w świetlicy pokazano dzieciom film, a potem była dyskoteka. Bawiło się około pięćdziesięciu dzieci i młodzieży. „Jak na taką miejscowość jak Strzeczona to bardzo dużo”, mówił dyrektor domu kultury z Debrzna. [126](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74593)
+
+W grudniu 2005 roku dzieci zagrały w jasełkach aniołów, pasterzy, Marię i Józefa. Ćwiczyły od kilku tygodni. Pomagali im rodzice, wolontariusze i rada sołecka. [128](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81971) We wrześniu 2006 roku na wiejskich dożynkach młodzież urządziła pokaz mody, który rozbawił widzów. [129](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81635)
+
 ### Dziesięć do dwóch
 
 Latem 2005 roku w Strzeczonie kobiety zagrały w piłkę z mężczyznami. Grali sami mieszkańcy. Mężczyźni wygrali 10:2, ale według gazety „walka była bardzo zacięta”. Rewanż miał być jeszcze w wakacje. [103](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81943) Czy był, nie wiemy.
 
 ### Mróz w sadzie
+
+We wrześniu 2003 roku gazeta pisała o dwojgu gościach ze Szwecji. Gmina Debrzno szukała inwestorów i pokazała im między innymi sad w Strzeczonie. Goście pytali, czy sadownik sprzedawałby owoce szwedzkim firmom, i spróbowali jabłek. Burmistrz Debrzna nie obiecywał za dużo. Mówił, że tamtejsi przedsiębiorcy są „jak dobra ryba, która nie da się złapać na byle jaką przynętę”. [125](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74581)
 
 Wiosną 2007 roku mróz zniszczył kwiaty drzew. Sadownik ze Strzeczony wyliczał gazecie straty w sadach powiatu. Czereśnie zmarzły prawie wszystkie, wiśnie w siedemdziesięciu procentach, jabłonie w sześćdziesięciu. Najlepiej wyszły śliwy. [104](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82052) W 2008 roku sad w Strzeczonie miał 120 hektarów. Burmistrz Debrzna podał go wtedy jako przykład miejsca, gdzie mogłyby stanąć wiatraki. [105](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82591)
 
@@ -505,6 +513,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **II 2001** — Pomysł zamiany klas z Debrznem. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67571)
 
 **IX 2003** — Otwarcie wyremontowanego domu kultury. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74563)
+
+**XI 2003** — Gazeta o filmie i dyskotece dla dzieci. [126](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74593)
 
 **2005** — Koniec szkolnej filii w Strzeczonie. [101](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81972)
 
@@ -1048,6 +1058,21 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 124. [Amtsblatt der Regierung zu Marienwerder, 1896](https://www.digitale-sammlungen.de/de/view/bsb11734620?page=245) · DE  
    S. 117: burmistrz Hempel z Czarnego wybrany na burmistrza Jastrowia — Odczyt ze skanu · XII 2026
+
+125. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 5 IX 2003](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74581) · PL  
+   S. 6: wizyta gości ze Szwecji w gminie Debrzno, między innymi w sadzie w Strzeczonie. Wypowiedź burmistrza. — Tekst rozpoznany maszynowo · XII 2026
+
+126. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 28 XI 2003](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74593) · PL  
+   S. 10: film i dyskoteka dla dzieci w świetlicy w Strzeczonie. — Tekst rozpoznany maszynowo · XII 2026
+
+127. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 22 VII 2005](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81945) · PL  
+   S. 9: zawody strażaków w Debrznie i sześćdziesięciolecie jednostek z Debrzna i Strzeczony. — Tekst rozpoznany maszynowo · XII 2026
+
+128. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 23 XII 2005](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81971) · PL  
+   S. 7: jasełka w Cierzniach i Strzeczonie. — Tekst rozpoznany maszynowo · XII 2026
+
+129. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 29 IX 2006](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81635) · PL  
+   S. 12: wiejskie dożynki w Strzeczonie, pokaz mody młodzieży. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
