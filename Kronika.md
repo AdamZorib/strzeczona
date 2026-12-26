@@ -260,7 +260,7 @@ Osiem lat wcześniej bydło i owce miał w Strzeczonie kupiec Lazarus. [81](ht
 
 ### Burmistrz Jastrowia
 
-Bernhard Hempel, syn właściciela majątku, urodził się w Strzeczonie 19 sierpnia 1860 roku. Zdał maturę w Szczecinku, a w 1907 roku był burmistrzem Jastrowia. [83](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n49)
+Bernhard Hempel, syn właściciela majątku, urodził się w Strzeczonie 19 sierpnia 1860 roku. Zdał maturę w Szczecinku, a w 1907 roku był burmistrzem Jastrowia. [83](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n49) Wcześniej najpewniej rządził dwoma innymi miastami. Burmistrza Hempela z [Lędyczka](https://adamzorib.github.io/ledyczek/) wybrano w 1890 roku w [Czarnem](https://adamzorib.github.io/czarne/miasto/index.html), a stamtąd w 1896 roku w Jastrowiu. [123](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_174_232217/page/n1) [124](https://www.digitale-sammlungen.de/de/view/bsb11734620?page=245)
 
 Trzech chłopaków ze Strzeczony skończyło progimnazjum w Debrznie: Paul Hass w 1898, Bruno Panknin w 1906 i Paul Warnke w 1907 roku. Hass chciał być urzędnikiem w wojsku, a Warnke pracować na poczcie. [84](https://archive.org/details/kpbc.umk.pl.1771_Preusich_Friedland_Konigliches_Progymnasium_zu_1898_001_243522/page/n11) [85](https://archive.org/details/kpbc.umk.pl.1778_Preusich_Friedland_Konigliches_Progymnasium_zu_1906_001_243529/page/n12) [86](https://archive.org/details/kpbc.umk.pl.1780_Preusich_Friedland_Konigliches_Progymnasium_zu_1907_001_243531/page/n12)
 
@@ -1042,6 +1042,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 122. [„Deutscher Reichsanzeiger”, 5 IV 1940](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YPEJMUC4EQFATQHY24PPJ26U53CLQEKP?issuepage=19) · DE  
    S. 19: firma Gottfelda wykreślona, 28 marca 1940 roku — Odczyt ze skanu · XII 2026
+
+123. [„Der Gesellige”, Grudziądz, nr 174, 29 VII 1890](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_174_232217/page/n1) · DE  
+   Wiadomość z Czarnego z 27 lipca: wybór burmistrza Hempela z Lędyczka — Odczyt ze skanu · XII 2026
+
+124. [Amtsblatt der Regierung zu Marienwerder, 1896](https://www.digitale-sammlungen.de/de/view/bsb11734620?page=245) · DE  
+   S. 117: burmistrz Hempel z Czarnego wybrany na burmistrza Jastrowia — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
