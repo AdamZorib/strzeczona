@@ -282,7 +282,7 @@ Trzech chłopaków ze Strzeczony skończyło progimnazjum w Debrznie: Paul Hass
 
 ### Kupiec od bydła
 
-Na początku 1907 roku majątek Schildberg pod Strzeczoną kupił Max Joseph, handlarz bydła. Zapłacił 300 000 marek. Wcześniej majątek należał do Hugona Bartza. [88](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599108/page/n1) W 1903 roku majątek razem z folwarkiem w Buchowie miał 922 hektary i gorzelnię parową. Właścicielem był wtedy Hermann Buchler. [40](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n181/mode/1up) Teraz zostało 1200 mórg, czyli około 300 hektarów. Gazeta nazwała to resztówką, czyli tym, co zostaje po podziale majątku. [88](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599108/page/n1) Kto dostał pozostałą ziemię, nie wiemy.
+Na początku 1907 roku majątek Schildberg pod Strzeczoną kupił Max Joseph, handlarz bydła. Zapłacił 300 000 marek. Wcześniej majątek należał do Hugona Bartza. [88](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599108/page/n1) W 1903 roku majątek razem z folwarkiem w Buchowie miał 922 hektary i gorzelnię parową. Właścicielem był wtedy Hermann Buchler. [40](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n181/mode/1up) Tak podaje książka adresowa, najpewniej już nieaktualna. We wrześniu 1902 roku gazeta napisała, że Buchler sprzedał Schildberg Barzowi ze Szczecinka za 210 000 marek. Majątek miał wtedy 2200 mórg. [135](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_208_164103/page/n1) Barz to najpewniej ten sam człowiek co Hugo Bartz. W 1907 roku zostało 1200 mórg, czyli około 300 hektarów. Gazeta nazwała to resztówką, czyli tym, co zostaje po podziale majątku. [88](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599108/page/n1) Kto dostał pozostałą ziemię, nie wiemy.
 
 ### Doktor od świnek morskich
 
@@ -1116,6 +1116,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 134. [Lista wywiezionych ze Szczecina pod Lublin, 1940–1942](https://www.statistik-des-holocaust.de/list_ger_brb_400213.html) · DE  
    poz. 315: Meyer Gottfeld, handlarz skór, ur. 21 XI 1871; miejsce urodzenia „Stettin” poprawione ręcznie na „Stretzin”; spis zmarłych z listopada 1941 roku — Odczyt ze skanu · XII 2026
+
+135. [„Die Presse”, Toruń, nr 208, 5 IX 1902](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_208_164103/page/n1) · DE  
+   Zmiany właścicieli: Buchler sprzedał Schildberg Barzowi ze Szczecinka — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
