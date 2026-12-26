@@ -248,15 +248,15 @@ W kwietniu 1900 roku H. Sültz szukał młynarza do stałej pracy. Podpisał s
 
 17 września 1900 roku szkoła w Strzeczonie odwołała lekcje. Pod [Debrznem](https://adamzorib.github.io/debrzno/) odbywały się wielkie manewry i dzieci mogły pójść je oglądać. [90](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_220_260897/page/n4)
 
+### Generał
+
+15 sierpnia 1892 roku urodził się w Strzeczonie Walther Nehring, syn właściciela ziemskiego. Rodzice szybko się stąd wyprowadzili, w 1898 roku mieszkali już w Sopocie. Nehring był potem generałem armii hitlerowskich Niemiec i dowodził wojskami pancernymi. [34](https://www.digitale-sammlungen.de/de/view/bsb00016337?page=55) [35](https://archive.org/details/pbc.gda.pl.Nr_036_73081)
+
 ### Termin zaraz po świętach
 
 Pani Lazarus z Debrzna miała ziemię na wybudowaniach Strzeczony, czyli poza wsią. W grudniu 1900 roku część była już podzielona na działki. Zostało około trzystu mórg z budynkami, całym inwentarzem, zbożem i paszą. Kupcy mieli przyjść na miejsce 27 grudnia o pierwszej po południu. [99](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_300_260991/page/n7)
 
 Osiem lat wcześniej bydło i owce miał w Strzeczonie kupiec Lazarus. [81](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_157_245899/page/n1) Możliwe, że to ta sama rodzina. Kto kupił ziemię, nie wiemy.
-
-### Generał
-
-15 sierpnia 1892 roku urodził się w Strzeczonie Walther Nehring, syn właściciela ziemskiego. Rodzice szybko się stąd wyprowadzili, w 1898 roku mieszkali już w Sopocie. Nehring był potem generałem armii hitlerowskich Niemiec i dowodził wojskami pancernymi. [34](https://www.digitale-sammlungen.de/de/view/bsb00016337?page=55) [35](https://archive.org/details/pbc.gda.pl.Nr_036_73081)
 
 ### Burmistrz Jastrowia
 
