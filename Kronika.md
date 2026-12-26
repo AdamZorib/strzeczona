@@ -92,7 +92,7 @@ W Strzeczonie był folwark starosty. W 1663 roku zebrano na nim 330 kop żyta
 
 ### Dom na pustym miejscu
 
-Prawie czterdzieści lat po wojnie wciąż było widać jej ślady. Jakub Sampolski, dawny sługa Radziwiłłów, postawił dom tam, „gdzie od woyny Szwedckiey zadnego nie było budynku”. W 1696 roku książę potwierdził mu tę własność i dodał dwa puste gospodarstwa, w nagrodę za kilkanaście lat służby. Mógł warzyć piwo i pędzić gorzałkę, ale tylko dla siebie. [15](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+Prawie czterdzieści lat po wojnie ze Szwedami wciąż było widać jej ślady. Jakub Sampolski, dawny sługa Radziwiłłów, postawił dom tam, „gdzie od woyny Szwedckiey zadnego nie było budynku”. W 1696 roku książę potwierdził mu tę własność i dodał dwa puste gospodarstwa, w nagrodę za kilkanaście lat służby. Mógł warzyć piwo i pędzić gorzałkę, ale tylko dla siebie. [15](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
 ### Sto młodych dębów
 
@@ -208,6 +208,10 @@ W 1892 roku chorowały zwierzęta i ludzie. Bydło i owce kupca Lazarusa mia
 
 W tym samym roku na tyfus zachorowało w Strzeczonie dziesięć osób. Lekarze ustalili, że ludzie zarażali się jeden od drugiego. W [Krępsku](https://adamzorib.github.io/krepsk/) winna miała być woda ze strumienia. [80](https://www.digitale-sammlungen.de/de/view/bsb12039332?page=104) Czy ktoś w Strzeczonie umarł, sprawozdanie nie podaje.
 
+### Generał
+
+15 sierpnia 1892 roku urodził się w Strzeczonie Walther Nehring, syn właściciela ziemskiego. Rodzice szybko się stąd wyprowadzili, w 1898 roku mieszkali już w Sopocie. Nehring był potem generałem armii hitlerowskich Niemiec i dowodził wojskami pancernymi. [34](https://www.digitale-sammlungen.de/de/view/bsb00016337?page=55) [35](https://archive.org/details/pbc.gda.pl.Nr_036_73081)
+
 ### Miliony po panu Kautzu
 
 W marcu 1896 roku sąd w Inowrocławiu wezwał Hinza, wyrobnika z Debrzna. Hinz miał udowodnić, że należy mu się część milionów po panu Kautzu. Miał wszystkie papiery oprócz jednego świadectwa ślubu. Gazeta dodała, że ludzie z takim samym prawem do spadku mieszkają też w Strzeczonie. [93](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_066_257570/page/n1) Nazwisk nie podała.
@@ -247,10 +251,6 @@ W kwietniu 1900 roku H. Sültz szukał młynarza do stałej pracy. Podpisał s
 ### Lekcja przy armatach
 
 17 września 1900 roku szkoła w Strzeczonie odwołała lekcje. Pod [Debrznem](https://adamzorib.github.io/debrzno/) odbywały się wielkie manewry i dzieci mogły pójść je oglądać. [90](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_220_260897/page/n4)
-
-### Generał
-
-15 sierpnia 1892 roku urodził się w Strzeczonie Walther Nehring, syn właściciela ziemskiego. Rodzice szybko się stąd wyprowadzili, w 1898 roku mieszkali już w Sopocie. Nehring był potem generałem armii hitlerowskich Niemiec i dowodził wojskami pancernymi. [34](https://www.digitale-sammlungen.de/de/view/bsb00016337?page=55) [35](https://archive.org/details/pbc.gda.pl.Nr_036_73081)
 
 ### Termin zaraz po świętach
 
