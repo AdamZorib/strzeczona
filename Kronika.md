@@ -38,7 +38,7 @@ Rycerz Stange daje swojemu słudze urząd sołtysa. Druk z 1921 roku. [3](http
 
 ### Pieniądze dla uczniów
 
-1 października 1399 roku przez Strzeczonę przejeżdżał wielki mistrz. Jego skarbnik zapisał wydatek: „pół wiardunku uczniom w Strzeczonie”. Następnego dnia dostali pieniądze mnisi ze Szczecinka, którzy też tu byli, i miejscowy kościół. [6](https://www.digitale-sammlungen.de/de/view/bsb11811786?page=48) Dziesięć lat później znów zapisano ofiarę dla Strzeczony, dwa skojce. [7](https://www.digitale-sammlungen.de/de/view/bsb11811786?page=551) [Wiardunek](https://adamzorib.github.io/czarne/slownik.html#grzywna) był ćwiercią grzywny. Szkoła na wsi nie była wtedy czymś wyjątkowym. Z rachunków wielkiego mistrza znamy ponad trzydzieści wsi z uczniami. Strzeczona należy do czterech najwcześniejszych, jeszcze sprzed 1400 roku. [8](https://archive.org/details/IA41548224_0052)
+1 października 1399 roku przez Strzeczonę przejeżdżał wielki mistrz. Jego skarbnik zapisał wydatek: „pół wiardunku uczniom w Strzeczonie”. [Wiardunek](https://adamzorib.github.io/czarne/slownik.html#grzywna) był ćwiercią grzywny. Następnego dnia dostali pieniądze mnisi ze Szczecinka, którzy też tu byli, i miejscowy kościół. [6](https://www.digitale-sammlungen.de/de/view/bsb11811786?page=48) Dziesięć lat później znów zapisano ofiarę dla Strzeczony, dwa skojce. [7](https://www.digitale-sammlungen.de/de/view/bsb11811786?page=551) Szkoła na wsi nie była wtedy czymś wyjątkowym. Z rachunków wielkiego mistrza znamy ponad trzydzieści wsi z uczniami. Strzeczona należy do czterech najwcześniejszych, jeszcze sprzed 1400 roku. [8](https://archive.org/details/IA41548224_0052)
 
 ![„Uczniom w Strzeczonie”](assets/mistrz1399.webp)
 
@@ -80,7 +80,7 @@ Nowy dokument dla wdowy Anny Reten, druk z 1935 roku. [12](https://polona.pl/p
 
 ### Po potopie
 
-Wojna ze Szwedami spustoszyła wieś. „Gburów bywało 23, teraz ich jest 6”, zapisali urzędnicy w 1664 roku. Inne gospodarstwa „pusto leżą”. Z trzech karczem jedna była w ruinie. Dwaj komornicy, czyli ludzie bez własnego gospodarstwa, mieli obowiązek „z listami chodzić”. [13](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2) [Gbur](https://adamzorib.github.io/czarne/slownik.html#gbur) to bogatszy chłop. W młynie mielono tak mało, że młynarz oddawał tylko połowę dawnego zboża. [13](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
+Wojna ze Szwedami spustoszyła wieś. „Gburów bywało 23, teraz ich jest 6”, zapisali urzędnicy w 1664 roku. [Gbur](https://adamzorib.github.io/czarne/slownik.html#gbur) to był bogatszy chłop. Inne gospodarstwa „pusto leżą”. Z trzech karczem jedna była w ruinie. Dwaj komornicy, czyli ludzie bez własnego gospodarstwa, mieli obowiązek „z listami chodzić”. [13](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2) W młynie mielono tak mało, że młynarz oddawał tylko połowę dawnego zboża. [13](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
 
 ![„Teraz ich jest 6”](assets/opis1664.webp)
 
@@ -94,7 +94,7 @@ W Strzeczonie był folwark starosty. W 1663 roku zebrano na nim 330 kop żyta
 
 Kościół o drewnianym szkielecie stoi do dziś i jest zabytkiem. [63](https://pl.wikipedia.org/wiki/Strzeczona) Gazeta podała, że zbudowano go w 1672 roku. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82629) Inne opracowania podają osiemnasty wiek. [63](https://pl.wikipedia.org/wiki/Strzeczona) Do wcześniejszej daty pasuje dawny opis. W latach 1680–1687 kościelny wizytator zastał we wsi drewniany kościół „niedawno pobudowany”, jeszcze niepoświęcony. Ksiądz przyjeżdżał z Debrzna co drugą niedzielę. [16](https://polona.pl/preview/6f2cefa6-f12f-42fd-8521-6de2c7c50a72)
 
-Obok kościoła stoi drewniana dzwonnica z dziewiętnastego wieku. W 2010 roku budynek był świeżo po remoncie. Na odnowienie czekały jeszcze ambona, chrzcielnica i wieża. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82629)
+Obok kościoła stoi drewniana dzwonnica z dziewiętnastego wieku. W 2010 roku kościół był świeżo po remoncie. Na odnowienie czekały jeszcze ambona, chrzcielnica i wieża. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82629)
 
 ### Dom na pustym miejscu
 
@@ -108,7 +108,7 @@ Miasto Debrzno miało przy granicy lasek Below i kawałek ziemi zwany Rehwinkel
 
 ## 1772–1871 · Przystanek przy szosie
 
-### 338 mieszkańców
+### Wieś rośnie
 
 W 1823 roku słownik miejscowości zanotował 338 osób i osobno sześć w młynie. [20](https://www.digitale-sammlungen.de/de/view/bsb10000948?page=404) W grudniu 1867 roku cała gmina miała już 792 mieszkańców, ponad dwa razy więcej. [69](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) W tym czasie podzielono i scalono pola. [22](https://www.digitale-sammlungen.de/de/view/bsb10014917?page=711) Część gospodarzy mieszkała potem na wybudowaniach. Mapa podpisuje te zagrody „zu Stretzin”, czyli „należące do Strzeczony”. [28](http://maps.mapywig.org/m/German_maps/series/100K_KDR_Generalstabskarte/600dpi/KDR100_160_Friedland_i._Westpr._nnvmklZ_BN_Sygn.ZZK_S-4_547.jpg)
 
@@ -122,7 +122,7 @@ Tak mapa podpisuje samotne zagrody poza wsią. [28](http://maps.mapywig.org/m/Ge
 
 ### Książka z Królewca
 
-W 1823 roku wydrukowano w Królewcu starą kronikę o Krzyżakach i ich wojnach. Na początku książki jest lista tych, którzy ją zamówili. Stoi na niej „Die Dorfschule zu Stretzin”, czyli szkoła wiejska w Strzeczonie. [87](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=37) Ponad czterysta lat wcześniej tutejsi uczniowie dostali od wielkiego mistrza pół wiardunku. Teraz mogli poczytać o jego wojnach.
+W 1823 roku wydrukowano w Królewcu starą kronikę o Krzyżakach i ich wojnach. Na początku książki jest lista tych, którzy ją zamówili. Stoi na niej „Die Dorfschule zu Stretzin”, czyli szkoła wiejska w Strzeczonie. [87](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=37) Ponad czterysta lat wcześniej tutejsi uczniowie dostali od wielkiego mistrza pół wiardunku.
 
 Wiejskich szkół jest na tej liście pięćdziesiąt dziewięć. [87](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=37) [Czterdzieści trzy](https://adamzorib.github.io/czarne/szkoly.html#kronika1823) to najpewniej wsie z naszego portalu. Kto zdecydował o zakupie i kto zapłacił, nie wiemy.
 
@@ -144,7 +144,7 @@ W 1848 roku państwo pruskie potrzebowało pieniędzy. Brało od mieszkańców
 
 Lista wpłat na pożyczkę państwową z września 1848 roku. Kościół ze Strzeczony wpłacił 150 talarów. [132](https://archive.org/details/pbc.gda.pl.Nr_040_74987/page/n3)
 
-### Pan Kaun poleca
+### Kaun w reklamie słodu
 
 1 września 1861 roku berlińska gazeta wydrukowała list właściciela ziemskiego Kauna. Jego żona cierpiała na żołądek. Pomógł jej ekstrakt słodowy z browaru Hoffa, prosi więc o następne dwa pudełka. Pyta też, czy przetrwają podróż w takim upale. [23](https://www.digitale-sammlungen.de/de/view/bsb10486308?page=588) Była to reklama. Czy list był prawdziwy, nie da się już sprawdzić.
 
@@ -218,7 +218,7 @@ Sprawozdanie z sądu w gazecie z 14 marca 1890 roku. [33](https://archive.or
 
 W piątek 24 kwietnia 1891 roku władze zamknęły stary kościół katolicki w [Debrznie](https://adamzorib.github.io/debrzno/). Wcześniej obejrzał go budowniczy powiatowy. Dwa dni później, w niedzielę, katolicy z miasta mieli mszę w Strzeczonie. [89](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_097_245541/page/n2)
 
-### Kaun w sądzie
+### Kaun ławnikiem
 
 W maju 1891 roku urzędowa gazeta podała skład nowego sądu rozjemczego w Człuchowie. Rozstrzygał on spory o renty dla starych i niezdolnych do pracy robotników. Zasiadali w nim ławnicy: dziesięciu od pracodawców i dziesięciu od ubezpieczonych. [130](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XTOSVX7KZDNPQ22WN5V4CX5E4AWPTRWG?issuepage=7) Pracodawców reprezentował między innymi Albert Kaun, właściciel dóbr w Strzeczonie. [130](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XTOSVX7KZDNPQ22WN5V4CX5E4AWPTRWG?issuepage=7) Najpewniej ten sam Albert Kaun od 1884 roku stał na czele wiejskiej kasy. [108](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BMMWOQMW5W4OVSOHLVO3JL6ET6CFFGII?issuepage=15) Czy to on trzydzieści lat wcześniej był w reklamie słodu, nie wiemy.
 
@@ -242,13 +242,13 @@ Po polsku: sprawa milionowego spadku. Strzeczona, czyli Stretzin, jest w przedo
 
 Chętnych było wielu. Już na pierwszy termin w lutym zgłosiły się 94 osoby. [94](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_034_257459/page/n5) W październiku sąd odpowiedział wszystkim, którzy nazywali się Kautz, że nie uzna ich praw do spadku. Zmarły nazywał się naprawdę Hieronymus Switalski. Johann Gottlob Kautz tylko go adoptował. [95](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_239_257802/page/n4) Czy ktoś ze Strzeczony coś odziedziczył, nie wiemy.
 
-### Prawie dziewięćset osób
+### Szkoła, poczta i plan kolejki
 
-W 1885 roku do dwóch nauczycieli chodziło 168 dzieci. [16](https://polona.pl/preview/6f2cefa6-f12f-42fd-8521-6de2c7c50a72) W wykazie z 1887 roku stoją przy tej liczbie nazwiska: ewangelik Gustav Kaun i katolik Klemens Steinke. [70](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n91/mode/1up) Kaun pochodził najpewniej z [Biskupnicy](https://adamzorib.github.io/biskupnica/#kaun), gdzie wcześniej uczył inny nauczyciel Kaun. W 1895 roku wieś miała 893 mieszkańców. [37](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) Od kwietnia 1899 roku działała tu poczta. [38](https://archive.org/details/pbc.gda.pl.Nr_013_73999) W sierpniu 1897 roku gmina zebrała 56 marek dla powodzian. [36](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_195_264680)
+W 1885 roku do dwóch nauczycieli chodziło 168 dzieci. [16](https://polona.pl/preview/6f2cefa6-f12f-42fd-8521-6de2c7c50a72) W wykazie z 1887 roku stoją przy tej liczbie nazwiska: ewangelik Gustav Kaun i katolik Klemens Steinke. [70](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n91/mode/1up) Kaun pochodził najpewniej z [Biskupnicy](https://adamzorib.github.io/biskupnica/#kaun), gdzie wcześniej uczył inny nauczyciel Kaun. W 1895 roku wieś miała 893 mieszkańców. [37](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) W sierpniu 1897 roku gmina zebrała 56 marek dla powodzian. [36](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_195_264680)
 
-W 1898 roku planowano też małą kolej z Uniechowa przez Strzeczonę i Debrzno do Lipki. [96](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_241_259302/page/n4) Więcej o niej jest w [kronice Uniechowa](https://adamzorib.github.io/uniechow/#wezel1898).
+W 1898 roku planowano też małą kolej z Uniechowa przez Strzeczonę i Debrzno do Lipki. [96](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_241_259302/page/n4) Więcej o niej jest w [kronice Uniechowa](https://adamzorib.github.io/uniechow/#wezel1898). Od kwietnia 1899 roku działała w Strzeczonie poczta. [38](https://archive.org/details/pbc.gda.pl.Nr_013_73999)
 
-### Czternaście sztuk bydła
+### Młyn z turbinami i pożar
 
 W 1891 roku młyn miał już dwie turbiny. Woda spadała na nie z wysokości 2,6 metra. Za młynem struga płynęła szybko po żwirze, między olchami. [74](https://archive.org/details/dlibra.bibliotekaelblaska.pl.B3_400.255985311/page/n132)
 
@@ -286,11 +286,15 @@ Osiem lat wcześniej bydło i owce miał w Strzeczonie kupiec Lazarus. [81](ht
 
 Bernhard Hempel, syn właściciela majątku, urodził się w Strzeczonie 19 sierpnia 1860 roku. Zdał maturę w Szczecinku, a w 1907 roku był burmistrzem Jastrowia. [83](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n49) Wcześniej najpewniej rządził dwoma innymi miastami. Burmistrza Hempela z [Lędyczka](https://adamzorib.github.io/ledyczek/) wybrano w 1890 roku w [Czarnem](https://adamzorib.github.io/czarne/miasto/index.html), a stamtąd w 1896 roku w Jastrowiu. [123](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_174_232217/page/n1) [124](https://www.digitale-sammlungen.de/de/view/bsb11734620?page=245)
 
+### Trzej absolwenci z Debrzna
+
 Trzech chłopaków ze Strzeczony skończyło progimnazjum w Debrznie: Paul Hass w 1898, Bruno Panknin w 1906 i Paul Warnke w 1907 roku. Hass chciał być urzędnikiem w wojsku, a Warnke pracować na poczcie. [84](https://archive.org/details/kpbc.umk.pl.1771_Preusich_Friedland_Konigliches_Progymnasium_zu_1898_001_243522/page/n11) [85](https://archive.org/details/kpbc.umk.pl.1778_Preusich_Friedland_Konigliches_Progymnasium_zu_1906_001_243529/page/n12) [86](https://archive.org/details/kpbc.umk.pl.1780_Preusich_Friedland_Konigliches_Progymnasium_zu_1907_001_243531/page/n12)
 
-### Kupiec od bydła
+### Majątek Schildberg
 
-Na początku 1907 roku majątek Schildberg pod Strzeczoną kupił Max Joseph, handlarz bydła. Zapłacił 300 000 marek. Wcześniej majątek należał do Hugona Bartza. [88](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599108/page/n1) W 1903 roku majątek razem z folwarkiem w Buchowie miał 922 hektary i gorzelnię parową. Właścicielem był wtedy Hermann Buchler. [40](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n181/mode/1up) Tak podaje książka adresowa, najpewniej już nieaktualna. We wrześniu 1902 roku gazeta napisała, że Buchler sprzedał Schildberg Barzowi ze Szczecinka za 210 000 marek. Majątek miał wtedy 2200 mórg. [135](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_208_164103/page/n1) Barz to najpewniej ten sam człowiek co Hugo Bartz. W 1907 roku zostało 1200 mórg, czyli około 300 hektarów. Gazeta nazwała to resztówką, czyli tym, co zostaje po podziale majątku. [88](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599108/page/n1) Kto dostał pozostałą ziemię, nie wiemy.
+Majątek Schildberg, dziś Podlasie, leżał pod Strzeczoną. [49](https://polona.pl/preview/99632b29-96ee-4580-bfce-e6edf7f204bb) We wrześniu 1902 roku gazeta napisała, że Buchler sprzedał go Barzowi ze Szczecinka za 210 000 marek. Majątek miał wtedy 2200 mórg. [135](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_208_164103/page/n1) Książka adresowa z 1903 roku podaje jeszcze Hermanna Buchlera, więc jest najpewniej nieaktualna. Według niej majątek razem z folwarkiem w Buchowie miał 922 hektary i gorzelnię parową. [40](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n181/mode/1up)
+
+Na początku 1907 roku Schildberg kupił Max Joseph, handlarz bydła. Zapłacił 300 000 marek. Sprzedał mu go Hugo Bartz, najpewniej ten sam człowiek co Barz. Zostało wtedy 1200 mórg, czyli około 300 hektarów. Gazeta nazwała to resztówką, czyli tym, co zostaje po podziale majątku. [88](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599108/page/n1) Kto dostał pozostałą ziemię, nie wiemy.
 
 ### Doktor od świnek morskich
 
@@ -318,7 +322,7 @@ Reinhard Zander z tej listy służył w artylerii. To nie jest Richard Zander 
 
 ## 1918–1945 · Mleko z arszenikiem
 
-### Sprawa z Piły
+### Otrucie Anny Redmann
 
 8 września 1919 roku ktoś dosypał arszeniku do mleka Anny Redmann, starszej kobiety z jednego z gospodarstw. Umarła. Dwa lata później sąd przysięgłych w Pile uznał, że zrobiła to osoba z tej samej wsi i że próbowała otruć jeszcze dwie osoby, w tym pielęgniarkę. Zapadł wyrok śmierci. [43](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS021474_71070985/page/n3/mode/1up) W styczniu 1922 roku gazeta z Dortmundu napisała, że Sąd Rzeszy, najwyższy sąd w Niemczech, odrzucił skargę na ten wyrok. Według niej skazana była siostrzenicą Anny Redmann, przez kilka lat u niej pracowała i najpewniej chciała przejąć gospodarstwo. Za datę otrucia ta gazeta podaje marzec 1919 roku. [115](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GRNKCNIDPWTFJ7BRDEPMKO4SLBPXCIIJ?issuepage=3) Czy wyrok wykonano, nie wiemy.
 
@@ -340,29 +344,29 @@ W listopadzie 1937 roku powstała tu chłopska spółdzielnia. Członkowie prz
 
 W październiku 1906 roku do rejestru firm wpisano kupca ze Strzeczony, Josepha Gottfelda. [110](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DGW6JQA3CU6VUD2RN6J674CUEEHJP2RP?issuepage=18) Firma działała ponad trzydzieści lat. W październiku 1938 roku urzędowa gazeta podała jej nową nazwę, Josef Gottfeld-Stretzin. W tym samym ogłoszeniu zmieniono też wpisy kilku firm z Debrzna. [120](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DVGKA6OD4OJC6E4EBR7D2UTJULKWHZVN?issuepage=13) 28 marca 1940 roku ją wykreślono. [122](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YPEJMUC4EQFATQHY24PPJ26U53CLQEKP?issuepage=19) Czym Gottfeld handlował, dlaczego firma zniknęła i co się z nim stało, nie wiemy.
 
+![Firma J. Gottfeld-Stretzin](assets/u_gottfeld1906.webp)
+
+Sąd w Debrznie wpisuje firmę do rejestru 17 października 1906 roku. [110](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DGW6JQA3CU6VUD2RN6J674CUEEHJP2RP?issuepage=18)
+
 Na liście Żydów wywiezionych w lutym 1940 roku ze Szczecina pod Lublin jest Meyer Gottfeld, handlarz skór, urodzony 21 listopada 1871 roku. Jako miejsce urodzenia wpisano mu Szczecin, po niemiecku Stettin. Potem ktoś to skreślił i dopisał ręcznie „Stretzin”, czyli Strzeczona. Meyer najpewniej więc urodził się tutaj. Zmarł na tyfus plamisty w getcie w Piaskach 3 listopada 1941 roku. Miał 69 lat. Czy był krewnym Josepha, nie wiemy. [134](https://www.statistik-des-holocaust.de/list_ger_brb_400213.html)
 
 ![Stettin czy Stretzin](assets/u_gottfeld1941.webp)
 
 Wiersz z listy rady żydowskiej w Lublinie. Przy Meyerze Gottfeldzie ktoś skreślił Szczecin i dopisał Strzeczonę. [134](https://www.statistik-des-holocaust.de/list_ger_brb_400213.html)
 
-![Firma J. Gottfeld-Stretzin](assets/u_gottfeld1906.webp)
-
-Sąd w Debrznie wpisuje firmę do rejestru 17 października 1906 roku. [110](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DGW6JQA3CU6VUD2RN6J674CUEEHJP2RP?issuepage=18)
-
 ### Dziewiętnaście telefonów
 
 W 1939 roku gmina miała 904 mieszkańców, razem z majątkiem Schildberg i kilkoma osadami. [45](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/pr-friedland) W 1942 roku w książce telefonicznej było stąd dziewiętnaście numerów. Dwa należały do gospód, większość pozostałych do gospodarzy. [47](https://archive.org/details/rtb-1-aach-berlichingen)
 
-### Luty 1945 roku
+### Front
 
-24 lutego Strzeczonę zajęła radziecka 19. armia. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) Następnego dnia o ósmej rano między Strzeczoną, Barkowem i [Chrząstowem](https://adamzorib.github.io/chrzastowo/) zebrał się radziecki korpus pancerny. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3324) Co działo się wtedy w samej wsi, nie wiemy. Nie znaleźliśmy ani jednej relacji.
+24 lutego 1945 roku Strzeczonę zajęła radziecka 19. armia. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) Następnego dnia o ósmej rano między Strzeczoną, Barkowem i [Chrząstowem](https://adamzorib.github.io/chrzastowo/) zebrał się radziecki korpus pancerny. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3324) Co działo się wtedy w samej wsi, nie wiemy. Nie znaleźliśmy ani jednej relacji.
 
 ## Od 1945 · „Ci, co zostali, polubili nasze strony”
 
 ### Kto został
 
-Bolesław Neska, późniejszy sołtys, przyjechał z Kieleckiego. Nie wszyscy nowi mieszkańcy wytrzymali. „Dużo ludzi uciekło z powrotem do swoich rodzinnych stron”, mówił Neska. „Porzucili gospodarki. Ale ci, co zostali, polubili nasze strony”. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65710) On sam przyjechał w 1945 roku jako szesnastolatek, a sołtysem był od 1957 roku. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3993) Prowadził też kółko rolnicze, które kupowało wspólne traktory. Gazeta nazwała go gospodarzem na dwóch zagrodach. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68708) W 1957 roku, na początku, miał pod sobą 120 gospodarstw. „Jak chciałem obejść swoje sołectwo, to musiałem jechać autobusem, i to z dwiema przesiadkami!” [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3993)
+Bolesław Neska, późniejszy sołtys, przyjechał z Kieleckiego. Nie wszyscy nowi mieszkańcy wytrzymali. „Dużo ludzi uciekło z powrotem do swoich rodzinnych stron”, mówił Neska. „Porzucili gospodarki. Ale ci, co zostali, polubili nasze strony”. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65710) On sam przyjechał w 1945 roku jako szesnastolatek, a sołtysem był od 1957 roku. Na początku miał pod sobą 120 gospodarstw. „Jak chciałem obejść swoje sołectwo, to musiałem jechać autobusem, i to z dwiema przesiadkami!” [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3993) Prowadził też kółko rolnicze, które kupowało wspólne traktory. Gazeta nazwała go gospodarzem na dwóch zagrodach. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68708)
 
 Nie wszyscy przyjechali z wyboru. We wrześniu 1947 roku obok 113 rodzin polskich mieszkały tu 23 ukraińskie, wysiedlone z południowego wschodu w [akcji „Wisła”](https://adamzorib.github.io/czarne/slownik.html#akcja). [67](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
 
@@ -388,7 +392,7 @@ W styczniu 1965 roku w środku wsi rósł też nowy sklep. „Dwa lata wspól
 
 Na nowy dom kultury trzeba było jednak czekać dwadzieścia lat. Zaczęto go w 1986 roku, a budowa trwała dwa i pół roku. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3993)
 
-### Strażaczki
+### Strażaczki i strażacy
 
 W latach sześćdziesiątych wieś miała żeńską drużynę strażacką. Kobiety sprawdzały, czy zagrody są bezpieczne, i prowadziły zespół estradowy. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66664) Jedna z nich miała 22 lata, prowadziła gospodarstwo prawie sama i była jeszcze radną. [51](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66025) W lipcu 2005 roku gazeta opisała sześćdziesięciolecie straży w Strzeczonie. Świętowano je w Debrznie, razem z tamtejszą jednostką. W zawodach gminy strażacy ze Strzeczony byli wtedy czwarci na cztery drużyny. [127](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81945)
 
@@ -402,19 +406,19 @@ W marcu 1970 roku gazeta przypomniała inne jego pytanie, z grudniowej narady
 
 Zima 1970 roku zasypała drogi. W Strzeczonie, [Przechlewie](https://adamzorib.github.io/przechlewo/) i Chrząstowie listonosze wyjeżdżali z pocztą własnymi saniami. Pomagali im gospodarze. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70452)
 
-### Wieś kontra wieś
+### Jedwabniki i turniej ze Słupią
 
 W 1969 roku państwowa firma z Koszalina szukała w Strzeczonie chętnych do hodowli jedwabników. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69617) Czy ktoś się zgłosił, nie wiemy. W 1984 roku w Święto Ludowe Strzeczona i Słupia stanęły do turnieju. Zwycięzca miał prawo walczyć dalej na dożynkach. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3436) Kto wygrał, gazeta nie podała.
-
-### Jak uratowano szkołę
-
-W 2001 roku dziecko w szkole w Strzeczonie kosztowało gminę prawie trzy razy więcej niż w Debrznie. „Gdyby na zimno odnosić się do liczb”, szkołę trzeba by zamknąć, mówił burmistrz. Zaproponowano więc zamianę: starsze dzieci ze Strzeczony pojadą do Debrzna, a młodsze z Debrzna do Strzeczony. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67571) Tak się stało. Dwa lata później uczyły się tu najmłodsze klasy, a część dzieci dowożono z miasta. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74563) W 2005 roku znów mówiono o zamknięciu. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81767) Najmłodsi mieli jeździć do [Myśligoszczy](https://adamzorib.github.io/mysligoszcz/), a w szkole planowano mieszkania. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81767) Pod koniec roku gazeta podsumowała, że filia w Strzeczonie przestała istnieć. [101](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81972)
 
 ### Rogi diabła
 
 Wiosną 2000 roku młody rolnik ze Strzeczony pojechał do Gdańska na olimpiadę wiedzy dla rolników. Gazeta wymieniła go na szóstym miejscu. Najtrudniejsze były pytania o ekonomię i Unię Europejską. Nazywano je „rogami diabła”. [144](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66010)
 
 W następnym roku wygrał eliminacje w Człuchowie, a w województwie znowu był szósty. W 2002 roku startował w Człuchowie czwarty raz i zajął drugie miejsce. Największy kłopot miał z pytaniem, jakie instytucje europejskie są w Luksemburgu. Chciał próbować dalej, dopóki pozwoli regulamin, czyli do ukończenia 35 lat. [145](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67394)
+
+### Jak uratowano szkołę
+
+W 2001 roku dziecko w szkole w Strzeczonie kosztowało gminę prawie trzy razy więcej niż w Debrznie. „Gdyby na zimno odnosić się do liczb”, szkołę trzeba by zamknąć, mówił burmistrz. Zaproponowano więc zamianę: starsze dzieci ze Strzeczony pojadą do Debrzna, a młodsze z Debrzna do Strzeczony. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67571) Tak się stało. Dwa lata później uczyły się tu najmłodsze klasy, a część dzieci dowożono z miasta. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74563) W 2005 roku znów mówiono o zamknięciu. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81767) Najmłodsi mieli jeździć do [Myśligoszczy](https://adamzorib.github.io/mysligoszcz/), a w szkole planowano mieszkania. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81767) Pod koniec roku gazeta podsumowała, że filia w Strzeczonie przestała istnieć. [101](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81972)
 
 ### Strzeczonianki
 
@@ -424,7 +428,7 @@ W 2003 roku wieś miała też filię biblioteki z Debrzna. [102](https://bibl
 
 W listopadzie 2007 roku Strzeczonianki były na przeglądzie zespołów w [Debrznie](https://adamzorib.github.io/debrzno/). Przyjechało około tysiąca wykonawców z północnej Polski. Zespoły z okolicy dopuszczono do konkursu pierwszy raz. „Zespół jest dla nas jak rodzina”, mówiło dwoje jego członków. Śpiewano także na korytarzu i w restauracji. W domu, w którym nocowała część gości, zabawa trwała podobno do piątej rano. [146](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82270)
 
-### Film na andrzejki
+### Film, jasełka i pokaz mody
 
 W listopadzie 2003 roku w świetlicy pokazano dzieciom film, a potem była dyskoteka. Bawiło się około pięćdziesięciu dzieci i młodzieży. „Jak na taką miejscowość jak Strzeczona to bardzo dużo”, mówił dyrektor domu kultury z Debrzna. [126](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74593)
 
@@ -434,7 +438,7 @@ W grudniu 2005 roku dzieci zagrały w jasełkach aniołów, pasterzy, Marię 
 
 Latem 2005 roku w Strzeczonie kobiety zagrały w piłkę z mężczyznami. Grali sami mieszkańcy. Mężczyźni wygrali 10:2, ale według gazety „walka była bardzo zacięta”. Rewanż miał być jeszcze w wakacje. [103](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81943) Czy był, nie wiemy.
 
-### Mróz w sadzie
+### Sad w Strzeczonie
 
 We wrześniu 2003 roku gazeta pisała o dwojgu gościach ze Szwecji. Gmina Debrzno szukała inwestorów i pokazała im między innymi sad w Strzeczonie. Goście pytali, czy sadownik sprzedawałby owoce szwedzkim firmom, i spróbowali jabłek. Burmistrz Debrzna nie obiecywał za dużo. Mówił, że tamtejsi przedsiębiorcy są „jak dobra ryba, która nie da się złapać na byle jaką przynętę”. [125](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74581)
 
@@ -446,7 +450,7 @@ W listopadzie 2009 roku proboszcz z Debrzna opowiadał o remontach. W kośc
 
 ### „Trzeba konie kupić”
 
-W 2010 roku straż nie miała czym jeździć, bo stary wóz wycofano, a nowego nie było. „Czasami żartujemy, że trzeba konie kupić”, mówiła gazecie sołtyska. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82629) W 2021 roku w Strzeczonie mieszkało 358 osób. [64](https://www.polskawliczbach.pl/wies_Strzeczona)
+W 2009 roku powstała nowa droga z Barkowa. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82452) W 2010 roku straż nie miała czym jeździć, bo stary wóz wycofano, a nowego nie było. „Czasami żartujemy, że trzeba konie kupić”, mówiła gazecie sołtyska. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82629) W 2021 roku w Strzeczonie mieszkało 358 osób. [64](https://www.polskawliczbach.pl/wies_Strzeczona)
 
 ## Kalendarium
 
@@ -490,7 +494,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1 IX 1861** — List Kauna w berlińskiej reklamie. [23](https://www.digitale-sammlungen.de/de/view/bsb10486308?page=588)
 
-**14 IX 1862** — Drugi list Kauna w reklamie. [107](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4OHT3EXVWEK34WSOWBPVOYN7JNW52Z2D?issuepage=9)
+**XII 1861** — Wóz pocztowy z Człuchowa do Debrzna zabiera ludzi w Strzeczonie. [24](https://www.digitale-sammlungen.de/de/view/bsb10014933?page=318)
 
 **1 XII 1863** — Opłata za przejazd szosą. [25](https://archive.org/details/pbc.gda.pl.Nr_47_75012/page/n1/mode/1up)
 
@@ -522,13 +526,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1 IV 1899** — Otwarcie poczty. [38](https://archive.org/details/pbc.gda.pl.Nr_013_73999)
 
-**31 X 1899** — Ogłoszenie o sprzedaży wiatraka. [97](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_256_259500/page/n6)
-
 **XII 1899** — Narada o osuszeniu łąk. [137](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_293_259537/page/n4)
-
-**17 IX 1900** — Szkoła odwołuje lekcje z powodu manewrów. [90](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_220_260897/page/n4)
-
-**XII 1900** — Ogłoszenie o sprzedaży ziemi pani Lazarus. [99](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_300_260991/page/n7)
 
 **1904** — Pług wyoruje skarb. [1](https://polona.pl/preview/4ba9361c-819e-4c12-b50b-16179b441b72)
 
@@ -538,9 +536,9 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **VIII 1913** — Płonie stodoła Panknina. [113](https://www.deutsche-digitale-bibliothek.de/newspaper/item/O3YAGC7H4R6VWUV7AVJPLHRKF6DIIMCO?issuepage=14)
 
-**I 1914** — Gazeta: A. Zander kupuje majątek Babusch. [138](https://www.deutsche-digitale-bibliothek.de/newspaper/item/246BNXZO5MCFJPKPQB4C4JU24Q6UZKFA?issuepage=13)
-
 **1914–1919** — Listy strat z wojny. Przy 28 nazwiskach słowo „nie żyje”. [91](https://doi.org/10.5281/zenodo.18330751)
+
+**8 IX 1919** — Ktoś dosypuje arszeniku do mleka Anny Redmann. [43](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS021474_71070985/page/n3/mode/1up)
 
 **9 III 1920** — Statut nowej kasy. [114](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3Z5BW3ETSUGVXVRU7C6TYDKY5UIEQR2T?issuepage=43)
 
@@ -570,6 +568,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **23 II 1958** — Kościół w rejestrze zabytków. [63](https://pl.wikipedia.org/wiki/Strzeczona)
 
+**1 I 1962** — Koniec gromady Strzeczona. Wieś przechodzi do gromady Debrzno. [48](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1993-tom-2/slupskie_studia_historyczne-r1993-t2-s155-162.pdf)
+
 **X 1968** — Sołtys Neska skarży się na kolejki do sprzedaży gęsi. [140](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68720)
 
 **zima 1970** — Listonosze na własnych saniach. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70452)
@@ -580,17 +580,11 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1986** — Początek budowy domu kultury. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3993)
 
-**III 2000** — Rolnik ze Strzeczony na olimpiadzie w Gdańsku. [144](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66010)
-
 **II 2001** — Pomysł zamiany klas z Debrznem. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67571)
 
 **IX 2003** — Otwarcie wyremontowanego domu kultury. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74563)
 
-**XI 2003** — Gazeta o filmie i dyskotece dla dzieci. [126](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74593)
-
 **2005** — Koniec szkolnej filii w Strzeczonie. [101](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81972)
-
-**VII 2005** — Gazeta pisze o meczu kobiet z mężczyznami. [103](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81943)
 
 **V 2007** — Mróz niszczy kwiaty w sadach. [104](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82052)
 
