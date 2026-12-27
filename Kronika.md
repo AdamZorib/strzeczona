@@ -56,7 +56,7 @@ Młyn stał w Strzeczonie już około 1350 roku. Wspomina o nim najstarszy do
 
 Łaciński zapis z osiemnastego wieku: ksiądz z Uniechowa może łowić „w stawie młyna Stretzin”. [76](https://polona.pl/preview/76ae15ea-82f7-4f7c-8622-a6cd88bb49ec)
 
-Pod koniec stulecia wieś była już własnością zakonu. Komtur oddał młyn Clausowi Ringowi i dopisał, że mieszkańcy Strzeczony i [Uniechowa](https://adamzorib.github.io/uniechow/) mają mleć tylko u niego. Wydawca nazwał go wiatrakiem. W dokumencie jest jednak staw, w którym Claus mógł łowić ryby. Był to więc najpewniej młyn wodny. Claus dostał też dwa i pół łanu pola, a komturowi oddawał co roku sześć łasztów żyta. Łaszt to duża miara zboża. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) W 1588 roku młynarz Christoff Golnick postarał się o odpis tego starego dokumentu. Wystawiono go aż w Królewcu. [11](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+Pod koniec stulecia wieś była już własnością zakonu. Komtur oddał młyn Clausowi Ringowi i dopisał, że mieszkańcy Strzeczony i [Uniechowa](https://adamzorib.github.io/uniechow/) mają mleć tylko u niego. Wydawca nazwał go wiatrakiem. W dokumencie jest jednak staw, w którym Claus mógł łowić ryby. Był to więc najpewniej młyn wodny. Claus dostał też dwa i pół łanu pola, a komturowi oddawał co roku sześć łasztów zboża, najpewniej żyta. Łaszt to duża miara zboża. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) W 1588 roku młynarz Christoff Golnick postarał się o odpis tego starego dokumentu. Wystawiono go aż w Królewcu. [11](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
 ### Komtur pisze ze wsi
 
