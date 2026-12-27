@@ -30,6 +30,8 @@ Przywilej z 1 lutego 1340 roku, druk z 1934 roku. [5](https://archive.org/de
 
 Już w 1352 roku wieś miała nowego pana, rycerza Paula Stange. On też dostał prawo do targu. Dwa lata później miastem zostało jednak pobliskie Debrzno. [5](https://archive.org/details/dlibra.bibliotekaelblaska.pl.10102_300.167990010/page/n11/mode/1up)
 
+[Cały dokument po polsku i w oryginale](https://adamzorib.github.io/czarne/przywileje-w-calosci.html#nr-68)
+
 18 października 1358 roku Stange nadał urząd sołtysa swojemu wiernemu słudze, który nazywał się Nycolaus Steger. Sołtys miał stawać na wojnę na koniu wartym sześć marek, w pancerzu, żelaznym hełmie i dwóch żelaznych rękawicach. Świadkiem był ksiądz Petir, proboszcz ze wsi. [3](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Wydawca przypuszczał, że od Stegera mogła wziąć nazwę wieś Stegers, dzisiejsza [Rzeczenica](https://adamzorib.github.io/rzeczenica/). To tylko domysł. [5](https://archive.org/details/dlibra.bibliotekaelblaska.pl.10102_300.167990010/page/n11/mode/1up)
 
 ![Koń, pancerz i hełm](assets/soltys1358.webp)
@@ -48,11 +50,21 @@ Rachunki wielkiego mistrza, wydanie z 1896 roku. [6](https://www.digitale-samm
 
 Młyn stał w Strzeczonie już około 1350 roku. Wspomina o nim najstarszy dokument Uniechowa. Tamtejszy sołtys i ksiądz mogli łowić ryby w stawie przy młynie. [75](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Księdzu potwierdzono to prawo w 1366 roku. [76](https://polona.pl/preview/76ae15ea-82f7-4f7c-8622-a6cd88bb49ec)
 
+[Cały dokument po polsku i w oryginale](https://adamzorib.github.io/czarne/przywileje-w-calosci.html#nr-156)
+
 ![Ryby ze stawu przy młynie](assets/rybystaw1366.webp)
 
 Łaciński zapis z osiemnastego wieku: ksiądz z Uniechowa może łowić „w stawie młyna Stretzin”. [76](https://polona.pl/preview/76ae15ea-82f7-4f7c-8622-a6cd88bb49ec)
 
-Pod koniec stulecia wieś była już własnością zakonu. Komtur oddał młyn Clausowi Ringe i dopisał, że mieszkańcy Strzeczony i [Uniechowa](https://adamzorib.github.io/uniechow/) mają mleć tylko u niego. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) W 1588 roku młynarz Christoff Golnick postarał się o odpis tego starego dokumentu. Wystawiono go aż w Królewcu. [11](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+Pod koniec stulecia wieś była już własnością zakonu. Komtur oddał młyn Clausowi Ringowi i dopisał, że mieszkańcy Strzeczony i [Uniechowa](https://adamzorib.github.io/uniechow/) mają mleć tylko u niego. Wydawca nazwał go wiatrakiem. W dokumencie jest jednak staw, w którym Claus mógł łowić ryby. Był to więc najpewniej młyn wodny. Claus dostał też dwa i pół łanu pola, a komturowi oddawał co roku sześć łasztów żyta. Łaszt to duża miara zboża. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) W 1588 roku młynarz Christoff Golnick postarał się o odpis tego starego dokumentu. Wystawiono go aż w Królewcu. [11](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+
+### Komtur pisze ze wsi
+
+Krzyżacki komtur, czyli zarządca zamku w [Człuchowie](https://adamzorib.github.io/czluchow/), bywał w Strzeczonie i pisał stąd listy. Miejsce zapisano jako „Stretzin”, „Streczin” albo podobnie. Znamy cztery takie listy, ale tylko z [krótkich opisów w katalogu archiwum](https://adamzorib.github.io/czarne/listy-z-zamku.html#oba-3883). W sierpniu 1422 roku trwała wojna. Komtur donosił, że „Stettiner”, ludzie ze Szczecina albo ze Szczecinka, nie przyjechali na zjazd do Czarnego. [147](https://www.deutsche-digitale-bibliothek.de/item/RXPLDRBXXXU67EHJVR3Y6A2MZPCUH5LX) W grudniu 1431 roku pisał o zatrzymanych dziesięcinach, czyli opłatach dla arcybiskupa. [148](https://www.deutsche-digitale-bibliothek.de/item/EMPNCEKKHIIRGTF3SF5QFWM4DXCWPR4M)
+
+Dwa pozostałe listy są z października 1453 roku. W jednym chodzi o to, że miodu zebrano mało. [149](https://www.deutsche-digitale-bibliothek.de/item/LBAWS57TRX6REQKQ5RSTP7HFDHTLJDO5) W drugim komtur doniósł, że żona Hansa Vechote z „Sampow” zmarła, bo mąż się nad nią znęcał. [150](https://www.deutsche-digitale-bibliothek.de/item/ODD5EBMD2II4YGOIJPDINJJMVKDWY5SB) Czy go ukarano, nie wiemy.
+
+Wieś miała też swój sąd. Jest po nim pismo bez roku o darze dla tutejszego kościoła. W zamian miano się modlić za czyjąś duszę. [151](https://www.deutsche-digitale-bibliothek.de/item/GSAEBTQUH2657AOLNWV7G3ZON434TYAB)
 
 ## 1454–1772 · Sześciu z dwudziestu trzech
 
@@ -102,7 +114,7 @@ Prawie czterdzieści lat po wojnie ze Szwedami wciąż było widać jej ślady. 
 
 ### Sto młodych dębów
 
-Miasto Debrzno miało przy granicy lasek Below i kawałek ziemi zwany Rehwinkel. Strzeczona też uważała go za swój. W 1721 roku ludzie ze wsi wycięli w Below około stu młodych dębów. Sędziowie i ławnicy z [Człuchowa](https://adamzorib.github.io/czluchow/), Czarnego i [Białego Boru](https://adamzorib.github.io/bialy-bor/) wycenili szkodę na 150 guldenów. [72](https://www.digitale-sammlungen.de/de/view/bsb11499112?page=14)
+Miasto Debrzno miało przy granicy lasek Below i kawałek ziemi zwany Rehwinkel. Strzeczona też uważała go za swój. W 1721 roku ludzie ze wsi wycięli w Below około stu młodych dębów. Sędziowie i ławnicy z Człuchowa, Czarnego i [Białego Boru](https://adamzorib.github.io/bialy-bor/) wycenili szkodę na 150 guldenów. [72](https://www.digitale-sammlungen.de/de/view/bsb11499112?page=14)
 
 31 stycznia 1739 roku miejski strażnik Christian Redlin przyłapał kilku mieszkańców, jak wynoszą z Rehwinkla gałęzie. Pobili go. Na zamku tłumaczyli, że ten kawałek należy do wsi. Sąd im nie uwierzył. W 1752 roku królewscy komisarze oddali Rehwinkel miastu. [72](https://www.digitale-sammlungen.de/de/view/bsb11499112?page=14)
 
@@ -292,7 +304,7 @@ Trzech chłopaków ze Strzeczony skończyło progimnazjum w Debrznie: Paul Hass
 
 ### Majątek Schildberg
 
-Majątek Schildberg, dziś Podlasie, leżał pod Strzeczoną. [49](https://polona.pl/preview/99632b29-96ee-4580-bfce-e6edf7f204bb) We wrześniu 1902 roku gazeta napisała, że Buchler sprzedał go Barzowi ze Szczecinka za 210 000 marek. Majątek miał wtedy 2200 mórg. [135](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_208_164103/page/n1) Książka adresowa z 1903 roku podaje jeszcze Hermanna Buchlera, więc jest najpewniej nieaktualna. Według niej majątek razem z folwarkiem w Buchowie miał 922 hektary i gorzelnię parową. [40](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n181/mode/1up)
+Majątek Schildberg, dziś Kamień, leżał pod Strzeczoną. W 1948 roku zapisano go jako Podlasie. [49](https://polona.pl/preview/99632b29-96ee-4580-bfce-e6edf7f204bb) We wrześniu 1902 roku gazeta napisała, że Buchler sprzedał go Barzowi ze Szczecinka za 210 000 marek. Majątek miał wtedy 2200 mórg. [135](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_208_164103/page/n1) Książka adresowa z 1903 roku podaje jeszcze Hermanna Buchlera, więc jest najpewniej nieaktualna. Według niej majątek razem z folwarkiem w Buchowie miał 922 hektary i gorzelnię parową. [40](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n181/mode/1up)
 
 Na początku 1907 roku Schildberg kupił Max Joseph, handlarz bydła. Zapłacił 300 000 marek. Sprzedał mu go Hugo Bartz, najpewniej ten sam człowiek co Barz. Zostało wtedy 1200 mórg, czyli około 300 hektarów. Gazeta nazwała to resztówką, czyli tym, co zostaje po podziale majątku. [88](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599108/page/n1) Kto dostał pozostałą ziemię, nie wiemy.
 
@@ -466,7 +478,13 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **18 X 1358** — Nycolaus Steger zostaje sołtysem. [3](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
-**1 X 1399** — Pieniądze dla uczniów. [6](https://www.digitale-sammlungen.de/de/view/bsb11811786?page=48)
+**1 X 1399** — Wielki mistrz w przejeździe daje pół wiardunku uczniom w Strzeczonie. [6](https://www.digitale-sammlungen.de/de/view/bsb11811786?page=48)
+
+**Około 1400** — Claus Ring dostaje młyn. Mają u niego mleć Strzeczona i Uniechów. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+**20 VIII 1422** — Komtur pisze ze Strzeczony list o wojnie. [147](https://www.deutsche-digitale-bibliothek.de/item/RXPLDRBXXXU67EHJVR3Y6A2MZPCUH5LX)
+
+**X 1453** — Dwa listy komtura ze wsi, o miodzie i o śmierci żony Hansa Vechote. [149](https://www.deutsche-digitale-bibliothek.de/item/LBAWS57TRX6REQKQ5RSTP7HFDHTLJDO5) [150](https://www.deutsche-digitale-bibliothek.de/item/ODD5EBMD2II4YGOIJPDINJJMVKDWY5SB)
 
 **9 V 1542** — Sołtys Dawid może warzyć piwo. [9](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
@@ -627,7 +645,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **Ksiądz Petir** — proboszcz w 1358 roku
 
-**Claus Ringe** — młynarz
+**Claus Ring** — młynarz
 
 **Dawid** — sołtys w 1542 roku
 
@@ -693,7 +711,7 @@ W 1965 roku obie wsie wspólnie szykowały budowę drogi. [50](https://bibliot
 
 Folwark przy drodze do Barkowa, w 1903 roku część dóbr Schildberg. Dziś osobne sołectwo. [40](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n181/mode/1up) [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82629)
 
-### Podlasie (Schildberg)
+### Kamień (Schildberg)
 
 Majątek. W 1903 roku miał 922 hektary i gorzelnię parową. [40](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n181/mode/1up) [49](https://polona.pl/preview/99632b29-96ee-4580-bfce-e6edf7f204bb)
 
@@ -1193,6 +1211,21 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 146. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 16 XI 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82270) · PL  
    S. 13: przegląd zespołów w Debrznie, rozmowa ze Strzeczoniankami. — Tekst rozpoznany maszynowo · XII 2026
 
+147. [Geheimes Staatsarchiv PK, XX. HA, OBA, Nr. 3883](https://www.deutsche-digitale-bibliothek.de/item/RXPLDRBXXXU67EHJVR3Y6A2MZPCUH5LX) · DE  
+   List komtura do wielkiego mistrza, „Stretzin”, 20 VIII 1422: wieści o wojnie. „Stettiner” nie przyjechali na zjazd do Czarnego. — Opis w katalogu archiwum · XII 2026
+
+148. [Geheimes Staatsarchiv PK, XX. HA, OBA, Nr. 5868](https://www.deutsche-digitale-bibliothek.de/item/EMPNCEKKHIIRGTF3SF5QFWM4DXCWPR4M) · DE  
+   List komtura do sędziego kościelnego w Kamieniu, „Scretzin”, 6 XII 1431: zatrzymane dziesięciny arcybiskupa z dwóch wsi. — Opis w katalogu archiwum · XII 2026
+
+149. [Geheimes Staatsarchiv PK, XX. HA, OBA, Nr. 12442](https://www.deutsche-digitale-bibliothek.de/item/LBAWS57TRX6REQKQ5RSTP7HFDHTLJDO5) · DE  
+   List komtura do wielkiego mistrza, „Streczin”, 8 X 1453: złe zbiory miodu. — Opis w katalogu archiwum · XII 2026
+
+150. [Geheimes Staatsarchiv PK, XX. HA, OBA, Nr. 12449](https://www.deutsche-digitale-bibliothek.de/item/ODD5EBMD2II4YGOIJPDINJJMVKDWY5SB) · DE  
+   List komtura do wielkiego mistrza, „Streczyn”, 16 X 1453: śmierć żony Hansa Vechote z „Sampow” od złego traktowania przez męża. — Opis w katalogu archiwum · XII 2026
+
+151. [Geheimes Staatsarchiv PK, XX. HA, OBA, Nr. 28381](https://www.deutsche-digitale-bibliothek.de/item/GSAEBTQUH2657AOLNWV7G3ZON434TYAB) · DE  
+   Świadectwo sądu w „Stretczin” o darze dla tamtejszego kościoła za modlitwy za duszę. Bez roku. — Opis w katalogu archiwum · XII 2026
+
 ## O opracowaniu
 
-**O opracowaniu** · Wydanie pierwsze, 24 grudnia 2026 r. Niezależna kronika lokalna, opracowana z pomocą sztucznej inteligencji na podstawie wymienionych źródeł. Teksty niemieckie i łacińskie omówiono po polsku. Daty gazet oznaczają dni publikacji. Artykuły z gazet po 1945 roku i część druków niemieckich czytaliśmy z tekstu rozpoznanego maszynowo, dlatego nazwiska mogą zawierać błędy. Liczba monet w skarbie różni się w dwóch opracowaniach: 1340 albo 1420 sztuk razem z ułamkami. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).
+**O opracowaniu** · Wydanie pierwsze, 24 grudnia 2026 r. Niezależna kronika lokalna, opracowana z pomocą sztucznej inteligencji na podstawie wymienionych źródeł. Teksty niemieckie i łacińskie omówiono po polsku. Daty gazet oznaczają dni publikacji. Artykuły z gazet po 1945 roku i część druków niemieckich czytaliśmy z tekstu rozpoznanego maszynowo, dlatego nazwiska mogą zawierać błędy. Liczba monet w skarbie różni się w dwóch opracowaniach: 1340 albo 1420 sztuk razem z ułamkami. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).**Jak zacytować** · A. Birosz, Kronika Strzeczony, w: Ziemia Czarne, https://adamzorib.github.io/strzeczona/ (dostęp: data). Każdy rozdział ma własny adres. Otwórz rozdział ze spisu treści i skopiuj adres z paska przeglądarki. Jeśli cytujesz fakt, sprawdź go najpierw w źródle, do którego prowadzi numer.
